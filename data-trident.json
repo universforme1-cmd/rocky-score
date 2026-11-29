@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T04:05:00+00:00",
+ "updated": "2026-11-29T03:17:26+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -3422,6 +3422,70 @@
    "ticker": "TOI.TO",
    "erreur": "'currentTradingPeriod'",
    "date": "2026-11-28T04:05:00+00:00"
+  },
+  "ASML": {
+   "ticker": "ASML",
+   "name": "ASML Holding N.V.",
+   "price": 1325.82,
+   "currency": "USD",
+   "devise_fin": "EUR",
+   "devise_mix": true,
+   "sector": "Technology",
+   "industry": "Semiconductor Equipment & Materials",
+   "cap": 510994513920.0,
+   "eps_ttm": 35.0,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 16.07
+    },
+    {
+     "annee": 2023,
+     "eps": 20.59
+    },
+    {
+     "annee": 2024,
+     "eps": 19.24
+    },
+    {
+     "annee": 2025,
+     "eps": 24.71
+    }
+   ],
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 528.403564453125
+    },
+    {
+     "annee": 2023,
+     "prix": 739.2536010742188
+    },
+    {
+     "annee": 2024,
+     "prix": 682.3374633789062
+    },
+    {
+     "annee": 2025,
+     "prix": 1063.3421630859375
+    },
+    {
+     "annee": 2026,
+     "prix": 1325.8199462890625
+    }
+   ],
+   "regularite": 0.7883202288755579,
+   "cagr_hist": 0.15421210006792108,
+   "g_defaut": 0.25,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 106.8115234375,
+   "prix_5ans": 1815.7958984375,
+   "rendement_estime": 0.06491879714082138,
+   "prix_a_payer": 902.7714767531814,
+   "date": "2026-11-29T03:17:26+00:00",
+   "devise_note": "Devises différentes : cours en USD, états financiers en EUR. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
   }
  }
 }
