@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T04:07:43+00:00",
+ "updated": "2026-11-30T16:57:01+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -9278,6 +9278,160 @@
       "label": "Discipline du capital",
       "ok": false,
       "det": "Retour 0.0 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF n/d."
+     },
+     {
+      "label": "Ancre prix (comme le filtre principal)",
+      "ok": true,
+      "det": "Reprend le check 6 principal : décote >= 25 % ou >= 20 % sous le DCF."
+     }
+    ]
+   }
+  },
+  "ENVA": {
+   "ticker": "ENVA",
+   "name": "Enova International, Inc.",
+   "price": 166.72,
+   "currency": "USD",
+   "sector": "Financial Services",
+   "industry": "Credit Services",
+   "score": 6,
+   "verdict": "PAS ENCORE",
+   "fails": [
+    "Dette nette / EBITDA"
+   ],
+   "checks": [
+    {
+     "label": "Croissance BPA forward (parcours)",
+     "ok": true,
+     "val": "0y +33 % · +1y +24 %",
+     "barre": "plancher +10 % · parcours >= +20 %/an",
+     "margin": "Année la plus faible : +24 % (plancher +10 %) ; parcours composé : +28.5 %/an (barre +20 %/an). Moyenne du parcours : +28.6 % — à titre de référence seulement."
+    },
+    {
+     "label": "Croissance revenus forward",
+     "ok": true,
+     "val": "+20.2 %",
+     "barre": ">= +20 %/an",
+     "margin": "+0.2 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
+    },
+    {
+     "label": "P/E forward",
+     "ok": true,
+     "val": "7.79x",
+     "barre": "<= 20x",
+     "margin": "-61 % vs la barre de 20x."
+    },
+    {
+     "label": "FCF TTM",
+     "ok": true,
+     "val": "2.01 Md$",
+     "barre": "> 0",
+     "margin": "Source : 4 derniers trimestres, OCF - capex (Yahoo)."
+    },
+    {
+     "label": "Dette nette / EBITDA",
+     "ok": false,
+     "val": "11.80x",
+     "barre": "<= 2x",
+     "margin": "Dette nette 5.29 Md$ / EBITDA 449 M$."
+    },
+    {
+     "label": "Ancre prix (décote ou DCF)",
+     "ok": true,
+     "val": "-37.7 %",
+     "barre": ">= 25 % ou >= 20 % sous le DCF",
+     "margin": "Décote passe (sommet 52 sem. : 267.45 USD). Branche DCF non appliquée — secteur financier (Credit Services) : seule la décote compte."
+    },
+    {
+     "label": "Capitalisation",
+     "ok": true,
+     "val": "4.08 Md$",
+     "barre": ">= 2 Md$",
+     "margin": "2.0x le plancher."
+    }
+   ],
+   "flags": [
+    "Qualité du reporting : DSO ~606 jours, en hausse de 23 jours vs le même trimestre l'an passé (583 jours) — créances à surveiller.",
+    "Bêta 1.39."
+   ],
+   "dcf": {
+    "value": 2207.0716581361025,
+    "mos": 12.238193726824031,
+    "implied": null,
+    "implied_note": "< -20 %",
+    "note": "Hypothèses : FCF 2.01 Md$ en base, croissance prudente (min. des mesures) 20.2 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
+   },
+   "rdca": {
+    "anchor": 267.45,
+    "buy": [
+     106.98,
+     131.0505
+    ],
+    "sm": [
+     90.933,
+     106.98
+    ],
+    "add_hi": 197.91299999999998,
+    "zone": "Add Zone",
+    "mult": "1X DCA"
+   },
+   "qualite": [
+    {
+     "label": "ROE",
+     "val": 0.26816,
+     "seuil": 0.15,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIC",
+     "val": 0.05396884876843627,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": false
+    },
+    {
+     "label": "ROIIC",
+     "val": 0.04498803078931757,
+     "seuil": 0.1,
+     "lo": -0.1,
+     "hi": 0.4,
+     "ok": false
+    },
+    {
+     "label": "ROCE",
+     "val": 0.07018055756623702,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": false
+    }
+   ],
+   "date": "2026-11-30T16:57:01+00:00",
+   "compounders": {
+    "verdict": "NON",
+    "rows": [
+     {
+      "label": "Rendement espéré >= 12 %/an",
+      "ok": true,
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 0.0 % = +25.0 %/an (barre 12 % ; croissance brute +28.5 %/an, plancher +7 %)."
+     },
+     {
+      "label": "ROIC soutenu >= 15 %",
+      "ok": false,
+      "det": "ROIC 5.1 % (moyenne sur 4 exercice(s)) — barre 15 %."
+     },
+     {
+      "label": "Intouchables (FCF, levier, cap)",
+      "ok": false,
+      "det": "FCF > 0, levier <= 2x, cap >= 2 Md$ : au moins un intouchable échoue."
+     },
+     {
+      "label": "Discipline du capital",
+      "ok": false,
+      "det": "Retour 0.0 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +27.7 %/an."
      },
      {
       "label": "Ancre prix (comme le filtre principal)",
