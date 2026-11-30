@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T16:53:48+00:00",
+ "updated": "2026-11-30T17:05:50+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -3549,6 +3549,65 @@
    "rendement_estime": 0.3521074671702762,
    "prix_a_payer": 374.5211954987484,
    "date": "2026-11-30T16:53:48+00:00"
+  },
+  "POWL": {
+   "ticker": "POWL",
+   "name": "Powell Industries, Inc.",
+   "price": 164.835,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Industrials",
+   "industry": "Electrical Equipment & Parts",
+   "cap": 6009632256.0,
+   "eps_ttm": 6.033333,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2023,
+     "eps": 1.5
+    },
+    {
+     "annee": 2024,
+     "eps": 4.1
+    },
+    {
+     "annee": 2025,
+     "eps": 4.95
+    },
+    {
+     "annee": 2026,
+     "eps": 6.04
+    }
+   ],
+   "prix_hist": [
+    {
+     "annee": 2023,
+     "prix": 29.10376739501953
+    },
+    {
+     "annee": 2024,
+     "prix": 73.40335845947266
+    },
+    {
+     "annee": 2025,
+     "prix": 106.0621337890625
+    },
+    {
+     "annee": 2026,
+     "prix": 164.8350067138672
+    }
+   ],
+   "regularite": 0.8288828632965604,
+   "cagr_hist": 0.5909207997489101,
+   "g_defaut": 0.25,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 18.41227111816406,
+   "prix_5ans": 313.00860900878905,
+   "rendement_estime": 0.1368452983835744,
+   "prix_a_payer": 155.62059834724863,
+   "date": "2026-11-30T17:05:50+00:00"
   }
  }
 }
