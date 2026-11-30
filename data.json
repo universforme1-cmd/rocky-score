@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T19:23:40+00:00",
+ "updated": "2026-11-30T20:52:49+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -2382,7 +2382,7 @@
   "NXT": {
    "ticker": "NXT",
    "name": "Nextpower Inc.",
-   "price": 81.63,
+   "price": 73.28,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Solar",
@@ -2395,23 +2395,23 @@
     {
      "label": "Croissance BPA forward (parcours)",
      "ok": false,
-     "val": "0y +nan % · +1y +17 %",
+     "val": "0y +nan % · +1y +16 %",
      "barre": "plancher +10 % · parcours >= +20 %/an",
      "margin": "Année la plus faible : +nan % (plancher +10 %) ; parcours composé : +nan %/an (barre +20 %/an). Moyenne du parcours : +nan % — à titre de référence seulement."
     },
     {
      "label": "Croissance revenus forward",
      "ok": true,
-     "val": "+21.3 %",
+     "val": "+21.5 %",
      "barre": ">= +20 %/an",
-     "margin": "+1.3 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
+     "margin": "+1.5 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
     },
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "14.62x",
+     "val": "13.12x",
      "barre": "<= 20x",
-     "margin": "-27 % vs la barre de 20x."
+     "margin": "-34 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -2430,16 +2430,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-50.0 %",
+     "val": "-55.1 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -50.0 % (barre 25 % — passe) · marge sous le DCF -61.6 % (prix 81.63 vs valeur 50.53 USD — barre 20 % — échoue)."
+     "margin": "Décote -55.1 % (barre 25 % — passe) · marge sous le DCF -45.0 % (prix 73.28 vs valeur 50.53 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "12.45 Md$",
+     "val": "11.17 Md$",
      "barre": ">= 2 Md$",
-     "margin": "6.2x le plancher."
+     "margin": "5.6x le plancher."
     }
    ],
    "flags": [
@@ -2447,8 +2447,8 @@
    ],
    "dcf": {
     "value": 50.525903756731445,
-    "mos": -0.38103756270082756,
-    "implied": 0.12788179082526752,
+    "mos": -0.3105089552847783,
+    "implied": 0.09876587499195033,
     "implied_note": null,
     "note": "Hypothèses : FCF 512 M$ en base, croissance prudente (min. des mesures) 0.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -2463,8 +2463,8 @@
      65.252
     ],
     "add_hi": 120.7162,
-    "zone": "Add Zone",
-    "mult": "1X DCA"
+    "zone": "Buy Zone",
+    "mult": "2X DCA"
    },
    "qualite": [
     {
@@ -2500,7 +2500,7 @@
      "ok": true
     }
    ],
-   "date": "2026-11-18T15:24:53+00:00",
+   "date": "2026-11-30T20:52:49+00:00",
    "compounders": {
     "verdict": "PAS ENCORE",
     "rows": [
@@ -2522,7 +2522,7 @@
      {
       "label": "Discipline du capital",
       "ok": true,
-      "det": "Retour 0.0 %/an (dividende + rachats nets) ; croissance FCF +70.0 %/an — branche réinvestissement OK."
+      "det": "Retour 0.0 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +70.0 %/an — branche réinvestissement OK."
      },
      {
       "label": "Ancre prix (comme le filtre principal)",
