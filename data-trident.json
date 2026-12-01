@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:03:50+00:00",
+ "updated": "2026-12-01T16:39:50+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -3726,6 +3726,65 @@
    "rendement_estime": -0.016568348554957035,
    "prix_a_payer": 33.55445786528159,
    "date": "2026-11-30T20:43:58+00:00"
+  },
+  "FICO": {
+   "ticker": "FICO",
+   "name": "Fair Isaac Corporation",
+   "price": 694.985,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Technology",
+   "industry": "Software - Application",
+   "cap": 14859423744.0,
+   "eps_ttm": 36.32,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2023,
+     "eps": 16.93
+    },
+    {
+     "annee": 2024,
+     "eps": 20.45
+    },
+    {
+     "annee": 2025,
+     "eps": 26.54
+    },
+    {
+     "annee": 2026,
+     "eps": 36.32
+    }
+   ],
+   "prix_hist": [
+    {
+     "annee": 2023,
+     "prix": 1164.010009765625
+    },
+    {
+     "annee": 2024,
+     "prix": 1990.9300537109375
+    },
+    {
+     "annee": 2025,
+     "prix": 1690.6199951171875
+    },
+    {
+     "annee": 2026,
+     "prix": 694.9849853515625
+    }
+   ],
+   "regularite": 0.9881138843715941,
+   "cagr_hist": 0.28972255190144036,
+   "g_defaut": 0.08863468620102322,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 55.533708787674506,
+   "prix_5ans": 944.0730493904666,
+   "rendement_estime": 0.0631781283505608,
+   "prix_a_payer": 469.3711565790534,
+   "date": "2026-12-01T16:39:50+00:00"
   }
  }
 }
