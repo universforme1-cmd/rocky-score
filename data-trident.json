@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T19:22:23+00:00",
+ "updated": "2026-12-01T20:30:37+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -3907,6 +3907,70 @@
    "rendement_estime": 0.1770423916278685,
    "prix_a_payer": 42.795321753362124,
    "date": "2026-12-01T19:22:23+00:00"
+  },
+  "ONON": {
+   "ticker": "ONON",
+   "name": "On Holding AG",
+   "price": 31.235,
+   "currency": "USD",
+   "devise_fin": "CHF",
+   "devise_mix": true,
+   "sector": "Consumer Cyclical",
+   "industry": "Footwear & Accessories",
+   "cap": 10448878592.0,
+   "eps_ttm": 0.61,
+   "eps_base_note": "dernier BPA annuel (Yahoo) — trimestriel écarté (incohérent)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 0.18
+    },
+    {
+     "annee": 2023,
+     "eps": 0.25
+    },
+    {
+     "annee": 2024,
+     "eps": 0.74
+    },
+    {
+     "annee": 2025,
+     "eps": 0.61
+    }
+   ],
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 17.15999984741211
+    },
+    {
+     "annee": 2023,
+     "prix": 26.969999313354492
+    },
+    {
+     "annee": 2024,
+     "prix": 54.77000045776367
+    },
+    {
+     "annee": 2025,
+     "prix": 46.47999954223633
+    },
+    {
+     "annee": 2026,
+     "prix": 31.235000610351562
+    }
+   ],
+   "regularite": 0.8037229090893898,
+   "cagr_hist": 0.5020547970893763,
+   "g_defaut": 0.25,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 1.861572265625,
+   "prix_5ans": 31.646728515625,
+   "rendement_estime": 0.0026225364214951252,
+   "prix_a_payer": 15.734017166269734,
+   "date": "2026-12-01T20:30:37+00:00",
+   "devise_note": "Devises différentes : cours en USD, états financiers en CHF. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
   }
  }
 }
