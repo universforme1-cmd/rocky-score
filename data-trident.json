@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T16:39:50+00:00",
+ "updated": "2026-12-01T16:41:00+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -3785,6 +3785,69 @@
    "rendement_estime": 0.0631781283505608,
    "prix_a_payer": 469.3711565790534,
    "date": "2026-12-01T16:39:50+00:00"
+  },
+  "WSO": {
+   "ticker": "WSO",
+   "name": "Watsco, Inc.",
+   "price": 302.49,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Industrials",
+   "industry": "Industrial Distribution",
+   "cap": 12507987968.0,
+   "eps_ttm": 11.211055,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 14.17266
+    },
+    {
+     "annee": 2023,
+     "eps": 12.646513
+    },
+    {
+     "annee": 2024,
+     "eps": 12.36404
+    },
+    {
+     "annee": 2025,
+     "eps": 11.439965
+    }
+   ],
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 222.32882690429688
+    },
+    {
+     "annee": 2023,
+     "prix": 393.52691650390625
+    },
+    {
+     "annee": 2024,
+     "prix": 445.56884765625
+    },
+    {
+     "annee": 2025,
+     "prix": 325.189453125
+    },
+    {
+     "annee": 2026,
+     "prix": 302.489990234375
+    }
+   ],
+   "regularite": 0.9404575377123193,
+   "cagr_hist": -0.0689111861223537,
+   "g_defaut": 0.02347219198579098,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 12.590028681292344,
+   "prix_5ans": 214.03048758196985,
+   "rendement_estime": -0.06684685567062232,
+   "prix_a_payer": 106.41097907030495,
+   "date": "2026-12-01T16:41:00+00:00"
   }
  }
 }
