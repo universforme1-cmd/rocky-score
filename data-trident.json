@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:53:31+00:00",
+ "updated": "2026-12-01T19:22:23+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -3848,6 +3848,65 @@
    "rendement_estime": -0.06436542730603045,
    "prix_a_payer": 106.41097907030495,
    "date": "2026-12-01T18:53:31+00:00"
+  },
+  "SNEX": {
+   "ticker": "SNEX",
+   "name": "StoneX Group Inc.",
+   "price": 38.1,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Financial Services",
+   "industry": "Capital Markets",
+   "cap": 4631628800.0,
+   "eps_ttm": 5.063333999999999,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2023,
+     "eps": 3.312593
+    },
+    {
+     "annee": 2024,
+     "eps": 3.537778
+    },
+    {
+     "annee": 2025,
+     "eps": 3.926667
+    },
+    {
+     "annee": 2026,
+     "eps": 4.15
+    }
+   ],
+   "prix_hist": [
+    {
+     "annee": 2023,
+     "prix": 21.87555694580078
+    },
+    {
+     "annee": 2024,
+     "prix": 29.028148651123047
+    },
+    {
+     "annee": 2025,
+     "prix": 42.279998779296875
+    },
+    {
+     "annee": 2026,
+     "prix": 38.099998474121094
+    }
+   ],
+   "regularite": 0.9867120347982196,
+   "cagr_hist": 0.07801963788648814,
+   "g_defaut": 0.0,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 5.063333999999999,
+   "prix_5ans": 86.07667799999999,
+   "rendement_estime": 0.1770423916278685,
+   "prix_a_payer": 42.795321753362124,
+   "date": "2026-12-01T19:22:23+00:00"
   }
  }
 }
