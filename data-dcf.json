@@ -965,6 +965,28 @@
     "Haussier": 23.712762726582948
    },
    "date": "2026-12-02T16:42:30+00:00"
+  },
+  "GNTX": {
+   "ticker": "GNTX",
+   "nom": "Gentex Corporation",
+   "prix": 19.9275,
+   "capi": 4091643904.0,
+   "actions": 205326516.0,
+   "fcf": 449386021.0,
+   "sbc": 39829531.0,
+   "fcf_apres_sbc": 409556490.0,
+   "p_fcf": 9.104964802632345,
+   "p_fcf_sbc": 9.99042623888099,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "rendements": {
+    "Négatif": 3.3719591496319645,
+    "Zéro": 10.009582935592631,
+    "Baissier": 22.84713764496714,
+    "Central": 27.36290526817816,
+    "Haussier": 34.87993932506402
+   },
+   "date": "2026-12-02T16:47:05+00:00"
   }
  },
  "periodes": [
@@ -1011,13 +1033,14 @@
    3
   ]
  },
- "updated": "2026-12-02T16:42:30+00:00",
+ "updated": "2026-12-02T16:47:05+00:00",
  "aliases": {
   "PNG": "PNG.V",
   "VICOR": "VICR",
   "EMCOR": "EME",
   "ADYEN": "ADYEN.AS",
   "VISTA": "VIST",
-  "NAPCO": "NSSC"
+  "NAPCO": "NSSC",
+  "GENTEX": "GNTX"
  }
 }
