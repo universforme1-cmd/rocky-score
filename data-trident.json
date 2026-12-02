@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:19:14+00:00",
+ "updated": "2026-12-02T20:19:58+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -892,40 +892,37 @@
   "LII": {
    "ticker": "LII",
    "name": "Lennox International Inc.",
-   "price": 356.02,
+   "price": 355.98,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Industrials",
    "industry": "Building Products & Equipment",
-   "cap": 12178885632.0,
-   "eps_ttm": null,
-   "eps_base_note": "",
-   "eps_hist": [],
-   "prix_hist": [
-    {
-     "annee": 2017,
-     "prix": 187.47369384765625
-    },
-    {
-     "annee": 2018,
-     "prix": 199.34046936035156
-    },
-    {
-     "annee": 2019,
-     "prix": 224.81114196777344
-    },
-    {
-     "annee": 2020,
-     "prix": 255.8169403076172
-    },
-    {
-     "annee": 2021,
-     "prix": 306.226806640625
-    },
+   "cap": 12177517568.0,
+   "eps_ttm": 21.55,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "eps_hist": [
     {
      "annee": 2022,
-     "prix": 229.8400421142578
+     "eps": 13.88
+    },
+    {
+     "annee": 2023,
+     "eps": 16.54
+    },
+    {
+     "annee": 2024,
+     "eps": 22.54
+    },
+    {
+     "annee": 2025,
+     "eps": 22.79
+    }
+   ],
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 229.84007263183594
     },
     {
      "annee": 2023,
@@ -933,28 +930,27 @@
     },
     {
      "annee": 2024,
-     "prix": 598.0178833007812
+     "prix": 598.0179443359375
     },
     {
      "annee": 2025,
-     "prix": 481.1767883300781
+     "prix": 481.17681884765625
     },
     {
      "annee": 2026,
-     "prix": 356.0199890136719
+     "prix": 355.9800109863281
     }
    ],
-   "regularite": null,
-   "cagr_hist": null,
+   "regularite": 0.9092954072685002,
+   "cagr_hist": 0.17973632807674877,
    "g_defaut": 0.0025406946128421204,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": null,
-   "prix_5ans": null,
-   "rendement_estime": null,
-   "prix_a_payer": null,
-   "date": "2026-12-02T20:19:14+00:00",
-   "nd": "BPA indisponible — historique des bénéfices introuvable (Yahoo)."
+   "eps_5ans": 21.825154463660546,
+   "prix_5ans": 371.0276258822293,
+   "rendement_estime": 0.008314772014939242,
+   "prix_a_payer": 184.46630374160205,
+   "date": "2026-12-02T20:19:58+00:00"
   },
   "APH": {
    "ticker": "APH",
