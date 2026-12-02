@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:45:06+00:00",
+ "updated": "2026-12-02T21:00:18+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -13,7 +13,8 @@
   "NVIDIA": "NVDA",
   "NAPCO": "NSSC",
   "GENTEX": "GNTX",
-  "TENCENT": "0700.HK"
+  "TENCENT": "0700.HK",
+  "VNP": "VNP.TO"
  },
  "fiches": {
   "NFLX": {
@@ -4481,6 +4482,74 @@
    "prix_a_payer": 55.455962143409714,
    "date": "2026-12-02T20:45:06+00:00",
    "devise_note": "Devises différentes : cours en USD, états financiers en EUR. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
+  },
+  "VNP.TO": {
+   "ticker": "VNP.TO",
+   "name": "5N Plus Inc.",
+   "price": 34.92,
+   "currency": "CAD",
+   "devise_fin": "USD",
+   "devise_mix": true,
+   "sector": "Basic Materials",
+   "industry": "Specialty Chemicals",
+   "cap": 3140541184.0,
+   "eps_ttm": null,
+   "eps_base_note": "",
+   "eps_hist": [],
+   "prix_hist": [
+    {
+     "annee": 2017,
+     "prix": 3.0
+    },
+    {
+     "annee": 2018,
+     "prix": 3.0999999046325684
+    },
+    {
+     "annee": 2019,
+     "prix": 2.4600000381469727
+    },
+    {
+     "annee": 2020,
+     "prix": 2.950000047683716
+    },
+    {
+     "annee": 2021,
+     "prix": 2.380000114440918
+    },
+    {
+     "annee": 2022,
+     "prix": 2.9100000858306885
+    },
+    {
+     "annee": 2023,
+     "prix": 3.7799999713897705
+    },
+    {
+     "annee": 2024,
+     "prix": 7.380000114440918
+    },
+    {
+     "annee": 2025,
+     "prix": 17.719999313354492
+    },
+    {
+     "annee": 2026,
+     "prix": 34.91999816894531
+    }
+   ],
+   "regularite": null,
+   "cagr_hist": null,
+   "g_defaut": 0.25,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": null,
+   "prix_5ans": null,
+   "rendement_estime": null,
+   "prix_a_payer": null,
+   "date": "2026-12-02T21:00:18+00:00",
+   "nd": "BPA indisponible — historique des bénéfices introuvable (Yahoo).",
+   "devise_note": "Devises différentes : cours en CAD, états financiers en USD. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
   }
  }
 }
