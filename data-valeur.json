@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:22:06+00:00",
+ "updated": "2026-12-02T20:27:42+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -3587,6 +3587,88 @@
       276.54,
       285.4,
       295.41
+     ]
+    ]
+   }
+  },
+  "ZTS": {
+   "ticker": "ZTS",
+   "nom": "Zoetis Inc.",
+   "secteur": "Healthcare",
+   "prix": 78.48,
+   "capi": 31887693824.0,
+   "actions": 406316147.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-02T20:27:42+00:00",
+   "valeur": 74.12760233896122,
+   "valeur_ponderee": 71.87518090506093,
+   "ecart": -5.545868579305269,
+   "ecart_pondere": -8.415926471634904,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": 58.99962159337081,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": 74.12760233896122,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 80.24589734895044,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 9508000000.0,
+    "marge_actuelle": 37.36853176272613,
+    "croissance_1_5": 0.33000002,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 5.075999736785889,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 0.86,
+    "beta": 1.0588789413553525,
+    "cout_fonds_propres": 9.840954972884974,
+    "cout_dette_apres_impot": 4.531321562507938,
+    "wacc": 8.648360469408564,
+    "taux_impot": 20.166987797045604,
+    "roc_actuel": 25.764982501325917,
+    "roc_stable": 17.20667148536724,
+    "ventes_sur_capital": 0.8636570079026251,
+    "dette_nette": 7706000000.0
+   },
+   "controles": {
+    "revenu_an10": 10479872430.083559,
+    "multiple_revenu_10ans": 1.10221628419053,
+    "roc_an10": 25.764982501325917,
+    "part_valeur_terminale": 51.382251559272454
+   },
+   "sensibilite": {
+    "wacc": [
+     7.65,
+     8.65,
+     9.65
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      86.38,
+      91.03,
+      96.64
+     ],
+     [
+      71.24,
+      74.13,
+      77.49
+     ],
+     [
+      60.01,
+      61.89,
+      64.03
      ]
     ]
    }
