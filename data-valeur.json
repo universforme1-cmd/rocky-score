@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T11:08:26+00:00",
+ "updated": "2026-12-02T16:38:23+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -3344,6 +3344,88 @@
      ]
     ]
    }
+  },
+  "NSSC": {
+   "ticker": "NSSC",
+   "nom": "Napco Security Technologies, Inc.",
+   "secteur": "Industrials",
+   "prix": 31.53,
+   "capi": 1127778816.0,
+   "actions": 35768437.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-02T16:38:23+00:00",
+   "valeur": 32.02127357818494,
+   "valeur_ponderee": 31.0142483377142,
+   "ecart": 1.5581147421025676,
+   "ecart_pondere": -1.6357490082010817,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": 22.344639139923814,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": 32.02127357818494,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 37.6698070545631,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 203128000.0,
+    "marge_actuelle": 30.085463353156634,
+    "croissance_1_5": 7.369999600000001,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 5.072000026702881,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 0.87,
+    "beta": 0.8734435315174931,
+    "cout_fonds_propres": 9.0024959185316,
+    "cout_dette_apres_impot": 5.922272502205994,
+    "wacc": 8.988515675090873,
+    "taux_impot": 13.188618014880483,
+    "roc_actuel": 77.20722379536373,
+    "roc_stable": 30.0,
+    "ventes_sur_capital": 2.95613703175481,
+    "dette_nette": -129474000.0
+   },
+   "controles": {
+    "revenu_an10": 360160707.09324235,
+    "multiple_revenu_10ans": 1.773072678770245,
+    "roc_an10": 77.20722379536375,
+    "part_valeur_terminale": 56.6984496845423
+   },
+   "sensibilite": {
+    "wacc": [
+     7.99,
+     8.99,
+     9.99
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      35.63,
+      37.42,
+      39.55
+     ],
+     [
+      30.83,
+      32.02,
+      33.4
+     ],
+     [
+      27.25,
+      28.07,
+      29.01
+     ]
+    ]
+   }
   }
  },
  "aliases": {
@@ -3351,6 +3433,7 @@
   "VICOR": "VICR",
   "EMCOR": "EME",
   "ADYEN": "ADYEN.AS",
-  "VISTA": "VIST"
+  "VISTA": "VIST",
+  "NAPCO": "NSSC"
  }
 }
