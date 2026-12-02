@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:30:21+00:00",
+ "updated": "2026-12-02T16:35:07+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -11,7 +11,8 @@
   "ZYL": "2190.HK",
   "XYLEM": "XYL",
   "NVIDIA": "NVDA",
-  "NAPCO": "NSSC"
+  "NAPCO": "NSSC",
+  "GENTEX": "GNTX"
  },
  "fiches": {
   "NFLX": {
@@ -4157,6 +4158,69 @@
    "rendement_estime": -0.033624736068106564,
    "prix_a_payer": 13.253757330031002,
    "date": "2026-12-02T16:30:21+00:00"
+  },
+  "GNTX": {
+   "ticker": "GNTX",
+   "name": "Gentex Corporation",
+   "price": 19.95,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Consumer Cyclical",
+   "industry": "Auto Parts",
+   "cap": 4096264192.0,
+   "eps_ttm": 1.86,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 1.36
+    },
+    {
+     "annee": 2023,
+     "eps": 1.84
+    },
+    {
+     "annee": 2024,
+     "eps": 1.76
+    },
+    {
+     "annee": 2025,
+     "eps": 1.74
+    }
+   ],
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 25.365039825439453
+    },
+    {
+     "annee": 2023,
+     "prix": 30.883577346801758
+    },
+    {
+     "annee": 2024,
+     "prix": 27.57575798034668
+    },
+    {
+     "annee": 2025,
+     "prix": 22.783329010009766
+    },
+    {
+     "annee": 2026,
+     "prix": 19.950000762939453
+    }
+   ],
+   "regularite": 0.43136213004238066,
+   "cagr_hist": 0.08560069654394842,
+   "g_defaut": 0.08618470510111664,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 2.8121038795520916,
+   "prix_5ans": 47.805765952385556,
+   "rendement_estime": 0.19098824813699466,
+   "prix_a_payer": 23.76791464464119,
+   "date": "2026-12-02T16:35:07+00:00"
   }
  }
 }
