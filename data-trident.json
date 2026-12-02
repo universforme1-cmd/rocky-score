@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:31:25+00:00",
+ "updated": "2026-12-02T20:45:06+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -4417,6 +4417,70 @@
    "rendement_estime": 0.14700142060715393,
    "prix_a_payer": 103.19897494586603,
    "date": "2026-12-02T20:31:25+00:00"
+  },
+  "PRYMY": {
+   "ticker": "PRYMY",
+   "name": "Prysmian S.p.A.",
+   "price": 58.46,
+   "currency": "USD",
+   "devise_fin": "EUR",
+   "devise_mix": true,
+   "sector": "Industrials",
+   "industry": "Electrical Equipment & Parts",
+   "cap": 34998214656.0,
+   "eps_ttm": 2.15,
+   "eps_base_note": "dernier BPA annuel (Yahoo) — trimestriel écarté (incohérent)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 0.95
+    },
+    {
+     "annee": 2023,
+     "eps": 0.92
+    },
+    {
+     "annee": 2024,
+     "eps": 1.26
+    },
+    {
+     "annee": 2025,
+     "eps": 2.15
+    }
+   ],
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 17.56059455871582
+    },
+    {
+     "annee": 2023,
+     "prix": 21.902626037597656
+    },
+    {
+     "annee": 2024,
+     "prix": 31.133285522460938
+    },
+    {
+     "annee": 2025,
+     "prix": 49.88603210449219
+    },
+    {
+     "annee": 2026,
+     "prix": 58.459999084472656
+    }
+   ],
+   "regularite": 0.8250978094070623,
+   "cagr_hist": 0.3129200628641151,
+   "g_defaut": 0.25,
+   "g_source": "CAGR historique du BPA (plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 6.561279296875,
+   "prix_5ans": 111.541748046875,
+   "rendement_estime": 0.1379304713626377,
+   "prix_a_payer": 55.455962143409714,
+   "date": "2026-12-02T20:45:06+00:00",
+   "devise_note": "Devises différentes : cours en USD, états financiers en EUR. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
   }
  }
 }
