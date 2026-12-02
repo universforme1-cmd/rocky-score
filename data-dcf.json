@@ -943,6 +943,28 @@
     "Haussier": 24.23764180005924
    },
    "date": "2026-11-30T20:47:10+00:00"
+  },
+  "NSSC": {
+   "ticker": "NSSC",
+   "nom": "Napco Security Technologies, Inc.",
+   "prix": 31.53,
+   "capi": 1127778816.0,
+   "actions": 35768437.0,
+   "fcf": 50101000.0,
+   "sbc": 953000.0,
+   "fcf_apres_sbc": 49148000.0,
+   "p_fcf": 22.51010590606974,
+   "p_fcf_sbc": 22.94658614796126,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "rendements": {
+    "Négatif": -3.1685295221222267,
+    "Zéro": 4.357946727029146,
+    "Baissier": 14.078917441971617,
+    "Central": 18.003190697694084,
+    "Haussier": 23.712762726582948
+   },
+   "date": "2026-12-02T16:42:30+00:00"
   }
  },
  "periodes": [
@@ -989,12 +1011,13 @@
    3
   ]
  },
- "updated": "2026-12-01T11:03:27+00:00",
+ "updated": "2026-12-02T16:42:30+00:00",
  "aliases": {
   "PNG": "PNG.V",
   "VICOR": "VICR",
   "EMCOR": "EME",
   "ADYEN": "ADYEN.AS",
-  "VISTA": "VIST"
+  "VISTA": "VIST",
+  "NAPCO": "NSSC"
  }
 }
