@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:41:36+00:00",
+ "updated": "2026-12-02T17:46:58+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -14,59 +14,59 @@
    "ticker": "NVDA",
    "nom": "NVIDIA Corporation",
    "secteur": "Technology",
-   "prix": 152.55,
-   "capi": 3683624943616.0,
+   "prix": 151.945,
+   "capi": 3669015920640.0,
    "actions": 24147000000.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:16+00:00",
-   "valeur": 309.4319968774195,
-   "valeur_ponderee": 287.6449958070955,
-   "ecart": 102.83972263351001,
-   "ecart_pondere": 88.55784713673908,
+   "date": "2026-12-02T17:46:46+00:00",
+   "valeur": 375.5908545251198,
+   "valeur_ponderee": 349.2449659557081,
+   "ecart": 147.18868967397404,
+   "ecart_pondere": 129.84959423193138,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 122.22805251436573,
+     "valeur": 148.7167844817105,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 309.4319968774195,
+     "valeur": 375.5908545251198,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 409.48793695917726,
+     "valeur": 497.08137029088243,
      "proba": 25
     }
    },
    "hypotheses": {
-    "revenus": 245963000000.0,
-    "marge_actuelle": 65.68833523741375,
+    "revenus": 302969000000.0,
+    "marge_actuelle": 65.21426284537361,
     "croissance_1_5": 30.0,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.0289120371541738,
-    "cout_fonds_propres": 9.553104026049983,
-    "cout_dette_apres_impot": 4.635008781073906,
-    "wacc": 9.502428289936322,
-    "taux_impot": 16.078057223890557,
-    "roc_actuel": 66.1856255913291,
+    "beta": 1.0289509274223783,
+    "cout_fonds_propres": 9.698279013183416,
+    "cout_dette_apres_impot": 4.758505732891611,
+    "wacc": 9.647179338096558,
+    "taux_impot": 16.046120899784107,
+    "roc_actuel": 80.96767388801244,
     "roc_stable": 30.0,
-    "ventes_sur_capital": 1.2006042974432067,
+    "ventes_sur_capital": 1.4788642332060957,
     "dette_nette": -24118000000.0
    },
    "controles": {
-    "revenu_an10": 1699989888615.758,
-    "multiple_revenu_10ans": 6.911567547215467,
-    "roc_an10": 66.1856255913291,
-    "part_valeur_terminale": 68.11377619696364
+    "revenu_an10": 2093990708212.3232,
+    "multiple_revenu_10ans": 6.911567547215468,
+    "roc_an10": 80.96767388801244,
+    "part_valeur_terminale": 66.337996013906
    },
    "sensibilite": {
     "wacc": [
-     8.5,
-     9.5,
-     10.5
+     8.65,
+     9.65,
+     10.65
     ],
     "g": [
      2.0,
@@ -75,19 +75,19 @@
     ],
     "valeurs": [
      [
-      353.21,
-      374.17,
-      398.79
+      427.29,
+      451.55,
+      479.93
      ],
      [
-      295.17,
-      309.43,
-      325.77
+      358.95,
+      375.59,
+      394.59
      ],
      [
-      251.39,
-      261.48,
-      272.84
+      307.09,
+      318.94,
+      332.23
      ]
     ]
    }
@@ -96,27 +96,27 @@
    "ticker": "MSFT",
    "nom": "Microsoft Corporation",
    "secteur": "Technology",
-   "prix": 487.2,
-   "capi": 3618042019840.0,
+   "prix": 474.8,
+   "capi": 3525957124096.0,
    "actions": 7426194552.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:06+00:00",
-   "valeur": 525.9644748573523,
-   "valeur_ponderee": 519.5693953467626,
-   "ecart": 7.956583509308768,
-   "ecart_pondere": 6.6439645621433785,
+   "date": "2026-12-02T17:46:33+00:00",
+   "valeur": 512.5756863180247,
+   "valeur_ponderee": 506.53303829906145,
+   "ecart": 7.956126014748266,
+   "ecart_pondere": 6.683453727687749,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 274.37383459650016,
+     "valeur": 269.23415819748146,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 525.9644748573523,
+     "valeur": 512.5756863180247,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 751.9747970758453,
+     "valeur": 731.7466223627149,
      "proba": 25
     }
    },
@@ -125,16 +125,16 @@
     "marge_actuelle": 47.10444659325434,
     "croissance_1_5": 20.84,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.032951730411201,
-    "cout_fonds_propres": 9.571282645706605,
-    "cout_dette_apres_impot": 4.435884545338702,
-    "wacc": 9.49135735922062,
+    "beta": 1.033289981474003,
+    "cout_fonds_propres": 9.71780475641573,
+    "cout_dette_apres_impot": 4.552343569583461,
+    "wacc": 9.635345525727834,
     "taux_impot": 19.683420990393387,
     "roc_actuel": 28.283380652669234,
-    "roc_stable": 18.887369005944926,
+    "roc_stable": 18.959363089198533,
     "ventes_sur_capital": 0.7475912519016432,
     "dette_nette": -7094000000.0
    },
@@ -142,13 +142,13 @@
     "revenu_an10": 1419008838508.814,
     "multiple_revenu_10ans": 4.095913748239443,
     "roc_an10": 28.283380652669234,
-    "part_valeur_terminale": 70.7327755237236
+    "part_valeur_terminale": 70.23122744708907
    },
    "sensibilite": {
     "wacc": [
-     8.49,
-     9.49,
-     10.49
+     8.64,
+     9.64,
+     10.64
     ],
     "g": [
      2.0,
@@ -157,19 +157,19 @@
     ],
     "valeurs": [
      [
-      608.44,
-      639.43,
-      675.72
+      591.83,
+      620.97,
+      654.96
      ],
      [
-      505.7,
-      525.96,
-      549.09
+      493.4,
+      512.58,
+      534.4
      ],
      [
-      428.44,
-      442.18,
-      457.56
+      419.01,
+      432.08,
+      446.67
      ]
     ]
    }
@@ -178,12 +178,12 @@
    "ticker": "MA",
    "nom": "Mastercard Incorporated",
    "secteur": "Financial Services",
-   "prix": 663.77,
-   "capi": 578260566016.0,
+   "prix": 674.49,
+   "capi": 587599577088.0,
    "actions": 864657109.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:05+00:00",
+   "date": "2026-12-02T17:46:31+00:00",
    "nd": "Entreprise financière : le DCF sur flux à l'entreprise ne s'applique pas (Damodaran évalue les financières par les flux aux actionnaires / dividendes)."
   },
   "AVGO": {
@@ -272,54 +272,54 @@
    "ticker": "BKNG",
    "nom": "Booking Holdings Inc.",
    "secteur": "Consumer Cyclical",
-   "prix": 149.9,
-   "capi": 111480815616.0,
+   "prix": 151.49,
+   "capi": 112663306240.0,
    "actions": 743701257.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:06+00:00",
+   "date": "2026-12-02T17:46:32+00:00",
    "nd": "Capital investi comptable négatif ou nul (capitaux propres comptables négatifs, effet des rachats massifs) : la méthode exige un capital investi reconstruit — valeur non calculée."
   },
   "DELL": {
    "ticker": "DELL",
    "nom": "Dell Technologies Inc.",
    "secteur": "Technology",
-   "prix": 328.4,
-   "capi": 208800890880.0,
+   "prix": 355.87,
+   "capi": 226266677248.0,
    "actions": 315433188.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:14+00:00",
-   "valeur": 1151.8210760995646,
-   "valeur_ponderee": 1168.7864239249407,
-   "ecart": 250.73723389146306,
-   "ecart_pondere": 255.90329595765553,
+   "date": "2026-12-02T17:46:43+00:00",
+   "valeur": 1150.5332823210804,
+   "valeur_ponderee": 1170.8913346288753,
+   "ecart": 223.3015658305225,
+   "ecart_pondere": 229.02220884842083,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 363.64637316571867,
+     "valeur": 359.28459089848195,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 1151.8210760995646,
+     "valeur": 1150.5332823210804,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 2007.8571703349146,
+     "valeur": 2023.2141829748584,
      "proba": 25
     }
    },
    "hypotheses": {
     "revenus": 151197000000.0,
     "marge_actuelle": 9.621222643306416,
-    "croissance_1_5": 21.23,
+    "croissance_1_5": 21.82,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.158627062520822,
-    "cout_fonds_propres": 10.1368216401999,
-    "cout_dette_apres_impot": 4.547412431729202,
-    "wacc": 9.344915363590397,
+    "beta": 1.147926279319952,
+    "cout_fonds_propres": 10.2336680967225,
+    "cout_dette_apres_impot": 4.666799491790124,
+    "wacc": 9.497789129180962,
     "taux_impot": 17.664085679137422,
     "roc_actuel": 55.78670450049316,
     "roc_stable": 30.0,
@@ -327,16 +327,16 @@
     "dette_nette": 22897000000.0
    },
    "controles": {
-    "revenu_an10": 633688119003.9951,
-    "multiple_revenu_10ans": 4.191142145703917,
-    "roc_an10": 31.507379960870946,
-    "part_valeur_terminale": 73.0200512280176
+    "revenu_an10": 656027181819.1813,
+    "multiple_revenu_10ans": 4.338890201652025,
+    "roc_an10": 31.361732504353164,
+    "part_valeur_terminale": 72.99364891897184
    },
    "sensibilite": {
     "wacc": [
-     8.34,
-     9.34,
-     10.34
+     8.5,
+     9.5,
+     10.5
     ],
     "g": [
      2.0,
@@ -345,19 +345,19 @@
     ],
     "valeurs": [
      [
-      1337.22,
-      1426.99,
-      1533.32
+      1333.95,
+      1421.06,
+      1523.79
      ],
      [
-      1091.72,
-      1151.82,
-      1221.22
+      1091.81,
+      1150.53,
+      1218.12
      ],
      [
-      908.32,
-      950.2,
-      997.63
+      909.99,
+      951.12,
+      997.59
      ]
     ]
    }
@@ -448,27 +448,27 @@
    "ticker": "CLS",
    "nom": "Celestica Inc.",
    "secteur": "Technology",
-   "prix": 220.35,
-   "capi": 27788738560.0,
+   "prix": 230.44,
+   "capi": 29061206016.0,
    "actions": 126111808.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:25+00:00",
-   "valeur": 490.25513750192056,
-   "valeur_ponderee": 481.4520590634347,
-   "ecart": 122.48928409435922,
-   "ecart_pondere": 118.4942405552234,
+   "date": "2026-12-02T17:46:56+00:00",
+   "valeur": 476.7939243203272,
+   "valeur_ponderee": 468.49901876400025,
+   "ecart": 106.90588626988684,
+   "ecart_pondere": 103.30629177399766,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 144.11055849027957,
+     "valeur": 141.53232796132048,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 490.25513750192056,
+     "valeur": 476.7939243203272,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 801.1874027596183,
+     "valeur": 778.875898454026,
      "proba": 25
     }
    },
@@ -477,16 +477,16 @@
     "marge_actuelle": 8.286250287983675,
     "croissance_1_5": 30.0,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.0457332421108498,
-    "cout_fonds_propres": 9.628799448355025,
-    "cout_dette_apres_impot": 4.728902559562237,
-    "wacc": 9.48855545063642,
+    "beta": 1.044606492136833,
+    "cout_fonds_propres": 9.768729054398463,
+    "cout_dette_apres_impot": 4.853054433265502,
+    "wacc": 9.634025119679427,
     "taux_impot": 14.378006872852234,
     "roc_actuel": 42.10990812888472,
-    "roc_stable": 25.79923178976057,
+    "roc_stable": 25.871966624282074,
     "ventes_sur_capital": 3.5,
     "dette_nette": -3142500000.0
    },
@@ -494,13 +494,13 @@
     "revenu_an10": 125999258699.2474,
     "multiple_revenu_10ans": 6.911567547215467,
     "roc_an10": 26.399171965610613,
-    "part_valeur_terminale": 81.50275009880559
+    "part_valeur_terminale": 81.15928652756608
    },
    "sensibilite": {
     "wacc": [
-     8.49,
-     9.49,
-     10.49
+     8.63,
+     9.63,
+     10.63
     ],
     "g": [
      2.0,
@@ -509,19 +509,19 @@
     ],
     "valeurs": [
      [
-      567.6,
-      602.9,
-      644.52
+      550.98,
+      584.21,
+      623.22
      ],
      [
-      466.7,
-      490.26,
-      517.35
+      454.48,
+      476.79,
+      502.38
      ],
      [
-      391.41,
-      407.73,
-      426.16
+      382.12,
+      397.66,
+      415.15
      ]
     ]
    }
@@ -530,27 +530,27 @@
    "ticker": "MLI",
    "nom": "Mueller Industries, Inc.",
    "secteur": "Industrials",
-   "prix": 54.16,
-   "capi": 11805492224.0,
+   "prix": 53.6,
+   "capi": 11683426304.0,
    "actions": 217974381.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:17+00:00",
-   "valeur": 85.8162902865252,
-   "valeur_ponderee": 83.55905159333737,
-   "ecart": 58.44957586138333,
-   "ecart_pondere": 54.28185301576325,
+   "date": "2026-12-02T17:46:46+00:00",
+   "valeur": 83.87130580891282,
+   "valeur_ponderee": 81.71889475612906,
+   "ecart": 56.47631680767318,
+   "ecart_pondere": 52.4606245450169,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 52.804484737865984,
+     "valeur": 51.971246076060226,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 85.8162902865252,
+     "valeur": 83.87130580891282,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 109.7991410624331,
+     "valeur": 107.16172133063037,
      "proba": 25
     }
    },
@@ -559,16 +559,16 @@
     "marge_actuelle": 20.68665356100898,
     "croissance_1_5": 10.870000000000001,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 0.87,
-    "beta": 0.8714718112904293,
-    "cout_fonds_propres": 8.844623009663133,
-    "cout_dette_apres_impot": 4.159126346055576,
-    "wacc": 8.83412065011848,
+    "beta": 0.8714871884575853,
+    "cout_fonds_propres": 8.98969218784185,
+    "cout_dette_apres_impot": 4.268319403499165,
+    "wacc": 8.978999097227275,
     "taux_impot": 24.69443323656141,
     "roc_actuel": 37.87944253120783,
-    "roc_stable": 23.356781590663157,
+    "roc_stable": 23.42922081421755,
     "ventes_sur_capital": 2.4315670858545126,
     "dette_nette": -1454378000.0
    },
@@ -576,13 +576,13 @@
     "revenu_an10": 11119266097.289148,
     "multiple_revenu_10ans": 2.2230035874866925,
     "roc_an10": 37.87944253120784,
-    "part_valeur_terminale": 62.228715727563596
+    "part_valeur_terminale": 61.568557156301814
    },
    "sensibilite": {
     "wacc": [
-     7.83,
-     8.83,
-     9.83
+     7.98,
+     8.98,
+     9.98
     ],
     "g": [
      2.0,
@@ -591,19 +591,19 @@
     ],
     "valeurs": [
      [
-      97.12,
-      102.33,
-      108.57
+      94.7,
+      99.58,
+      105.4
      ],
      [
-      82.44,
-      85.82,
-      89.74
+      80.68,
+      83.87,
+      87.56
      ],
      [
-      71.59,
-      73.88,
-      76.48
+      70.26,
+      72.43,
+      74.9
      ]
     ]
    }
@@ -612,27 +612,27 @@
    "ticker": "TTMI",
    "nom": "TTM Technologies, Inc.",
    "secteur": "Technology",
-   "prix": 67.03,
-   "capi": 7063321088.0,
+   "prix": 72.1192,
+   "capi": 7599598592.0,
    "actions": 105375520.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:16+00:00",
-   "valeur": 67.8060239379428,
-   "valeur_ponderee": 71.8873994755358,
-   "ecart": 1.157726298586903,
-   "ecart_pondere": 7.246605214882584,
+   "date": "2026-12-02T17:46:45+00:00",
+   "valeur": 64.26318497662966,
+   "valeur_ponderee": 68.33988092189037,
+   "ecart": -10.893097848243393,
+   "ecart_pondere": -5.240378537351543,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 18.51994582571898,
+     "valeur": 17.57416116073596,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 67.8060239379428,
+     "valeur": 64.26318497662966,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 133.41760420053862,
+     "valeur": 127.2589925735662,
      "proba": 25
     }
    },
@@ -641,16 +641,16 @@
     "marge_actuelle": 11.121086775655954,
     "croissance_1_5": 30.0,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.2199655822623414,
-    "cout_fonds_propres": 10.412844979036736,
-    "cout_dette_apres_impot": 4.317713326500283,
-    "wacc": 9.190815178126506,
+    "beta": 1.2058546996883008,
+    "cout_fonds_propres": 10.494345988380068,
+    "cout_dette_apres_impot": 4.431069901910074,
+    "wacc": 9.34827198652559,
     "taux_impot": 21.823041158026207,
     "roc_actuel": 11.330862675131925,
-    "roc_stable": 10.260838926629216,
+    "roc_stable": 10.339567330828759,
     "ventes_sur_capital": 1.3032777313832422,
     "dette_nette": 894925000.0
    },
@@ -658,13 +658,13 @@
     "revenu_an10": 26458897442.08799,
     "multiple_revenu_10ans": 6.911567547215467,
     "roc_an10": 11.330862675131925,
-    "part_valeur_terminale": 137.61005309757837
+    "part_valeur_terminale": 139.31667623738252
    },
    "sensibilite": {
     "wacc": [
-     8.19,
-     9.19,
-     10.19
+     8.35,
+     9.35,
+     10.35
     ],
     "g": [
      2.0,
@@ -673,19 +673,19 @@
     ],
     "valeurs": [
      [
-      93.22,
-      97.58,
-      102.65
+      88.48,
+      92.44,
+      97.03
      ],
      [
-      65.81,
-      67.81,
-      70.03
+      62.45,
+      64.26,
+      66.27
      ],
      [
-      46.05,
-      46.77,
-      47.53
+      43.59,
+      44.23,
+      44.89
      ]
     ]
    }
@@ -776,27 +776,27 @@
    "ticker": "VRT",
    "nom": "Vertiv Holdings Co",
    "secteur": "Industrials",
-   "prix": 187.74,
-   "capi": 72291246080.0,
+   "prix": 200.3,
+   "capi": 77127606272.0,
    "actions": 385060421.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:11+00:00",
-   "valeur": 327.38838800210374,
-   "valeur_ponderee": 308.79598957578645,
-   "ecart": 74.38392883887491,
-   "ecart_pondere": 64.48065919664772,
+   "date": "2026-12-02T17:46:39+00:00",
+   "valeur": 317.91467037693764,
+   "valeur_ponderee": 300.02374349135005,
+   "ecart": 58.71925630401278,
+   "ecart_pondere": 49.78719095923616,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 113.32226958877708,
+     "valeur": 110.96525508891881,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 327.38838800210374,
+     "valeur": 317.91467037693764,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 467.0849127101612,
+     "valeur": 453.30037812260605,
      "proba": 25
     }
    },
@@ -805,16 +805,16 @@
     "marge_actuelle": 20.35207294573289,
     "croissance_1_5": 30.0,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 0.87,
-    "beta": 0.9023958879834788,
-    "cout_fonds_propres": 8.983781354781856,
-    "cout_dette_apres_impot": 4.428870429186374,
-    "wacc": 8.781656368533527,
+    "beta": 0.9003644728961852,
+    "cout_fonds_propres": 9.119639967815548,
+    "cout_dette_apres_impot": 4.545145305914511,
+    "wacc": 8.928843976862469,
     "taux_impot": 19.810419294423422,
     "roc_actuel": 41.58884164080212,
-    "roc_stable": 25.18524900466782,
+    "roc_stable": 25.258842808832295,
     "ventes_sur_capital": 2.548298103823438,
     "dette_nette": -354800000.0
    },
@@ -822,13 +822,13 @@
     "revenu_an10": 90656266889.8064,
     "multiple_revenu_10ans": 6.911567547215467,
     "roc_an10": 41.58884164080213,
-    "part_valeur_terminale": 74.54982148667345
+    "part_valeur_terminale": 74.03622709640271
    },
    "sensibilite": {
     "wacc": [
-     7.78,
-     8.78,
-     9.78
+     7.93,
+     8.93,
+     9.93
     ],
     "g": [
      2.0,
@@ -837,19 +837,19 @@
     ],
     "valeurs": [
      [
-      380.6,
-      407.05,
-      438.86
+      368.75,
+      393.51,
+      423.12
      ],
      [
-      310.24,
-      327.39,
-      347.37
+      301.73,
+      317.91,
+      336.7
      ],
      [
-      258.8,
-      270.47,
-      283.75
+      252.43,
+      263.51,
+      276.09
      ]
     ]
    }
@@ -1022,59 +1022,59 @@
    "ticker": "CAT",
    "nom": "Caterpillar Inc.",
    "secteur": "Industrials",
-   "prix": 572.28,
-   "capi": 261872009216.0,
+   "prix": 595.59,
+   "capi": 272538533888.0,
    "actions": 457594174.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:20+00:00",
-   "valeur": 405.44852741422955,
-   "valeur_ponderee": 399.42420526902913,
-   "ecart": -29.152071116546175,
-   "ecart_pondere": -30.204758987029223,
+   "date": "2026-12-02T17:46:50+00:00",
+   "valeur": 388.86562394922527,
+   "valeur_ponderee": 383.1534834262905,
+   "ecart": -34.70917511220383,
+   "ecart_pondere": -35.6682477163333,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 211.89548357967922,
+     "valeur": 205.2437267610199,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 405.44852741422955,
+     "valeur": 388.86562394922527,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 574.9042826679781,
+     "valeur": 549.6389590456916,
      "proba": 25
     }
    },
    "hypotheses": {
     "revenus": 77773000000.0,
     "marge_actuelle": 18.327697272832474,
-    "croissance_1_5": 11.61,
+    "croissance_1_5": 11.44,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 0.87,
-    "beta": 0.9861141369354283,
-    "cout_fonds_propres": 9.360513475065629,
-    "cout_dette_apres_impot": 4.270531359395304,
-    "wacc": 8.611270543562725,
+    "beta": 0.9815696995352522,
+    "cout_fonds_propres": 9.48506348769135,
+    "cout_dette_apres_impot": 4.382649226765056,
+    "wacc": 8.759204089000896,
     "taux_impot": 22.677322677322678,
     "roc_actuel": 18.75853021117254,
-    "roc_stable": 13.684900377367631,
+    "roc_stable": 13.758867150086719,
     "ventes_sur_capital": 1.3236830908007828,
     "dette_nette": 37272000000.0
    },
    "controles": {
-    "revenu_an10": 181209723352.17957,
-    "multiple_revenu_10ans": 2.329982427734298,
-    "roc_an10": 18.75853021117254,
-    "part_valeur_terminale": 69.16866109408262
+    "revenu_an10": 179268005437.30353,
+    "multiple_revenu_10ans": 2.3050159494593694,
+    "roc_an10": 18.758530211172538,
+    "part_valeur_terminale": 68.31283619197247
    },
    "sensibilite": {
     "wacc": [
-     7.61,
-     8.61,
-     9.61
+     7.76,
+     8.76,
+     9.76
     ],
     "g": [
      2.0,
@@ -1083,19 +1083,19 @@
     ],
     "valeurs": [
      [
-      491.22,
-      519.27,
-      552.97
+      470.01,
+      495.74,
+      526.46
      ],
      [
-      388.93,
-      405.45,
-      424.59
+      373.59,
+      388.87,
+      406.49
      ],
      [
-      314.42,
-      324.51,
-      335.88
+      302.88,
+      312.26,
+      322.8
      ]
     ]
    }
@@ -1514,63 +1514,63 @@
    "ticker": "SPGI",
    "nom": "S&P Global Inc.",
    "secteur": "Financial Services",
-   "prix": 462.05,
-   "capi": 133948293120.0,
+   "prix": 468.07,
+   "capi": 135693492224.0,
    "actions": 289900000.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:05+00:00",
+   "date": "2026-12-02T17:46:31+00:00",
    "nd": "Entreprise financière : le DCF sur flux à l'entreprise ne s'applique pas (Damodaran évalue les financières par les flux aux actionnaires / dividendes)."
   },
   "HLNE": {
    "ticker": "HLNE",
    "nom": "Hamilton Lane Incorporated",
    "secteur": "Financial Services",
-   "prix": 88.88,
-   "capi": 6007557120.0,
+   "prix": 88.77,
+   "capi": 6000121856.0,
    "actions": 43993851.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:07+00:00",
+   "date": "2026-12-02T17:46:34+00:00",
    "nd": "Entreprise financière : le DCF sur flux à l'entreprise ne s'applique pas (Damodaran évalue les financières par les flux aux actionnaires / dividendes)."
   },
   "TSM": {
    "ticker": "TSM",
    "nom": "Taiwan Semiconductor Manufacturing Company Limited",
    "secteur": "Technology",
-   "prix": 365.37,
-   "capi": 1894981566464.0,
+   "prix": 373.12,
+   "capi": 1935176761344.0,
    "actions": 5186472994.0,
    "devise": "USD",
    "devise_fin": "TWD",
-   "date": "2026-12-01T11:08:08+00:00",
+   "date": "2026-12-02T17:46:35+00:00",
    "nd": "Devises différentes : cours en USD, états financiers en TWD — non converti, valeur non calculée."
   },
   "FIX": {
    "ticker": "FIX",
    "nom": "Comfort Systems USA, Inc.",
    "secteur": "Industrials",
-   "prix": 1153.02,
-   "capi": 40339447808.0,
+   "prix": 1251.465,
+   "capi": 43783634944.0,
    "actions": 34985904.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:08+00:00",
-   "valeur": 2420.7297833734656,
-   "valeur_ponderee": 2448.173456805795,
-   "ecart": 109.94690320839754,
-   "ecart_pondere": 112.3270590974827,
+   "date": "2026-12-02T17:46:35+00:00",
+   "valeur": 2353.949851858941,
+   "valeur_ponderee": 2381.398465341756,
+   "ecart": 88.09554017562947,
+   "ecart_pondere": 90.28885868496172,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 892.374411531266,
+     "valeur": 875.4231874140174,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 2420.7297833734656,
+     "valeur": 2353.949851858941,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 4058.859848944983,
+     "valeur": 3942.270970235125,
      "proba": 25
     }
    },
@@ -1579,13 +1579,13 @@
     "marge_actuelle": 16.656338490565165,
     "croissance_1_5": 26.85,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 0.87,
-    "beta": 0.8762692731574335,
-    "cout_fonds_propres": 8.866211588064651,
-    "cout_dette_apres_impot": 4.287743564851068,
-    "wacc": 8.824104830287851,
+    "beta": 0.8757761083028361,
+    "cout_fonds_propres": 9.008992327145478,
+    "cout_dette_apres_impot": 4.400313318790904,
+    "wacc": 8.969913590518603,
     "taux_impot": 22.365676725926097,
     "roc_actuel": 104.53304631452394,
     "roc_stable": 30.0,
@@ -1596,13 +1596,13 @@
     "revenu_an10": 72694780129.29846,
     "multiple_revenu_10ans": 5.795480438713374,
     "roc_an10": 50.16705830756837,
-    "part_valeur_terminale": 72.31463872235179
+    "part_valeur_terminale": 71.76720141614759
    },
    "sensibilite": {
     "wacc": [
-     7.82,
-     8.82,
-     9.82
+     7.97,
+     8.97,
+     9.97
     ],
     "g": [
      2.0,
@@ -1611,19 +1611,19 @@
     ],
     "valeurs": [
      [
-      2788.81,
-      2981.72,
-      3213.65
+      2705.92,
+      2886.67,
+      3102.86
      ],
      [
-      2294.23,
-      2420.73,
-      2568.22
+      2234.48,
+      2353.95,
+      2492.73
      ],
      [
-      1931.41,
-      2018.42,
-      2117.62
+      1886.53,
+      1969.19,
+      2063.15
      ]
     ]
    }
@@ -1632,59 +1632,59 @@
    "ticker": "FLEX",
    "nom": "Flex Ltd.",
    "secteur": "Technology",
-   "prix": 75.27,
-   "capi": 27809312768.0,
+   "prix": 79.655,
+   "capi": 29429399552.0,
    "actions": 369460804.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:09+00:00",
-   "valeur": 42.146222015071054,
-   "valeur_ponderee": 50.870469047056424,
-   "ecart": -44.00661350462195,
-   "ecart_pondere": -32.416010300177454,
+   "date": "2026-12-02T17:46:36+00:00",
+   "valeur": 81.88513916009005,
+   "valeur_ponderee": 90.01964837009653,
+   "ecart": 2.7997478627707517,
+   "ecart_pondere": 13.011924386537599,
    "scenarios": {
     "Pessimiste": {
-     "valeur": -6.576406911583112,
+     "valeur": 0.8411772617885718,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 42.146222015071054,
+     "valeur": 81.88513916009005,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 125.76583906966668,
+     "valeur": 195.4671378984175,
      "proba": 25
     }
    },
    "hypotheses": {
-    "revenus": 23026000000.0,
-    "marge_actuelle": 5.233214626943456,
+    "revenus": 29830000000.0,
+    "marge_actuelle": 5.172644988266845,
     "croissance_1_5": 30.0,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.1842028523217025,
-    "cout_fonds_propres": 10.251912694303861,
-    "cout_dette_apres_impot": 4.3196974068257346,
-    "wacc": 9.20160150937095,
-    "taux_impot": 25.17412935323383,
-    "roc_actuel": 10.355481122011398,
-    "roc_stable": 9.778541315691173,
-    "ventes_sur_capital": 2.6445388767658207,
+    "beta": 1.1756473300912083,
+    "cout_fonds_propres": 10.358412825193152,
+    "cout_dette_apres_impot": 4.442003036806126,
+    "wacc": 9.358822845080653,
+    "taux_impot": 24.940805051302288,
+    "roc_actuel": 13.301520363597172,
+    "roc_stable": 11.330171604338911,
+    "ventes_sur_capital": 3.425979097278052,
     "dette_nette": 2900000000.0
    },
    "controles": {
-    "revenu_an10": 159145754342.18335,
-    "multiple_revenu_10ans": 6.911567547215467,
-    "roc_an10": 10.355481122011396,
-    "part_valeur_terminale": 159.27278497637278
+    "revenu_an10": 206172059933.4374,
+    "multiple_revenu_10ans": 6.911567547215468,
+    "roc_an10": 13.301520363597167,
+    "part_valeur_terminale": 114.94435374642293
    },
    "sensibilite": {
     "wacc": [
-     8.2,
-     9.2,
-     10.2
+     8.36,
+     9.36,
+     10.36
     ],
     "g": [
      2.0,
@@ -1693,19 +1693,19 @@
     ],
     "valeurs": [
      [
-      61.54,
-      64.33,
-      67.55
+      106.18,
+      111.27,
+      117.18
      ],
      [
-      41.05,
-      42.15,
-      43.35
+      79.18,
+      81.89,
+      84.92
      ],
      [
-      26.35,
-      26.56,
-      26.73
+      59.45,
+      60.82,
+      62.31
      ]
     ]
    }
@@ -1714,27 +1714,27 @@
    "ticker": "NFLX",
    "nom": "Netflix, Inc.",
    "secteur": "Communication Services",
-   "prix": 61.58,
-   "capi": 252867559424.0,
+   "prix": 60.225,
+   "capi": 247303471104.0,
    "actions": 4106325903.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:10+00:00",
-   "valeur": 69.30618918560228,
-   "valeur_ponderee": 67.10010394134045,
-   "ecart": 12.546588479380127,
-   "ecart_pondere": 8.964118124943887,
+   "date": "2026-12-02T17:46:37+00:00",
+   "valeur": 67.54452063294569,
+   "valeur_ponderee": 65.44236378088537,
+   "ecart": 12.153624961304587,
+   "ecart_pondere": 8.663119602964509,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 41.97202730404932,
+     "valeur": 41.17696629980603,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 69.30618918560228,
+     "valeur": 67.54452063294569,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 87.81601009010791,
+     "valeur": 85.50344755784407,
      "proba": 25
     }
    },
@@ -1743,16 +1743,16 @@
     "marge_actuelle": 31.295837650998653,
     "croissance_1_5": 10.67,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 0.84,
-    "beta": 0.8819367538253651,
-    "cout_fonds_propres": 8.891715251070345,
-    "cout_dette_apres_impot": 4.6076134019048975,
-    "wacc": 8.649817010830223,
+    "beta": 0.8828802901255097,
+    "cout_fonds_propres": 9.04096114534751,
+    "cout_dette_apres_impot": 4.7285809688914595,
+    "wacc": 8.792303684287216,
     "taux_impot": 16.57408075945302,
     "roc_actuel": 35.874808412559034,
-    "roc_stable": 22.262312711694626,
+    "roc_stable": 22.333556048423127,
     "ventes_sur_capital": 1.374048332931536,
     "dette_nette": 6909441000.0
    },
@@ -1760,253 +1760,7 @@
     "revenu_an10": 109159479313.18146,
     "multiple_revenu_10ans": 2.1948383395767985,
     "roc_an10": 35.87480841255904,
-    "part_valeur_terminale": 63.102245924342384
-   },
-   "sensibilite": {
-    "wacc": [
-     7.65,
-     8.65,
-     9.65
-    ],
-    "g": [
-     2.0,
-     2.5,
-     3.0
-    ],
-    "valeurs": [
-     [
-      79.76,
-      84.61,
-      90.47
-     ],
-     [
-      66.21,
-      69.31,
-      72.93
-     ],
-     [
-      56.26,
-      58.34,
-      60.72
-     ]
-    ]
-   }
-  },
-  "SE": {
-   "ticker": "SE",
-   "nom": "Sea Limited",
-   "secteur": "Consumer Cyclical",
-   "prix": 70.34,
-   "capi": 43082162176.0,
-   "actions": 566956729.0,
-   "devise": "USD",
-   "devise_fin": "USD",
-   "date": "2026-12-01T11:08:10+00:00",
-   "valeur": 94.45278936833468,
-   "valeur_ponderee": 98.7067971280889,
-   "ecart": 34.28033745853665,
-   "ecart_pondere": 40.32811647439421,
-   "scenarios": {
-    "Pessimiste": {
-     "valeur": 36.613966961826954,
-     "proba": 25
-    },
-    "Centrale": {
-     "valeur": 94.45278936833468,
-     "proba": 50
-    },
-    "Optimiste": {
-     "valeur": 169.30764281385927,
-     "proba": 25
-    }
-   },
-   "hypotheses": {
-    "revenus": 30319420000.0,
-    "marge_actuelle": 8.155578173988816,
-    "croissance_1_5": 22.45,
-    "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
-    "prime_risque": 4.5,
-    "beta_sectoriel": 0.94,
-    "beta": 0.9881262969749772,
-    "cout_fonds_propres": 9.369568195243598,
-    "cout_dette_apres_impot": 3.6300656700135576,
-    "wacc": 8.954793230177426,
-    "taux_impot": 34.273659917034024,
-    "roc_actuel": 18.806630119717216,
-    "roc_stable": 13.880711674947321,
-    "ventes_sur_capital": 3.5,
-    "dette_nette": -4662196000.0
-   },
-   "controles": {
-    "revenu_an10": 136488042615.2403,
-    "multiple_revenu_10ans": 4.501670632724514,
-    "roc_an10": 18.771327886848457,
-    "part_valeur_terminale": 82.6453388719682
-   },
-   "sensibilite": {
-    "wacc": [
-     7.95,
-     8.95,
-     9.95
-    ],
-    "g": [
-     2.0,
-     2.5,
-     3.0
-    ],
-    "valeurs": [
-     [
-      111.48,
-      116.88,
-      123.29
-     ],
-     [
-      91.22,
-      94.45,
-      98.17
-     ],
-     [
-      76.39,
-      78.39,
-      80.63
-     ]
-    ]
-   }
-  },
-  "SYK": {
-   "ticker": "SYK",
-   "nom": "Stryker Corporation",
-   "secteur": "Healthcare",
-   "prix": 326.8,
-   "capi": 124409815040.0,
-   "actions": 380691004.0,
-   "devise": "USD",
-   "devise_fin": "USD",
-   "date": "2026-12-01T11:08:12+00:00",
-   "valeur": 123.75125440349213,
-   "valeur_ponderee": 123.78113426252605,
-   "ecart": -62.13241909317866,
-   "ecart_pondere": -62.12327592945959,
-   "scenarios": {
-    "Pessimiste": {
-     "valeur": 86.51622640589684,
-     "proba": 25
-    },
-    "Centrale": {
-     "valeur": 123.75125440349213,
-     "proba": 50
-    },
-    "Optimiste": {
-     "valeur": 161.1058018372231,
-     "proba": 25
-    }
-   },
-   "hypotheses": {
-    "revenus": 26300000000.0,
-    "marge_actuelle": 21.802281368821294,
-    "croissance_1_5": 7.12,
-    "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
-    "prime_risque": 4.5,
-    "beta_sectoriel": 0.86,
-    "beta": 0.9330872149055957,
-    "cout_fonds_propres": 9.121892325931382,
-    "cout_dette_apres_impot": 3.911225271430026,
-    "wacc": 8.563579118027578,
-    "taux_impot": 29.18295543393276,
-    "roc_actuel": 11.563530400439388,
-    "roc_stable": 10.063554759233483,
-    "ventes_sur_capital": 0.7489463492425106,
-    "dette_nette": 11659000000.0
-   },
-   "controles": {
-    "revenu_an10": 45873188391.41151,
-    "multiple_revenu_10ans": 1.7442276954909317,
-    "roc_an10": 11.56353040043939,
-    "part_valeur_terminale": 67.32415089386603
-   },
-   "sensibilite": {
-    "wacc": [
-     7.56,
-     8.56,
-     9.56
-    ],
-    "g": [
-     2.0,
-     2.5,
-     3.0
-    ],
-    "valeurs": [
-     [
-      153.52,
-      159.2,
-      165.97
-     ],
-     [
-      121.06,
-      123.75,
-      126.81
-     ],
-     [
-      97.45,
-      98.58,
-      99.79
-     ]
-    ]
-   }
-  },
-  "VEEV": {
-   "ticker": "VEEV",
-   "nom": "Veeva Systems Inc.",
-   "secteur": "Healthcare",
-   "prix": 264.85,
-   "capi": 42881560576.0,
-   "actions": 161908850.0,
-   "devise": "USD",
-   "devise_fin": "USD",
-   "date": "2026-12-01T11:08:12+00:00",
-   "valeur": 169.2108658641033,
-   "valeur_ponderee": 165.09962869449265,
-   "ecart": -36.11067930371784,
-   "ecart_pondere": -37.662968210499294,
-   "scenarios": {
-    "Pessimiste": {
-     "valeur": 115.22283125575422,
-     "proba": 25
-    },
-    "Centrale": {
-     "valeur": 169.2108658641033,
-     "proba": 50
-    },
-    "Optimiste": {
-     "valeur": 206.75395179400982,
-     "proba": 25
-    }
-   },
-   "hypotheses": {
-    "revenus": 3458098000.0,
-    "marge_actuelle": 29.925670122709075,
-    "croissance_1_5": 12.3,
-    "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
-    "prime_risque": 4.5,
-    "beta_sectoriel": 0.86,
-    "beta": 0.8623257946095991,
-    "cout_fonds_propres": 8.803465934599398,
-    "cout_dette_apres_impot": 5.101446540125363,
-    "wacc": 8.790416077587,
-    "taux_impot": 23.550926899018595,
-    "roc_actuel": 232.55352439971108,
-    "roc_stable": 30.0,
-    "ventes_sur_capital": 3.5,
-    "dette_nette": -7091252000.0
-   },
-   "controles": {
-    "revenu_an10": 8416186404.036451,
-    "multiple_revenu_10ans": 2.4337616817211227,
-    "roc_an10": 109.60003483981416,
-    "part_valeur_terminale": 60.99126596800897
+    "part_valeur_terminale": 62.44451730474633
    },
    "sensibilite": {
     "wacc": [
@@ -2021,19 +1775,265 @@
     ],
     "valeurs": [
      [
-      186.3,
-      195.11,
-      205.68
+      77.55,
+      82.1,
+      87.55
      ],
      [
-      163.42,
-      169.21,
-      175.96
+      64.62,
+      67.54,
+      70.95
      ],
      [
-      146.5,
-      150.5,
-      155.05
+      55.07,
+      57.05,
+      59.29
+     ]
+    ]
+   }
+  },
+  "SE": {
+   "ticker": "SE",
+   "nom": "Sea Limited",
+   "secteur": "Consumer Cyclical",
+   "prix": 69.56,
+   "capi": 42604425216.0,
+   "actions": 566956729.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-02T17:46:38+00:00",
+   "valeur": 91.97551215650432,
+   "valeur_ponderee": 96.12981239992406,
+   "ecart": 32.22471557864335,
+   "ecart_pondere": 38.196970097648155,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": 36.00179447490675,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": 91.97551215650432,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 164.56643081178086,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 30319420000.0,
+    "marge_actuelle": 8.155578173988816,
+    "croissance_1_5": 22.45,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 5.067999839782715,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 0.94,
+    "beta": 0.9886659524379089,
+    "cout_fonds_propres": 9.516996625753304,
+    "cout_dette_apres_impot": 3.7253688505975537,
+    "wacc": 9.094104187897614,
+    "taux_impot": 34.273659917034024,
+    "roc_actuel": 18.806630119717216,
+    "roc_stable": 13.950367153807413,
+    "ventes_sur_capital": 3.5,
+    "dette_nette": -4662196000.0
+   },
+   "controles": {
+    "revenu_an10": 136488042615.2403,
+    "multiple_revenu_10ans": 4.501670632724514,
+    "roc_an10": 18.771327886848457,
+    "part_valeur_terminale": 82.32487830142607
+   },
+   "sensibilite": {
+    "wacc": [
+     8.09,
+     9.09,
+     10.09
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      108.3,
+      113.35,
+      119.3
+     ],
+     [
+      88.93,
+      91.98,
+      95.46
+     ],
+     [
+      74.68,
+      76.57,
+      78.68
+     ]
+    ]
+   }
+  },
+  "SYK": {
+   "ticker": "SYK",
+   "nom": "Stryker Corporation",
+   "secteur": "Healthcare",
+   "prix": 317.66,
+   "capi": 120930304000.0,
+   "actions": 380691004.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-02T17:46:40+00:00",
+   "valeur": 119.98826737828371,
+   "valeur_ponderee": 120.06081924398396,
+   "ecart": -62.227454706830045,
+   "ecart_pondere": -62.204615235162144,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": 84.36618160495112,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": 119.98826737828371,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 155.90056061441726,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 26300000000.0,
+    "marge_actuelle": 21.802281368821294,
+    "croissance_1_5": 7.090000000000001,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 5.067999839782715,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 0.86,
+    "beta": 0.9351901433092726,
+    "cout_fonds_propres": 9.276355484674442,
+    "cout_dette_apres_impot": 4.013909972543544,
+    "wacc": 8.698053293505236,
+    "taux_impot": 29.18295543393276,
+    "roc_actuel": 11.563530400439388,
+    "roc_stable": 10.130791846972311,
+    "ventes_sur_capital": 0.7489463492425106,
+    "dette_nette": 11659000000.0
+   },
+   "controles": {
+    "revenu_an10": 45782882462.971436,
+    "multiple_revenu_10ans": 1.7407940099989139,
+    "roc_an10": 11.563530400439387,
+    "part_valeur_terminale": 66.69320334491675
+   },
+   "sensibilite": {
+    "wacc": [
+     7.7,
+     8.7,
+     9.7
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      148.51,
+      153.74,
+      159.93
+     ],
+     [
+      117.51,
+      119.99,
+      122.79
+     ],
+     [
+      94.82,
+      95.85,
+      96.94
+     ]
+    ]
+   }
+  },
+  "VEEV": {
+   "ticker": "VEEV",
+   "nom": "Veeva Systems Inc.",
+   "secteur": "Healthcare",
+   "prix": 271.01,
+   "capi": 43878920192.0,
+   "actions": 161908850.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-02T17:46:40+00:00",
+   "valeur": 166.13302701702375,
+   "valeur_ponderee": 162.2068128318316,
+   "ecart": -38.69856203939938,
+   "ecart_pondere": -40.14729610278898,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": 113.94051091487957,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": 166.13302701702375,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 202.62068637839937,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 3458098000.0,
+    "marge_actuelle": 29.925670122709075,
+    "croissance_1_5": 12.3,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 5.067999839782715,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 0.86,
+    "beta": 0.8622729297348808,
+    "cout_fonds_propres": 8.948228023589678,
+    "cout_dette_apres_impot": 5.212297681540283,
+    "wacc": 8.935356934899094,
+    "taux_impot": 23.550926899018595,
+    "roc_actuel": 232.55352439971108,
+    "roc_stable": 30.0,
+    "ventes_sur_capital": 3.5,
+    "dette_nette": -7091252000.0
+   },
+   "controles": {
+    "revenu_an10": 8416186404.036451,
+    "multiple_revenu_10ans": 2.4337616817211227,
+    "roc_an10": 109.60003483981416,
+    "part_valeur_terminale": 60.309177229503995
+   },
+   "sensibilite": {
+    "wacc": [
+     7.94,
+     8.94,
+     9.94
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      182.5,
+      190.75,
+      200.62
+     ],
+     [
+      160.66,
+      166.13,
+      172.48
+     ],
+     [
+      144.41,
+      148.21,
+      152.53
      ]
     ]
    }
@@ -2042,27 +2042,27 @@
    "ticker": "STRL",
    "nom": "Sterling Infrastructure, Inc.",
    "secteur": "Industrials",
-   "prix": 281.88,
-   "capi": 8598054912.0,
+   "prix": 322.645,
+   "capi": 9841489920.0,
    "actions": 30502537.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:13+00:00",
-   "valeur": 829.118956335858,
-   "valeur_ponderee": 827.5804222748659,
-   "ecart": 194.1389798268263,
-   "ecart_pondere": 193.59316811226975,
+   "date": "2026-12-02T17:46:41+00:00",
+   "valeur": 805.9854750377057,
+   "valeur_ponderee": 804.8023507804032,
+   "ecart": 149.8056610323128,
+   "ecart_pondere": 149.4389656682742,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 338.99000769065225,
+     "valeur": 332.1876422161083,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 829.118956335858,
+     "valeur": 805.9854750377057,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 1313.0937687370952,
+     "valeur": 1275.0508108300935,
      "proba": 25
     }
    },
@@ -2071,16 +2071,16 @@
     "marge_actuelle": 18.61554961128058,
     "croissance_1_5": 22.950001,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 0.87,
-    "beta": 0.8827614901674321,
-    "cout_fonds_propres": 8.895426564609647,
-    "cout_dette_apres_impot": 4.201043145833201,
-    "wacc": 8.806612177326539,
+    "beta": 0.8811491241783977,
+    "cout_fonds_propres": 9.033170898585505,
+    "cout_dette_apres_impot": 4.311336680431159,
+    "wacc": 8.954937132877564,
     "taux_impot": 23.935483375094154,
     "roc_actuel": 41.92502153548029,
-    "roc_stable": 25.365816856403413,
+    "roc_stable": 25.439979334178926,
     "ventes_sur_capital": 2.9608426064292397,
     "dette_nette": -51131000.0
    },
@@ -2088,13 +2088,13 @@
     "revenu_an10": 19991040828.106857,
     "multiple_revenu_10ans": 4.634642888664207,
     "roc_an10": 41.92502153548029,
-    "part_valeur_terminale": 70.65326394961504
+    "part_valeur_terminale": 70.07665422657313
    },
    "sensibilite": {
     "wacc": [
-     7.81,
-     8.81,
-     9.81
+     7.95,
+     8.95,
+     9.95
     ],
     "g": [
      2.0,
@@ -2103,19 +2103,19 @@
     ],
     "valeurs": [
      [
-      958.18,
-      1021.68,
-      1097.97
+      929.32,
+      988.74,
+      1059.75
      ],
      [
-      787.85,
-      829.12,
-      877.18
+      767.05,
+      805.99,
+      851.15
      ],
      [
-      662.83,
-      690.97,
-      722.99
+      647.2,
+      673.91,
+      704.22
      ]
     ]
    }
@@ -2124,42 +2124,42 @@
    "ticker": "RDDT",
    "nom": "Reddit, Inc.",
    "secteur": "Communication Services",
-   "prix": 95.6,
-   "capi": 18459760640.0,
+   "prix": 97.04,
+   "capi": 18737815552.0,
    "actions": 146942127.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:14+00:00",
-   "valeur": 386.0609656295628,
-   "valeur_ponderee": 375.19527489778056,
-   "ecart": 303.82946195560964,
-   "ecart_pondere": 292.4636766713186,
+   "date": "2026-12-02T17:46:42+00:00",
+   "valeur": 376.3104597778445,
+   "valeur_ponderee": 365.8103260607466,
+   "ecart": 287.78901461030966,
+   "ecart_pondere": 276.9685965176696,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 155.9478229130858,
+     "valeur": 153.33057037757317,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 386.0609656295628,
+     "valeur": 376.3104597778445,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 572.7113454189108,
+     "valeur": 557.2898143097242,
      "proba": 25
     }
    },
    "hypotheses": {
     "revenus": 3088880000.0,
     "marge_actuelle": 29.39712776151874,
-    "croissance_1_5": 28.190001999999996,
+    "croissance_1_5": 28.199999999999996,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 0.84,
-    "beta": 0.8414083231485425,
-    "cout_fonds_propres": 8.709337313024642,
-    "cout_dette_apres_impot": 6.575308037348111,
-    "wacc": 8.705712462524394,
+    "beta": 0.8413874247056023,
+    "cout_fonds_propres": 8.854243250957925,
+    "cout_dette_apres_impot": 6.718185238032611,
+    "wacc": 8.850668705512954,
     "taux_impot": 1.4639865663781881,
     "roc_actuel": 154.35079174084686,
     "roc_stable": 30.0,
@@ -2167,16 +2167,16 @@
     "dette_nette": -3002023000.0
    },
    "controles": {
-    "revenu_an10": 19303321491.89242,
-    "multiple_revenu_10ans": 6.249294725561505,
-    "roc_an10": 107.27428967631323,
-    "part_valeur_terminale": 68.3852737949701
+    "revenu_an10": 19314131707.157196,
+    "multiple_revenu_10ans": 6.252794445610447,
+    "roc_an10": 107.27080120589105,
+    "part_valeur_terminale": 67.78434525103711
    },
    "sensibilite": {
     "wacc": [
-     7.71,
-     8.71,
-     9.71
+     7.85,
+     8.85,
+     9.85
     ],
     "g": [
      2.0,
@@ -2185,19 +2185,19 @@
     ],
     "valeurs": [
      [
-      440.94,
-      470.09,
-      505.23
+      428.81,
+      456.13,
+      488.89
      ],
      [
-      366.98,
-      386.06,
-      408.32
+      358.28,
+      376.31,
+      397.27
      ],
      [
-      312.79,
-      325.92,
-      340.89
+      306.27,
+      318.75,
+      332.95
      ]
     ]
    }
@@ -2206,27 +2206,27 @@
    "ticker": "CRDO",
    "nom": "Credo Technology Group Holding Ltd",
    "secteur": "Technology",
-   "prix": 120.43,
-   "capi": 22635048960.0,
+   "prix": 112.175,
+   "capi": 21083506688.0,
    "actions": 187951918.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:15+00:00",
-   "valeur": 120.52697999002633,
-   "valeur_ponderee": 114.50717644490145,
-   "ecart": 0.08052809933265515,
-   "ecart_pondere": -4.918063235986514,
+   "date": "2026-12-02T17:46:44+00:00",
+   "valeur": 117.24308051220594,
+   "valeur_ponderee": 111.44931510695618,
+   "ecart": 4.518012491380374,
+   "ecart_pondere": -0.6469221243983192,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 51.06916296689549,
+     "valeur": 50.09362849315212,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 120.52697999002633,
+     "valeur": 117.24308051220594,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 165.90558283265764,
+     "valeur": 161.2174709102607,
      "proba": 25
     }
    },
@@ -2235,16 +2235,16 @@
     "marge_actuelle": 31.73782011193901,
     "croissance_1_5": 30.0,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.0211780665733878,
-    "cout_fonds_propres": 9.518301158436445,
-    "cout_dette_apres_impot": 6.657145537274967,
-    "wacc": 9.514992577932256,
+    "beta": 1.0212647608844856,
+    "cout_fonds_propres": 9.6636912637629,
+    "cout_dette_apres_impot": 6.8018010140241225,
+    "wacc": 9.660138594020042,
     "taux_impot": 0.2375891190855228,
     "roc_actuel": 25.309178982132675,
-    "roc_stable": 17.412085780032466,
+    "roc_stable": 17.484658788076356,
     "ventes_sur_capital": 0.7993445660425323,
     "dette_nette": -738053000.0
    },
@@ -2252,13 +2252,13 @@
     "revenu_an10": 10996614988.159435,
     "multiple_revenu_10ans": 6.911567547215468,
     "roc_an10": 25.309178982132675,
-    "part_valeur_terminale": 80.11348030965011
+    "part_valeur_terminale": 79.75690189609459
    },
    "sensibilite": {
     "wacc": [
-     8.51,
-     9.51,
-     10.51
+     8.66,
+     9.66,
+     10.66
     ],
     "g": [
      2.0,
@@ -2267,19 +2267,19 @@
     ],
     "valeurs": [
      [
-      140.99,
-      148.33,
-      156.91
+      136.88,
+      143.77,
+      151.8
      ],
      [
-      115.78,
-      120.53,
-      125.93
+      112.76,
+      117.24,
+      122.33
      ],
      [
-      96.94,
-      100.12,
-      103.66
+      94.64,
+      97.65,
+      101.01
      ]
     ]
    }
@@ -2288,27 +2288,27 @@
    "ticker": "INTU",
    "nom": "Intuit Inc.",
    "secteur": "Technology",
-   "prix": 270.54,
-   "capi": 71279001600.0,
+   "prix": 272.66,
+   "capi": 71837556736.0,
    "actions": 263469358.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:18+00:00",
-   "valeur": 305.6389180908574,
-   "valeur_ponderee": 298.3433387614382,
-   "ecart": 12.973651988932255,
-   "ecart_pondere": 10.27697891677317,
+   "date": "2026-12-02T17:46:47+00:00",
+   "valeur": 298.8440782283734,
+   "valeur_ponderee": 291.883633511162,
+   "ecart": 9.603197472446778,
+   "ecart_pondere": 7.050404720590464,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 212.8290155937319,
+     "valeur": 209.19012658429577,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 305.6389180908574,
+     "valeur": 298.8440782283734,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 369.2665032703062,
+     "valeur": 360.65625100360535,
      "proba": 25
     }
    },
@@ -2317,16 +2317,16 @@
     "marge_actuelle": 29.757722316010405,
     "croissance_1_5": 7.969999999999999,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.1027323303035677,
-    "cout_fonds_propres": 9.885295345222255,
-    "cout_dette_apres_impot": 4.14095987548935,
-    "wacc": 9.324533604370355,
+    "beta": 1.1020890655531512,
+    "cout_fonds_propres": 10.027400634771896,
+    "cout_dette_apres_impot": 4.249675993234782,
+    "wacc": 9.467339754487812,
     "taux_impot": 25.023357209592028,
     "roc_actuel": 25.657047288894525,
-    "roc_stable": 17.490790446632438,
+    "roc_stable": 17.562193521691167,
     "ventes_sur_capital": 1.1499554016475155,
     "dette_nette": 824000000.0
    },
@@ -2334,13 +2334,13 @@
     "revenu_an10": 40415127246.32203,
     "multiple_revenu_10ans": 1.8440081784150217,
     "roc_an10": 25.657047288894525,
-    "part_valeur_terminale": 58.505825277434674
+    "part_valeur_terminale": 57.87541897847237
    },
    "sensibilite": {
     "wacc": [
-     8.32,
-     9.32,
-     10.32
+     8.47,
+     9.47,
+     10.47
     ],
     "g": [
      2.0,
@@ -2349,19 +2349,19 @@
     ],
     "valeurs": [
      [
-      348.68,
-      363.72,
-      381.39
+      340.25,
+      354.36,
+      370.89
      ],
      [
-      295.98,
-      305.64,
-      316.69
+      289.71,
+      298.84,
+      309.26
      ],
      [
-      256.17,
-      262.62,
-      269.84
+      251.34,
+      257.47,
+      264.31
      ]
     ]
    }
@@ -2370,27 +2370,27 @@
    "ticker": "ADBE",
    "nom": "Adobe Inc.",
    "secteur": "Technology",
-   "prix": 226.43,
-   "capi": 88126554112.0,
+   "prix": 222.02,
+   "capi": 86410182656.0,
    "actions": 389200000.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:18+00:00",
-   "valeur": 359.01943752364093,
-   "valeur_ponderee": 347.08102323859697,
-   "ecart": 58.55647993801216,
-   "ecart_pondere": 53.28402739857658,
+   "date": "2026-12-02T17:46:48+00:00",
+   "valeur": 351.23973378310563,
+   "valeur_ponderee": 339.79107653135145,
+   "ecart": 58.20184388032863,
+   "ecart_pondere": 53.04525562172391,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 232.82868321296692,
+     "valeur": 229.0167518278731,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 359.01943752364093,
+     "valeur": 351.23973378310563,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 437.4565346941391,
+     "valeur": 427.66808673132147,
      "proba": 25
     }
    },
@@ -2399,13 +2399,13 @@
     "marge_actuelle": 35.69888332691567,
     "croissance_1_5": 9.13,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.0814247947252698,
-    "cout_fonds_propres": 9.789411435119915,
-    "cout_dette_apres_impot": 4.334611676749119,
-    "wacc": 9.400688513674972,
+    "beta": 1.0826448796865158,
+    "cout_fonds_propres": 9.939901798372036,
+    "cout_dette_apres_impot": 4.448411898823111,
+    "wacc": 9.541355218886507,
     "taux_impot": 21.517077901088243,
     "roc_actuel": 56.46117566377053,
     "roc_stable": 30.0,
@@ -2416,13 +2416,13 @@
     "revenu_an10": 51633909786.45382,
     "multiple_revenu_10ans": 1.9882136999019568,
     "roc_an10": 56.46117566377053,
-    "part_valeur_terminale": 56.94294286228617
+    "part_valeur_terminale": 56.30321202149301
    },
    "sensibilite": {
     "wacc": [
-     8.4,
-     9.4,
-     10.4
+     8.54,
+     9.54,
+     10.54
     ],
     "g": [
      2.0,
@@ -2431,19 +2431,19 @@
     ],
     "valeurs": [
      [
-      404.1,
-      425.16,
-      449.98
+      394.64,
+      414.52,
+      437.85
      ],
      [
-      344.75,
-      359.02,
-      375.41
+      337.68,
+      351.24,
+      366.77
      ],
      [
-      299.73,
-      309.81,
-      321.15
+      294.26,
+      303.88,
+      314.69
      ]
     ]
    }
@@ -2452,39 +2452,39 @@
    "ticker": "JD",
    "nom": "JD.com, Inc.",
    "secteur": "Consumer Cyclical",
-   "prix": 26.6,
-   "capi": 35923300352.0,
+   "prix": 25.57,
+   "capi": 34532282368.0,
    "actions": 1350500000.0,
    "devise": "USD",
    "devise_fin": "CNY",
-   "date": "2026-12-01T11:08:19+00:00",
+   "date": "2026-12-02T17:46:49+00:00",
    "nd": "Devises différentes : cours en USD, états financiers en CNY — non converti, valeur non calculée."
   },
   "NOW": {
    "ticker": "NOW",
    "nom": "ServiceNow, Inc.",
    "secteur": "Technology",
-   "prix": 90.68,
-   "capi": 94118313984.0,
+   "prix": 89.8401,
+   "capi": 93246570496.0,
    "actions": 1037917000.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:20+00:00",
-   "valeur": 0.7263652981808053,
-   "valeur_ponderee": 2.215829411582431,
-   "ecart": -99.19897960059461,
-   "ecart_pondere": -97.55642985048254,
+   "date": "2026-12-02T17:46:49+00:00",
+   "valeur": 0.32594314335536906,
+   "valeur_ponderee": 1.7699102211753441,
+   "ecart": -99.63719637071267,
+   "ecart_pondere": -98.02993293509765,
    "scenarios": {
     "Pessimiste": {
-     "valeur": -0.4532379918939271,
+     "valeur": -0.6135957983392517,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 0.7263652981808053,
+     "valeur": 0.32594314335536906,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 7.86382504186204,
+     "valeur": 7.041350396329889,
      "proba": 25
     }
    },
@@ -2493,16 +2493,16 @@
     "marge_actuelle": 9.6753288834165,
     "croissance_1_5": 18.69,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.0851728704313102,
-    "cout_fonds_propres": 9.806277775797097,
-    "cout_dette_apres_impot": 3.946950937708808,
-    "wacc": 9.325397626441863,
+    "beta": 1.0857821585272749,
+    "cout_fonds_propres": 9.954019553155453,
+    "cout_dette_apres_impot": 4.050573574918904,
+    "wacc": 9.465363931719668,
     "taux_impot": 28.536102868447085,
     "roc_actuel": 6.311855088583088,
-    "roc_stable": 9.325397626441863,
+    "roc_stable": 9.465363931719668,
     "ventes_sur_capital": 0.9128608613345953,
     "dette_nette": 3808000000.0
    },
@@ -2510,13 +2510,13 @@
     "revenu_an10": 55615909621.30978,
     "multiple_revenu_10ans": 3.604167560191159,
     "roc_an10": 6.311855088583088,
-    "part_valeur_terminale": 379.8839198495043
+    "part_valeur_terminale": 406.5461467553388
    },
    "sensibilite": {
     "wacc": [
-     8.33,
-     9.33,
-     10.33
+     8.47,
+     9.47,
+     10.47
     ],
     "g": [
      2.0,
@@ -2525,19 +2525,19 @@
     ],
     "valeurs": [
      [
-      4.77,
-      5.07,
-      5.42
+      4.2,
+      4.47,
+      4.79
      ],
      [
-      0.74,
-      0.73,
-      0.72
+      0.34,
+      0.33,
+      0.31
      ],
      [
-      -2.12,
-      -2.28,
-      -2.47
+      -2.4,
+      -2.56,
+      -2.74
      ]
     ]
    }
@@ -2546,27 +2546,27 @@
    "ticker": "DASH",
    "nom": "DoorDash, Inc.",
    "secteur": "Consumer Cyclical",
-   "prix": 168.12,
-   "capi": 73296338944.0,
+   "prix": 175.205,
+   "capi": 76385230848.0,
    "actions": 411998576.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:21+00:00",
-   "valeur": 46.66839351408169,
-   "valeur_ponderee": 51.75416391324868,
-   "ecart": -72.24102217815745,
-   "ecart_pondere": -69.21593866687563,
+   "date": "2026-12-02T17:46:51+00:00",
+   "valeur": 45.25958027263567,
+   "valeur_ponderee": 50.206229899679585,
+   "ecart": -74.16764346186714,
+   "ecart_pondere": -71.34429388448984,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 14.511128011866324,
+     "valeur": 14.23807711123527,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 46.66839351408169,
+     "valeur": 45.25958027263567,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 99.16874061296502,
+     "valeur": 96.06768194221173,
      "proba": 25
     }
    },
@@ -2575,16 +2575,16 @@
     "marge_actuelle": 5.550671121270734,
     "croissance_1_5": 21.190001,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 0.94,
-    "beta": 0.9806100022953095,
-    "cout_fonds_propres": 9.335744869185094,
-    "cout_dette_apres_impot": 6.407046965930774,
-    "wacc": 9.209640958398754,
+    "beta": 0.978967801232109,
+    "cout_fonds_propres": 9.473354945327205,
+    "cout_dette_apres_impot": 6.546267962110217,
+    "wacc": 9.352206081658961,
     "taux_impot": 3.985507246376811,
     "roc_actuel": 11.319024603221855,
-    "roc_stable": 10.264332780810305,
+    "roc_stable": 10.33561534244041,
     "ventes_sur_capital": 2.123864060749409,
     "dette_nette": -2684000000.0
    },
@@ -2592,13 +2592,13 @@
     "revenu_an10": 71336937343.3154,
     "multiple_revenu_10ans": 4.18128699040592,
     "roc_an10": 11.319024603221857,
-    "part_valeur_terminale": 110.04302102291403
+    "part_valeur_terminale": 110.46893258386264
    },
    "sensibilite": {
     "wacc": [
-     8.21,
-     9.21,
-     10.21
+     8.35,
+     9.35,
+     10.35
     ],
     "g": [
      2.0,
@@ -2607,19 +2607,19 @@
     ],
     "valeurs": [
      [
-      57.77,
-      59.59,
-      61.71
+      55.9,
+      57.57,
+      59.51
      ],
      [
-      45.83,
-      46.67,
-      47.6
+      44.49,
+      45.26,
+      46.11
      ],
      [
-      37.13,
-      37.43,
-      37.75
+      36.14,
+      36.41,
+      36.69
      ]
     ]
    }
@@ -2628,51 +2628,51 @@
    "ticker": "NU",
    "nom": "Nu Holdings Ltd.",
    "secteur": "Financial Services",
-   "prix": 12.97,
-   "capi": 62755790848.0,
+   "prix": 12.64,
+   "capi": 61159071744.0,
    "actions": 3815933617.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:21+00:00",
+   "date": "2026-12-02T17:46:51+00:00",
    "nd": "Entreprise financière : le DCF sur flux à l'entreprise ne s'applique pas (Damodaran évalue les financières par les flux aux actionnaires / dividendes)."
   },
   "DLO": {
    "ticker": "DLO",
    "nom": "DLocal Limited",
    "secteur": "Technology",
-   "prix": 12.29,
-   "capi": 3520715776.0,
+   "prix": 12.24,
+   "capi": 3506392064.0,
    "actions": 177506876.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-02T16:41:36+00:00",
+   "date": "2026-12-02T17:46:52+00:00",
    "nd": "Capital investi comptable négatif ou nul (capitaux propres comptables négatifs, effet des rachats massifs) : la méthode exige un capital investi reconstruit — valeur non calculée."
   },
   "AXTI": {
    "ticker": "AXTI",
    "nom": "AXT, Inc.",
    "secteur": "Technology",
-   "prix": 37.96,
-   "capi": 2494820352.0,
+   "prix": 37.775,
+   "capi": 2482661888.0,
    "actions": 65722351.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:22+00:00",
-   "valeur": 6.469363911939444,
-   "valeur_ponderee": 7.615814672963616,
-   "ecart": -82.95741856707207,
-   "ecart_pondere": -79.93726376985349,
+   "date": "2026-12-02T17:46:53+00:00",
+   "valeur": 6.174741235631481,
+   "valeur_ponderee": 7.308154136529067,
+   "ecart": -83.6538948097115,
+   "ecart_pondere": -80.65346356974436,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 8.290605006905214,
+     "valeur": 8.174218524916602,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 6.469363911939444,
+     "valeur": 6.174741235631481,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 9.233925861070361,
+     "valeur": 8.708915549936703,
      "proba": 25
     }
    },
@@ -2681,16 +2681,16 @@
     "marge_actuelle": 20.351068061112283,
     "croissance_1_5": 30.0,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.0453221068589673,
-    "cout_fonds_propres": 9.626949339721554,
-    "cout_dette_apres_impot": 4.590978311436259,
-    "wacc": 9.480909220320578,
+    "beta": 1.0454461180769816,
+    "cout_fonds_propres": 9.772507371129132,
+    "cout_dette_apres_impot": 4.711509143340022,
+    "wacc": 9.625043656942529,
     "taux_impot": 16.875277407900576,
     "roc_actuel": 6.08721685710329,
-    "roc_stable": 9.480909220320578,
+    "roc_stable": 9.625043656942529,
     "ventes_sur_capital": 0.4,
     "dette_nette": -438229000.0
    },
@@ -2702,9 +2702,9 @@
    },
    "sensibilite": {
     "wacc": [
-     8.48,
-     9.48,
-     10.48
+     8.63,
+     9.63,
+     10.63
     ],
     "g": [
      2.0,
@@ -2713,19 +2713,19 @@
     ],
     "valeurs": [
      [
-      9.4,
-      9.64,
-      9.93
+      8.97,
+      9.19,
+      9.45
      ],
      [
-      6.46,
-      6.47,
-      6.48
+      6.17,
+      6.17,
+      6.18
      ],
      [
-      4.42,
-      4.31,
-      4.18
+      4.22,
+      4.11,
+      3.99
      ]
     ]
    }
@@ -2734,27 +2734,27 @@
    "ticker": "COHR",
    "nom": "Coherent Corp.",
    "secteur": "Technology",
-   "prix": 242.64,
-   "capi": 47790051328.0,
+   "prix": 260.0875,
+   "capi": 51226488832.0,
    "actions": 196958669.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:23+00:00",
-   "valeur": 15.454984678663543,
-   "valeur_ponderee": 28.7682412144702,
-   "ecart": -93.63048768601074,
-   "ecart_pondere": -88.14365264817417,
+   "date": "2026-12-02T17:46:54+00:00",
+   "valeur": 11.758929280163578,
+   "valeur_ponderee": 24.888324938233747,
+   "ecart": -95.4788564309459,
+   "ecart_pondere": -90.43078773942086,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 8.980765295341119,
+     "valeur": 7.685697573504014,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 15.454984678663543,
+     "valeur": 11.758929280163578,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 75.1822302052126,
+     "valeur": 68.34974361910382,
      "proba": 25
     }
    },
@@ -2763,16 +2763,16 @@
     "marge_actuelle": 14.110422154595467,
     "croissance_1_5": 30.0,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.108437195399865,
-    "cout_fonds_propres": 9.910967238155594,
-    "cout_dette_apres_impot": 5.645811406678659,
-    "wacc": 9.555355370274722,
+    "beta": 1.1025045441104635,
+    "cout_fonds_propres": 10.0292702882798,
+    "cout_dette_apres_impot": 5.784025582905432,
+    "wacc": 9.697205469991147,
     "taux_impot": 4.679865925761999,
     "roc_actuel": 7.6379573749938245,
-    "roc_stable": 9.555355370274722,
+    "roc_stable": 9.697205469991147,
     "ventes_sur_capital": 0.5678747762507336,
     "dette_nette": 2594051000.0
    },
@@ -2780,13 +2780,13 @@
     "revenu_an10": 54650642364.9112,
     "multiple_revenu_10ans": 6.911567547215468,
     "roc_an10": 7.63795737499382,
-    "part_valeur_terminale": 561.4774879028937
+    "part_valeur_terminale": 627.1241229620631
    },
    "sensibilite": {
     "wacc": [
-     8.56,
-     9.56,
-     10.56
+     8.7,
+     9.7,
+     10.7
     ],
     "g": [
      2.0,
@@ -2795,19 +2795,19 @@
     ],
     "valeurs": [
      [
-      51.72,
-      54.97,
-      58.73
+      46.41,
+      49.42,
+      52.9
      ],
      [
-      15.0,
-      15.45,
-      15.93
+      11.36,
+      11.76,
+      12.18
      ],
      [
-      -10.96,
-      -11.96,
-      -13.12
+      -13.52,
+      -14.49,
+      -15.61
      ]
     ]
    }
@@ -2816,27 +2816,27 @@
    "ticker": "LRCX",
    "nom": "Lam Research Corporation",
    "secteur": "Technology",
-   "prix": 198.08,
-   "capi": 247435788288.0,
+   "prix": 202.25,
+   "capi": 252644818944.0,
    "actions": 1249171000.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:24+00:00",
-   "valeur": 237.99018172083416,
-   "valeur_ponderee": 233.74712202343676,
-   "ecart": 20.14851661996877,
-   "ecart_pondere": 18.00642266934407,
+   "date": "2026-12-02T17:46:55+00:00",
+   "valeur": 232.41475136364173,
+   "valeur_ponderee": 228.3670859155917,
+   "ecart": 14.914586582764766,
+   "ecart_pondere": 12.913268685088596,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 115.69084322135443,
+     "valeur": 113.7103638068325,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 237.99018172083416,
+     "valeur": 232.41475136364173,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 343.31728143072434,
+     "valeur": 334.9284771282508,
      "proba": 25
     }
    },
@@ -2845,13 +2845,13 @@
     "marge_actuelle": 36.95062009301539,
     "croissance_1_5": 20.599999999999998,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.0333925593071218,
-    "cout_fonds_propres": 9.573266375738248,
-    "cout_dette_apres_impot": 4.80351026715397,
-    "wacc": 9.502330079909415,
+    "beta": 1.0331164315310422,
+    "cout_fonds_propres": 9.717023781672404,
+    "cout_dette_apres_impot": 4.929620880030554,
+    "wacc": 9.647271628214217,
     "taux_impot": 13.027152092870683,
     "roc_actuel": 82.2682430599279,
     "roc_stable": 30.0,
@@ -2862,13 +2862,13 @@
     "revenu_an10": 105511341017.31042,
     "multiple_revenu_10ans": 4.038257941827796,
     "roc_an10": 82.2682430599279,
-    "part_valeur_terminale": 62.52081849162167
+    "part_valeur_terminale": 61.91687025736242
    },
    "sensibilite": {
     "wacc": [
-     8.5,
-     9.5,
-     10.5
+     8.65,
+     9.65,
+     10.65
     ],
     "g": [
      2.0,
@@ -2877,19 +2877,19 @@
     ],
     "valeurs": [
      [
-      269.24,
-      284.02,
-      301.36
+      262.46,
+      276.39,
+      292.69
      ],
      [
-      227.92,
-      237.99,
-      249.52
+      222.85,
+      232.41,
+      243.33
      ],
      [
-      196.6,
-      203.75,
-      211.78
+      192.69,
+      199.51,
+      207.15
      ]
     ]
    }
@@ -2898,59 +2898,59 @@
    "ticker": "AMAT",
    "nom": "Applied Materials, Inc.",
    "secteur": "Technology",
-   "prix": 331.63,
-   "capi": 263180730368.0,
+   "prix": 336.3401,
+   "capi": 266918625280.0,
    "actions": 793597443.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:24+00:00",
-   "valeur": 257.7366480179393,
-   "valeur_ponderee": 255.82115520794136,
-   "ecart": -22.28186592951805,
-   "ecart_pondere": -22.85946530532782,
+   "date": "2026-12-02T17:46:56+00:00",
+   "valeur": 328.8756278079545,
+   "valeur_ponderee": 325.5027750131684,
+   "ecart": -2.219322701053339,
+   "ecart_pondere": -3.2221328907351854,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 129.75878394549932,
+     "valeur": 161.59233377217342,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 257.7366480179393,
+     "valeur": 328.8756278079545,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 378.0525408503876,
+     "valeur": 482.6675106645912,
      "proba": 25
     }
    },
    "hypotheses": {
-    "revenus": 24037000000.0,
-    "marge_actuelle": 32.0089861463577,
+    "revenus": 30837000000.0,
+    "marge_actuelle": 31.089275869896554,
     "croissance_1_5": 21.209998,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.922999858856201,
+    "taux_sans_risque": 5.067999839782715,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.0448024242987572,
-    "cout_fonds_propres": 9.62461076820061,
-    "cout_dette_apres_impot": 4.811407678459834,
-    "wacc": 9.493910966930923,
-    "taux_impot": 12.884160756501181,
-    "roc_actuel": 28.234941115442098,
-    "roc_stable": 18.864426041186512,
-    "ventes_sur_capital": 1.0125531825266438,
+    "beta": 1.04425119248831,
+    "cout_fonds_propres": 9.76713020598011,
+    "cout_dette_apres_impot": 4.896555841825899,
+    "wacc": 9.636675032468215,
+    "taux_impot": 13.610515521581057,
+    "roc_actuel": 34.888410956426235,
+    "roc_stable": 22.262542994447227,
+    "ventes_sur_capital": 1.2990016428661697,
     "dette_nette": -1887000000.0
    },
    "controles": {
-    "revenu_an10": 100623963735.9232,
-    "multiple_revenu_10ans": 4.18621141306832,
-    "roc_an10": 28.23494111544209,
-    "part_valeur_terminale": 71.0690520765906
+    "revenu_an10": 129090201344.78777,
+    "multiple_revenu_10ans": 4.186211413068319,
+    "roc_an10": 34.88841095642624,
+    "part_valeur_terminale": 67.98633392062621
    },
    "sensibilite": {
     "wacc": [
-     8.49,
-     9.49,
-     10.49
+     8.64,
+     9.64,
+     10.64
     ],
     "g": [
      2.0,
@@ -2959,19 +2959,19 @@
     ],
     "valeurs": [
      [
-      298.0,
-      313.12,
-      330.83
+      376.77,
+      396.27,
+      419.06
      ],
      [
-      247.85,
-      257.74,
-      269.02
+      315.81,
+      328.88,
+      343.78
      ],
      [
-      210.14,
-      216.84,
-      224.35
+      269.65,
+      278.73,
+      288.9
      ]
     ]
    }
@@ -2980,18 +2980,18 @@
    "ticker": "CSU.TO",
    "nom": "Constellation Software Inc.",
    "secteur": "Technology",
-   "prix": 3123.12,
-   "capi": 66183692288.0,
+   "prix": 3251.23,
+   "capi": 68898537472.0,
    "actions": 21191530.0,
    "devise": "CAD",
    "devise_fin": "USD",
-   "date": "2026-12-01T11:08:26+00:00",
+   "date": "2026-12-02T17:46:57+00:00",
    "nd": "Devises différentes : cours en CAD, états financiers en USD — non converti, valeur non calculée."
   },
   "TOI.TO": {
    "ticker": "TOI.TO",
    "erreur": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
-   "date": "2026-12-01T11:08:26+00:00"
+   "date": "2026-12-02T17:46:58+00:00"
   },
   "VICR": {
    "ticker": "VICR",
