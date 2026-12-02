@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:46:58+00:00",
+ "updated": "2026-12-02T20:22:06+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -3505,6 +3505,88 @@
       26.13,
       26.58,
       27.07
+     ]
+    ]
+   }
+  },
+  "LII": {
+   "ticker": "LII",
+   "nom": "Lennox International Inc.",
+   "secteur": "Industrials",
+   "prix": 356.13,
+   "capi": 12182648832.0,
+   "actions": 34208431.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-02T20:22:06+00:00",
+   "valeur": 342.88072555597444,
+   "valeur_ponderee": 332.20228507173175,
+   "ecart": -3.7203477505477145,
+   "ecart_pondere": -6.718814738513535,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": 219.73754413663048,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": 342.88072555597444,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 423.3101450383478,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 5447900000.0,
+    "marge_actuelle": 19.93612217551717,
+    "croissance_1_5": 5.41,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 5.075999736785889,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 0.87,
+    "beta": 0.9863689938791516,
+    "cout_fonds_propres": 9.51466020924207,
+    "cout_dette_apres_impot": 4.436897396847563,
+    "wacc": 8.772743916664608,
+    "taux_impot": 21.830556684274686,
+    "roc_actuel": 25.297923833495013,
+    "roc_stable": 17.03533387507981,
+    "ventes_sur_capital": 1.6233313468414778,
+    "dette_nette": 2039100000.0
+   },
+   "controles": {
+    "revenu_an10": 8486127602.344533,
+    "multiple_revenu_10ans": 1.5576878434524373,
+    "roc_an10": 25.297923833495016,
+    "part_valeur_terminale": 57.761717015639
+   },
+   "sensibilite": {
+    "wacc": [
+     7.77,
+     8.77,
+     9.77
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      400.56,
+      422.31,
+      448.38
+     ],
+     [
+      329.31,
+      342.88,
+      358.62
+     ],
+     [
+      276.54,
+      285.4,
+      295.41
      ]
     ]
    }
