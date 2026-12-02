@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T16:38:23+00:00",
+ "updated": "2026-12-02T16:39:13+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -3426,6 +3426,88 @@
      ]
     ]
    }
+  },
+  "GNTX": {
+   "ticker": "GNTX",
+   "nom": "Gentex Corporation",
+   "secteur": "Consumer Cyclical",
+   "prix": 19.94,
+   "capi": 4094210816.0,
+   "actions": 205326516.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-02T16:39:13+00:00",
+   "valeur": 30.726882040054655,
+   "valeur_ponderee": 30.244332625659723,
+   "ecart": 54.096700301176796,
+   "ecart_pondere": 51.67669320792236,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": 22.232138183380098,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": 30.726882040054655,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 37.29142823914948,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 2618854091.0,
+    "marge_actuelle": 19.446474003656128,
+    "croissance_1_5": 6.29,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 5.072000026702881,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 0.94,
+    "beta": 0.9407126035581608,
+    "cout_fonds_propres": 9.305206742714605,
+    "cout_dette_apres_impot": 5.711915947561205,
+    "wacc": 9.30195624873817,
+    "taux_impot": 16.272120709418818,
+    "roc_actuel": 18.207321408697116,
+    "roc_stable": 13.754638828717644,
+    "ventes_sur_capital": 1.1182401981761496,
+    "dette_nette": -141962765.0
+   },
+   "controles": {
+    "revenu_an10": 4324727561.256324,
+    "multiple_revenu_10ans": 1.651381639060671,
+    "roc_an10": 18.207321408697112,
+    "part_valeur_terminale": 57.84730398971598
+   },
+   "sensibilite": {
+    "wacc": [
+     8.3,
+     9.3,
+     10.3
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      35.14,
+      36.33,
+      37.73
+     ],
+     [
+      30.01,
+      30.73,
+      31.55
+     ],
+     [
+      26.13,
+      26.58,
+      27.07
+     ]
+    ]
+   }
   }
  },
  "aliases": {
@@ -3434,6 +3516,7 @@
   "EMCOR": "EME",
   "ADYEN": "ADYEN.AS",
   "VISTA": "VIST",
-  "NAPCO": "NSSC"
+  "NAPCO": "NSSC",
+  "GENTEX": "GNTX"
  }
 }
