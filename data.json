@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:45:49+00:00",
+ "updated": "2026-12-02T20:50:34+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -10203,6 +10203,161 @@
       "label": "Discipline du capital",
       "ok": true,
       "det": "Retour 2.4 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +33.7 %/an — branche réinvestissement OK."
+     },
+     {
+      "label": "Ancre prix (comme le filtre principal)",
+      "ok": true,
+      "det": "Reprend le check 6 principal : décote >= 25 % ou >= 20 % sous le DCF."
+     }
+    ]
+   }
+  },
+  "PRYMY": {
+   "ticker": "PRYMY",
+   "name": "Prysmian S.p.A.",
+   "price": 58.51,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Electrical Equipment & Parts",
+   "score": 5,
+   "verdict": "NON",
+   "fails": [
+    "Croissance BPA forward (parcours)",
+    "P/E forward"
+   ],
+   "checks": [
+    {
+     "label": "Croissance BPA forward (parcours)",
+     "ok": false,
+     "val": "n/d",
+     "barre": "plancher +10 % · parcours >= +20 %/an",
+     "margin": "Estimations annuelles indisponibles (Yahoo)."
+    },
+    {
+     "label": "Croissance revenus forward",
+     "ok": true,
+     "val": "+20.4 %",
+     "barre": ">= +20 %/an",
+     "margin": "+0.4 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
+    },
+    {
+     "label": "P/E forward",
+     "ok": false,
+     "val": "n/d",
+     "barre": "<= 20x",
+     "margin": "P/E forward indisponible."
+    },
+    {
+     "label": "FCF TTM",
+     "ok": true,
+     "val": "1.68 Md$",
+     "barre": "> 0",
+     "margin": "Source : 4 derniers trimestres, OCF - capex (Yahoo)."
+    },
+    {
+     "label": "Dette nette / EBITDA",
+     "ok": true,
+     "val": "1.44x",
+     "barre": "<= 2x",
+     "margin": "Dette nette 2.95 Md$ / EBITDA 2.05 Md$."
+    },
+    {
+     "label": "Ancre prix (décote ou DCF)",
+     "ok": true,
+     "val": "-37.0 %",
+     "barre": ">= 25 % ou >= 20 % sous le DCF",
+     "margin": "Décote -37.0 % (barre 25 % — passe) · marge sous le DCF +25.5 % (prix 58.51 vs valeur 78.58 USD — barre 20 % — passe)."
+    },
+    {
+     "label": "Capitalisation",
+     "ok": true,
+     "val": "35.03 Md$",
+     "barre": ">= 2 Md$",
+     "margin": "17.5x le plancher."
+    }
+   ],
+   "flags": [
+    "Actions +3.4 %/an (dilution sous contrôle).",
+    "Bêta 0.93."
+   ],
+   "dcf": {
+    "value": 78.5772128848267,
+    "mos": 0.3429706526205212,
+    "implied": 0.13345092852589657,
+    "implied_note": null,
+    "note": "Hypothèses : FCF 1.68 Md$ en base, croissance prudente (min. des mesures) 20.4 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
+   },
+   "rdca": {
+    "anchor": 92.89,
+    "buy": [
+     37.156,
+     45.5161
+    ],
+    "sm": [
+     31.582600000000003,
+     37.156
+    ],
+    "add_hi": 68.7386,
+    "zone": "Add Zone",
+    "mult": "1X DCA"
+   },
+   "qualite": [
+    {
+     "label": "ROE",
+     "val": 0.1682,
+     "seuil": 0.15,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIC",
+     "val": 0.15214000207103656,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIIC",
+     "val": 0.21639883449883449,
+     "seuil": 0.1,
+     "lo": -0.1,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROCE",
+     "val": 0.19405612509060785,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    }
+   ],
+   "date": "2026-12-02T20:50:34+00:00",
+   "compounders": {
+    "verdict": "NON",
+    "rows": [
+     {
+      "label": "Rendement espéré >= 12 %/an",
+      "ok": false,
+      "det": "Parcours BPA indisponible — rendement espéré n/d."
+     },
+     {
+      "label": "ROIC soutenu >= 15 %",
+      "ok": false,
+      "det": "ROIC 11.9 % (moyenne sur 4 exercice(s)) — barre 15 %."
+     },
+     {
+      "label": "Intouchables (FCF, levier, cap)",
+      "ok": true,
+      "det": "FCF > 0, levier <= 2x, cap >= 2 Md$ : respectés."
+     },
+     {
+      "label": "Discipline du capital",
+      "ok": false,
+      "det": "Retour 0.9 %/an (dividende + rachats nets) ; croissance FCF +32.9 %/an."
      },
      {
       "label": "Ancre prix (comme le filtre principal)",
