@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:14:29+00:00",
+ "updated": "2026-12-02T20:15:58+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -4294,6 +4294,70 @@
    "date": "2026-12-02T20:14:29+00:00",
    "nd": "BPA indisponible — historique des bénéfices introuvable (Yahoo).",
    "devise_note": "Devises différentes : cours en HKD, états financiers en CNY. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
+  },
+  "TCEHY": {
+   "ticker": "TCEHY",
+   "name": "Tencent Holdings Limited",
+   "price": 43.96,
+   "currency": "USD",
+   "devise_fin": "CNY",
+   "devise_mix": true,
+   "sector": "Communication Services",
+   "industry": "Internet Content & Information",
+   "cap": 395842551808.0,
+   "eps_ttm": 25.628999999999998,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 19.341
+    },
+    {
+     "annee": 2023,
+     "eps": 11.887
+    },
+    {
+     "annee": 2024,
+     "eps": 20.486
+    },
+    {
+     "annee": 2025,
+     "eps": 24.153
+    }
+   ],
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 38.79842758178711
+    },
+    {
+     "annee": 2023,
+     "prix": 36.716148376464844
+    },
+    {
+     "annee": 2024,
+     "prix": 52.10649108886719
+    },
+    {
+     "annee": 2025,
+     "prix": 75.66698455810547
+    },
+    {
+     "annee": 2026,
+     "prix": 43.959999084472656
+    }
+   ],
+   "regularite": 0.2628349452917652,
+   "cagr_hist": 0.07687191873809018,
+   "g_defaut": 0.03573278407125846,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 30.547120428314685,
+   "prix_5ans": 519.3010472813496,
+   "rendement_estime": 0.6385975566533566,
+   "prix_a_payer": 258.18439932432426,
+   "date": "2026-12-02T20:15:58+00:00",
+   "devise_note": "Devises différentes : cours en USD, états financiers en CNY. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
   }
  }
 }
