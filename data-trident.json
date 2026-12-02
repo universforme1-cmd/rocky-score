@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:01:27+00:00",
+ "updated": "2026-12-02T20:14:29+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -12,7 +12,8 @@
   "XYLEM": "XYL",
   "NVIDIA": "NVDA",
   "NAPCO": "NSSC",
-  "GENTEX": "GNTX"
+  "GENTEX": "GNTX",
+  "TENCENT": "0700.HK"
  },
  "fiches": {
   "NFLX": {
@@ -4225,6 +4226,74 @@
    "rendement_estime": 0.19098824813699466,
    "prix_a_payer": 23.76791464464119,
    "date": "2026-12-02T16:35:07+00:00"
+  },
+  "0700.HK": {
+   "ticker": "0700.HK",
+   "name": "Tencent Holdings Limited",
+   "price": 345.0,
+   "currency": "HKD",
+   "devise_fin": "CNY",
+   "devise_mix": true,
+   "sector": "Communication Services",
+   "industry": "Internet Content & Information",
+   "cap": 3106589638656.0,
+   "eps_ttm": null,
+   "eps_base_note": "",
+   "eps_hist": [],
+   "prix_hist": [
+    {
+     "annee": 2017,
+     "prix": 355.2438049316406
+    },
+    {
+     "annee": 2018,
+     "prix": 275.38482666015625
+    },
+    {
+     "annee": 2019,
+     "prix": 330.3896789550781
+    },
+    {
+     "annee": 2020,
+     "prix": 499.3811950683594
+    },
+    {
+     "annee": 2021,
+     "prix": 404.2262878417969
+    },
+    {
+     "annee": 2022,
+     "prix": 306.01995849609375
+    },
+    {
+     "annee": 2023,
+     "prix": 285.2431945800781
+    },
+    {
+     "annee": 2024,
+     "prix": 411.37420654296875
+    },
+    {
+     "annee": 2025,
+     "prix": 592.1014404296875
+    },
+    {
+     "annee": 2026,
+     "prix": 345.0
+    }
+   ],
+   "regularite": null,
+   "cagr_hist": null,
+   "g_defaut": 0.009315461092318733,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": null,
+   "prix_5ans": null,
+   "rendement_estime": null,
+   "prix_a_payer": null,
+   "date": "2026-12-02T20:14:29+00:00",
+   "nd": "BPA indisponible — historique des bénéfices introuvable (Yahoo).",
+   "devise_note": "Devises différentes : cours en HKD, états financiers en CNY. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
   }
  }
 }
