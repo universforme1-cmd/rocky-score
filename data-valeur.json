@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:20:43+00:00",
+ "updated": "2026-12-03T13:29:29+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -3763,6 +3763,88 @@
       147.27,
       152.11,
       157.68
+     ]
+    ]
+   }
+  },
+  "PODD": {
+   "ticker": "PODD",
+   "nom": "Insulet Corporation",
+   "secteur": "Healthcare",
+   "prix": 134.78,
+   "capi": 9349828608.0,
+   "actions": 69371043.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-03T13:29:29+00:00",
+   "valeur": 133.25337755482315,
+   "valeur_ponderee": 130.77524451466584,
+   "ecart": -1.1326772853367362,
+   "ecart_pondere": -2.971327708364857,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": 76.0113085845537,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": 133.25337755482315,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 180.5829143644633,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 3189200000.0,
+    "marge_actuelle": 18.437225636523266,
+    "croissance_1_5": 11.700000000000001,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 5.076000213623047,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 0.86,
+    "beta": 0.9291225288662563,
+    "cout_fonds_propres": 9.2570515935212,
+    "cout_dette_apres_impot": 4.433502989661127,
+    "wacc": 8.807015883598472,
+    "taux_impot": 21.89036605354216,
+    "roc_actuel": 23.471210527655977,
+    "roc_stable": 16.139113205627226,
+    "ventes_sur_capital": 1.6298037612428455,
+    "dette_nette": 377700000.0
+   },
+   "controles": {
+    "revenu_an10": 7473237896.282064,
+    "multiple_revenu_10ans": 2.3432954647817836,
+    "roc_an10": 23.471210527655977,
+    "part_valeur_terminale": 66.05381862910959
+   },
+   "sensibilite": {
+    "wacc": [
+     7.81,
+     8.81,
+     9.81
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      155.54,
+      163.74,
+      173.54
+     ],
+     [
+      128.18,
+      133.25,
+      139.12
+     ],
+     [
+      108.04,
+      111.31,
+      115.01
      ]
     ]
    }
