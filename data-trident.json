@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:24:33+00:00",
+ "updated": "2026-12-03T15:35:13+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -4740,6 +4740,69 @@
    "rendement_estime": 0.002823019939232063,
    "prix_a_payer": 47.68038299277812,
    "date": "2026-12-03T13:46:47+00:00"
+  },
+  "VECO": {
+   "ticker": "VECO",
+   "name": "Veeco Instruments Inc.",
+   "price": 40.79,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Technology",
+   "industry": "Semiconductor Equipment & Materials",
+   "cap": 2493906944.0,
+   "eps_ttm": 0.39999999999999997,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 2.71
+    },
+    {
+     "annee": 2023,
+     "eps": -0.56
+    },
+    {
+     "annee": 2024,
+     "eps": 1.23
+    },
+    {
+     "annee": 2025,
+     "eps": 0.59
+    }
+   ],
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 18.579999923706055
+    },
+    {
+     "annee": 2023,
+     "prix": 31.030000686645508
+    },
+    {
+     "annee": 2024,
+     "prix": 26.799999237060547
+    },
+    {
+     "annee": 2025,
+     "prix": 28.579999923706055
+    },
+    {
+     "annee": 2026,
+     "prix": 40.790000915527344
+    }
+   ],
+   "regularite": null,
+   "cagr_hist": null,
+   "g_defaut": 0.25,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 1.220703125,
+   "prix_5ans": 20.751953125,
+   "rendement_estime": -0.1264232749481521,
+   "prix_a_payer": 10.317388305750644,
+   "date": "2026-12-03T15:35:13+00:00"
   }
  }
 }
