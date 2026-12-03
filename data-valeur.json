@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:25:45+00:00",
+ "updated": "2026-12-03T15:36:06+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -3845,6 +3845,88 @@
       108.04,
       111.31,
       115.01
+     ]
+    ]
+   }
+  },
+  "VECO": {
+   "ticker": "VECO",
+   "nom": "Veeco Instruments Inc.",
+   "secteur": "Technology",
+   "prix": 40.72,
+   "capi": 2489627136.0,
+   "actions": 61140157.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-03T15:36:05+00:00",
+   "valeur": -8.131795158078132,
+   "valeur_ponderee": -4.33991236731712,
+   "ecart": -119.97002740196005,
+   "ecart_pondere": -110.65793803368645,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": -3.615826015343157,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": -8.131795158078132,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 2.519766862230941,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 726223000.0,
+    "marge_actuelle": 5.036056417932233,
+    "croissance_1_5": 30.0,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 5.059999942779541,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 1.02,
+    "beta": 1.1234259438350789,
+    "cout_fonds_propres": 10.115416690037396,
+    "cout_dette_apres_impot": 6.067813782742377,
+    "wacc": 9.7293279378011,
+    "taux_impot": 3.8381325235081047,
+    "roc_actuel": 4.9960905241637565,
+    "roc_stable": 9.7293279378011,
+    "ventes_sur_capital": 1.0316605486862442,
+    "dette_nette": -219986000.0
+   },
+   "controles": {
+    "revenu_an10": 5019339318.841458,
+    "multiple_revenu_10ans": 6.911567547215467,
+    "roc_an10": 4.996090524163757,
+    "part_valeur_terminale": null
+   },
+   "sensibilite": {
+    "wacc": [
+     8.73,
+     9.73,
+     10.73
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      -4.99,
+      -4.85,
+      -4.67
+     ],
+     [
+      -8.01,
+      -8.13,
+      -8.26
+     ],
+     [
+      -10.0,
+      -10.26,
+      -10.53
      ]
     ]
    }
