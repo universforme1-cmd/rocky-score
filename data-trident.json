@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:49:08+00:00",
+ "updated": "2026-12-03T17:49:37+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -16,7 +16,8 @@
   "TENCENT": "0700.HK",
   "VNP": "VNP.TO",
   "HERSHEY": "HSY",
-  "COPART": "CPRT"
+  "COPART": "CPRT",
+  "DEXCOM": "DXCM"
  },
  "fiches": {
   "NFLX": {
@@ -5005,37 +5006,34 @@
   "DXCM": {
    "ticker": "DXCM",
    "name": "DexCom, Inc.",
-   "price": 73.04,
+   "price": 73.175,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Healthcare",
    "industry": "Medical Devices",
-   "cap": 27240335360.0,
-   "eps_ttm": null,
-   "eps_base_note": "",
-   "eps_hist": [],
+   "cap": 27290683392.0,
+   "eps_ttm": 2.55,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 0.82
+    },
+    {
+     "annee": 2023,
+     "eps": 1.3
+    },
+    {
+     "annee": 2024,
+     "eps": 1.42
+    },
+    {
+     "annee": 2025,
+     "eps": 2.09
+    }
+   ],
    "prix_hist": [
-    {
-     "annee": 2017,
-     "prix": 14.34749984741211
-    },
-    {
-     "annee": 2018,
-     "prix": 29.950000762939453
-    },
-    {
-     "annee": 2019,
-     "prix": 54.685001373291016
-    },
-    {
-     "annee": 2020,
-     "prix": 92.43000030517578
-    },
-    {
-     "annee": 2021,
-     "prix": 134.2375030517578
-    },
     {
      "annee": 2022,
      "prix": 113.23999786376953
@@ -5054,20 +5052,19 @@
     },
     {
      "annee": 2026,
-     "prix": 73.01499938964844
+     "prix": 73.17500305175781
     }
    ],
-   "regularite": null,
-   "cagr_hist": null,
+   "regularite": 0.9461023143430525,
+   "cagr_hist": 0.36597938323358603,
    "g_defaut": 0.22579369101084867,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": null,
-   "prix_5ans": null,
-   "rendement_estime": null,
-   "prix_a_payer": null,
-   "date": "2026-12-03T17:49:08+00:00",
-   "nd": "BPA indisponible — historique des bénéfices introuvable (Yahoo)."
+   "eps_5ans": 7.057113288784544,
+   "prix_5ans": 119.97092590933725,
+   "rendement_estime": 0.10393284737514774,
+   "prix_a_payer": 59.64675327431731,
+   "date": "2026-12-03T17:49:37+00:00"
   }
  }
 }
