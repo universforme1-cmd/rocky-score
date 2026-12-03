@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T17:48:06+00:00",
+ "updated": "2026-12-03T17:49:08+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -5001,6 +5001,73 @@
    "rendement_estime": 0.019930961088437504,
    "prix_a_payer": 3065.626552220727,
    "date": "2026-12-03T16:18:12+00:00"
+  },
+  "DXCM": {
+   "ticker": "DXCM",
+   "name": "DexCom, Inc.",
+   "price": 73.04,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Healthcare",
+   "industry": "Medical Devices",
+   "cap": 27240335360.0,
+   "eps_ttm": null,
+   "eps_base_note": "",
+   "eps_hist": [],
+   "prix_hist": [
+    {
+     "annee": 2017,
+     "prix": 14.34749984741211
+    },
+    {
+     "annee": 2018,
+     "prix": 29.950000762939453
+    },
+    {
+     "annee": 2019,
+     "prix": 54.685001373291016
+    },
+    {
+     "annee": 2020,
+     "prix": 92.43000030517578
+    },
+    {
+     "annee": 2021,
+     "prix": 134.2375030517578
+    },
+    {
+     "annee": 2022,
+     "prix": 113.23999786376953
+    },
+    {
+     "annee": 2023,
+     "prix": 124.08999633789062
+    },
+    {
+     "annee": 2024,
+     "prix": 77.7699966430664
+    },
+    {
+     "annee": 2025,
+     "prix": 66.37000274658203
+    },
+    {
+     "annee": 2026,
+     "prix": 73.01499938964844
+    }
+   ],
+   "regularite": null,
+   "cagr_hist": null,
+   "g_defaut": 0.22579369101084867,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": null,
+   "prix_5ans": null,
+   "rendement_estime": null,
+   "prix_a_payer": null,
+   "date": "2026-12-03T17:49:08+00:00",
+   "nd": "BPA indisponible — historique des bénéfices introuvable (Yahoo)."
   }
  }
 }
