@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:49:44+00:00",
+ "updated": "2026-12-03T15:54:24+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -4811,6 +4811,73 @@
    "rendement_estime": -0.1264232749481521,
    "prix_a_payer": 10.317388305750644,
    "date": "2026-12-03T15:35:13+00:00"
+  },
+  "RMD": {
+   "ticker": "RMD",
+   "name": "ResMed Inc.",
+   "price": 230.835,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Healthcare",
+   "industry": "Medical Instruments & Supplies",
+   "cap": 32468576256.0,
+   "eps_ttm": null,
+   "eps_base_note": "",
+   "eps_hist": [],
+   "prix_hist": [
+    {
+     "annee": 2017,
+     "prix": 77.46717834472656
+    },
+    {
+     "annee": 2018,
+     "prix": 105.65100860595703
+    },
+    {
+     "annee": 2019,
+     "prix": 145.63571166992188
+    },
+    {
+     "annee": 2020,
+     "prix": 201.45762634277344
+    },
+    {
+     "annee": 2021,
+     "prix": 248.6212921142578
+    },
+    {
+     "annee": 2022,
+     "prix": 200.2153778076172
+    },
+    {
+     "annee": 2023,
+     "prix": 167.08961486816406
+    },
+    {
+     "annee": 2024,
+     "prix": 224.20884704589844
+    },
+    {
+     "annee": 2025,
+     "prix": 238.25416564941406
+    },
+    {
+     "annee": 2026,
+     "prix": 230.8350067138672
+    }
+   ],
+   "regularite": null,
+   "cagr_hist": null,
+   "g_defaut": 0.0881492750415267,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": null,
+   "prix_5ans": null,
+   "rendement_estime": null,
+   "prix_a_payer": null,
+   "date": "2026-12-03T15:54:24+00:00",
+   "nd": "BPA indisponible — historique des bénéfices introuvable (Yahoo)."
   }
  }
 }
