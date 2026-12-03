@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T12:37:20+00:00",
+ "updated": "2026-12-03T12:38:12+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -4551,6 +4551,73 @@
    "date": "2026-12-02T21:00:18+00:00",
    "nd": "BPA indisponible — historique des bénéfices introuvable (Yahoo).",
    "devise_note": "Devises différentes : cours en CAD, états financiers en USD. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
+  },
+  "CRM": {
+   "ticker": "CRM",
+   "name": "Salesforce, Inc.",
+   "price": 192.37,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Technology",
+   "industry": "Software - Application",
+   "cap": 158320508928.0,
+   "eps_ttm": null,
+   "eps_base_note": "",
+   "eps_hist": [],
+   "prix_hist": [
+    {
+     "annee": 2017,
+     "prix": 100.3149642944336
+    },
+    {
+     "annee": 2018,
+     "prix": 134.40420532226562
+    },
+    {
+     "annee": 2019,
+     "prix": 159.59332275390625
+    },
+    {
+     "annee": 2020,
+     "prix": 218.36143493652344
+    },
+    {
+     "annee": 2021,
+     "prix": 249.36949157714844
+    },
+    {
+     "annee": 2022,
+     "prix": 130.10621643066406
+    },
+    {
+     "annee": 2023,
+     "prix": 258.21075439453125
+    },
+    {
+     "annee": 2024,
+     "prix": 329.8995056152344
+    },
+    {
+     "annee": 2025,
+     "prix": 263.10595703125
+    },
+    {
+     "annee": 2026,
+     "prix": 192.3699951171875
+    }
+   ],
+   "regularite": null,
+   "cagr_hist": null,
+   "g_defaut": 0.13139107297167585,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": null,
+   "prix_5ans": null,
+   "rendement_estime": null,
+   "prix_a_payer": null,
+   "date": "2026-12-03T12:38:12+00:00",
+   "nd": "BPA indisponible — historique des bénéfices introuvable (Yahoo)."
   }
  }
 }
