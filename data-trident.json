@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:35:13+00:00",
+ "updated": "2026-12-03T15:49:44+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -3739,34 +3739,41 @@
   "FICO": {
    "ticker": "FICO",
    "name": "Fair Isaac Corporation",
-   "price": 694.985,
+   "price": 659.145,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Software - Application",
-   "cap": 14859423744.0,
-   "eps_ttm": 36.32,
-   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
-   "eps_hist": [
-    {
-     "annee": 2023,
-     "eps": 16.93
-    },
-    {
-     "annee": 2024,
-     "eps": 20.45
-    },
-    {
-     "annee": 2025,
-     "eps": 26.54
-    },
-    {
-     "annee": 2026,
-     "eps": 36.32
-    }
-   ],
+   "cap": 14093131776.0,
+   "eps_ttm": null,
+   "eps_base_note": "",
+   "eps_hist": [],
    "prix_hist": [
+    {
+     "annee": 2017,
+     "prix": 153.1999969482422
+    },
+    {
+     "annee": 2018,
+     "prix": 187.0
+    },
+    {
+     "annee": 2019,
+     "prix": 374.67999267578125
+    },
+    {
+     "annee": 2020,
+     "prix": 511.0400085449219
+    },
+    {
+     "annee": 2021,
+     "prix": 433.6700134277344
+    },
+    {
+     "annee": 2022,
+     "prix": 598.5800170898438
+    },
     {
      "annee": 2023,
      "prix": 1164.010009765625
@@ -3781,19 +3788,20 @@
     },
     {
      "annee": 2026,
-     "prix": 694.9849853515625
+     "prix": 659.14501953125
     }
    ],
-   "regularite": 0.9881138843715941,
-   "cagr_hist": 0.28972255190144036,
+   "regularite": null,
+   "cagr_hist": null,
    "g_defaut": 0.08863468620102322,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 55.533708787674506,
-   "prix_5ans": 944.0730493904666,
-   "rendement_estime": 0.0631781283505608,
-   "prix_a_payer": 469.3711565790534,
-   "date": "2026-12-01T16:39:50+00:00"
+   "eps_5ans": null,
+   "prix_5ans": null,
+   "rendement_estime": null,
+   "prix_a_payer": null,
+   "date": "2026-12-03T15:49:44+00:00",
+   "nd": "BPA indisponible — historique des bénéfices introuvable (Yahoo)."
   },
   "WSO": {
    "ticker": "WSO",
