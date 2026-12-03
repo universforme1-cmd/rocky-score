@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:50:34+00:00",
+ "updated": "2026-12-03T12:42:41+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -10358,6 +10358,160 @@
       "label": "Discipline du capital",
       "ok": false,
       "det": "Retour 0.9 %/an (dividende + rachats nets) ; croissance FCF +32.9 %/an."
+     },
+     {
+      "label": "Ancre prix (comme le filtre principal)",
+      "ok": true,
+      "det": "Reprend le check 6 principal : décote >= 25 % ou >= 20 % sous le DCF."
+     }
+    ]
+   }
+  },
+  "HSY": {
+   "ticker": "HSY",
+   "name": "The Hershey Company",
+   "price": 177.96,
+   "currency": "USD",
+   "sector": "Consumer Defensive",
+   "industry": "Confectioners",
+   "score": 5,
+   "verdict": "NON",
+   "fails": [
+    "Croissance BPA forward (parcours)",
+    "Croissance revenus forward"
+   ],
+   "checks": [
+    {
+     "label": "Croissance BPA forward (parcours)",
+     "ok": false,
+     "val": "0y +38 % · +1y +9 %",
+     "barre": "plancher +10 % · parcours >= +20 %/an",
+     "margin": "Année la plus faible : +9 % (plancher +10 %) ; parcours composé : +22.4 %/an (barre +20 %/an). Moyenne du parcours : +23.2 % — à titre de référence seulement."
+    },
+    {
+     "label": "Croissance revenus forward",
+     "ok": false,
+     "val": "+2.1 %",
+     "barre": ">= +20 %/an",
+     "margin": "-17.9 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
+    },
+    {
+     "label": "P/E forward",
+     "ok": true,
+     "val": "18.83x",
+     "barre": "<= 20x",
+     "margin": "-6 % vs la barre de 20x."
+    },
+    {
+     "label": "FCF TTM",
+     "ok": true,
+     "val": "2.12 Md$",
+     "barre": "> 0",
+     "margin": "Source : 4 derniers trimestres, OCF - capex (Yahoo)."
+    },
+    {
+     "label": "Dette nette / EBITDA",
+     "ok": true,
+     "val": "1.52x",
+     "barre": "<= 2x",
+     "margin": "Dette nette 4.75 Md$ / EBITDA 3.14 Md$."
+    },
+    {
+     "label": "Ancre prix (décote ou DCF)",
+     "ok": true,
+     "val": "-25.7 %",
+     "barre": ">= 25 % ou >= 20 % sous le DCF",
+     "margin": "Décote -25.7 % (barre 25 % — passe) · marge sous le DCF -2.8 % (prix 177.96 vs valeur 173.19 USD — barre 20 % — échoue)."
+    },
+    {
+     "label": "Capitalisation",
+     "ok": true,
+     "val": "35.77 Md$",
+     "barre": ">= 2 Md$",
+     "margin": "17.9x le plancher."
+    }
+   ],
+   "flags": [
+    "Bêta 0.07."
+   ],
+   "dcf": {
+    "value": 173.19425143466057,
+    "mos": -0.026779886296580346,
+    "implied": 0.026782125176198712,
+    "implied_note": null,
+    "note": "Hypothèses : FCF 2.12 Md$ en base, croissance prudente (min. des mesures) 2.1 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
+   },
+   "rdca": {
+    "anchor": 239.48,
+    "buy": [
+     95.792,
+     117.34519999999999
+    ],
+    "sm": [
+     81.42320000000001,
+     95.792
+    ],
+    "add_hi": 177.21519999999998,
+    "zone": "Au-dessus des zones d'achat",
+    "mult": "—"
+   },
+   "qualite": [
+    {
+     "label": "ROE",
+     "val": 0.37999,
+     "seuil": 0.15,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIC",
+     "val": 0.11077775062675499,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIIC",
+     "val": -0.48017344209970386,
+     "seuil": 0.1,
+     "lo": -0.1,
+     "hi": 0.4,
+     "ok": false
+    },
+    {
+     "label": "ROCE",
+     "val": 0.15228521908010464,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    }
+   ],
+   "date": "2026-12-03T12:42:41+00:00",
+   "compounders": {
+    "verdict": "PAS ENCORE",
+    "rows": [
+     {
+      "label": "Rendement espéré >= 12 %/an",
+      "ok": true,
+      "det": "Croissance +22.4 % (plafonnée à 25 %) + dividende 3.3 % + rachats nets 0.0 % - contraction 4.4 % = +21.2 %/an (barre 12 % ; croissance brute +22.4 %/an, plancher +7 %)."
+     },
+     {
+      "label": "ROIC soutenu >= 15 %",
+      "ok": true,
+      "det": "ROIC 20.3 % (moyenne sur 4 exercice(s)) — barre 15 %."
+     },
+     {
+      "label": "Intouchables (FCF, levier, cap)",
+      "ok": true,
+      "det": "FCF > 0, levier <= 2x, cap >= 2 Md$ : respectés."
+     },
+     {
+      "label": "Discipline du capital",
+      "ok": false,
+      "det": "Retour 3.3 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF -1.1 %/an."
      },
      {
       "label": "Ancre prix (comme le filtre principal)",
