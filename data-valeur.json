@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T20:46:03+00:00",
+ "updated": "2026-12-03T12:20:43+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -3684,6 +3684,88 @@
    "devise_fin": "EUR",
    "date": "2026-12-02T20:46:03+00:00",
    "nd": "Devises différentes : cours en USD, états financiers en EUR — non converti, valeur non calculée."
+  },
+  "HSY": {
+   "ticker": "HSY",
+   "nom": "The Hershey Company",
+   "secteur": "Consumer Defensive",
+   "prix": 177.96,
+   "capi": 35766468608.0,
+   "actions": 146366875.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-03T12:20:43+00:00",
+   "valeur": 185.96218125005015,
+   "valeur_ponderee": 179.8971408799974,
+   "ecart": 4.496617919785417,
+   "ecart_pondere": 1.0885260058425494,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": 129.76537036239588,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": 185.96218125005015,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 217.89883065749342,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 12258004000.0,
+    "marge_actuelle": 20.837584977130046,
+    "croissance_1_5": 2.1399999999999997,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 5.076000213623047,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 0.64,
+    "beta": 0.7151672536971724,
+    "cout_fonds_propres": 8.294252855260323,
+    "cout_dette_apres_impot": 4.390957838937296,
+    "wacc": 7.77976132421511,
+    "taux_impot": 22.639928229768255,
+    "roc_actuel": 20.520928241868333,
+    "roc_stable": 14.15034478304172,
+    "ventes_sur_capital": 1.2730127512052232,
+    "dette_nette": 4753413000.0
+   },
+   "controles": {
+    "revenu_an10": 15309622424.732586,
+    "multiple_revenu_10ans": 1.2489490478819052,
+    "roc_an10": 20.52092824186833,
+    "part_valeur_terminale": 58.32657828501622
+   },
+   "sensibilite": {
+    "wacc": [
+     6.78,
+     7.78,
+     8.78
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      221.34,
+      235.51,
+      253.26
+     ],
+     [
+      177.92,
+      185.96,
+      195.56
+     ],
+     [
+      147.27,
+      152.11,
+      157.68
+     ]
+    ]
+   }
   }
  },
  "aliases": {
