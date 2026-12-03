@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:36:06+00:00",
+ "updated": "2026-12-03T18:20:08+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -3927,6 +3927,88 @@
       -10.0,
       -10.26,
       -10.53
+     ]
+    ]
+   }
+  },
+  "UHS": {
+   "ticker": "UHS",
+   "nom": "Universal Health Services, Inc.",
+   "secteur": "Healthcare",
+   "prix": 171.5,
+   "capi": 9887337472.0,
+   "actions": 50403612.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-03T18:20:08+00:00",
+   "valeur": 304.46607396716917,
+   "valeur_ponderee": 302.4253800822898,
+   "ecart": 77.53123846482166,
+   "ecart_pondere": 76.34132949404653,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": 163.30427266957156,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": 304.46607396716917,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 437.46509972524933,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 18352594000.0,
+    "marge_actuelle": 10.84977960063847,
+    "croissance_1_5": 4.64,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 5.0889997482299805,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 0.86,
+    "beta": 1.2703035985370448,
+    "cout_fonds_propres": 10.80536594164668,
+    "cout_dette_apres_impot": 4.345026486119537,
+    "wacc": 8.321428527075335,
+    "taux_impot": 23.624069635942487,
+    "roc_actuel": 11.178792314158887,
+    "roc_stable": 9.750110420617112,
+    "ventes_sur_capital": 1.3490171098082175,
+    "dette_nette": 6007570000.0
+   },
+   "controles": {
+    "revenu_an10": 27153595281.885666,
+    "multiple_revenu_10ans": 1.479550808015786,
+    "roc_an10": 11.178792314158892,
+    "part_valeur_terminale": 62.03203241015353
+   },
+   "sensibilite": {
+    "wacc": [
+     7.32,
+     8.32,
+     9.32
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      383.05,
+      398.15,
+      416.35
+     ],
+     [
+      297.56,
+      304.47,
+      312.37
+     ],
+     [
+      235.76,
+      238.5,
+      241.45
      ]
     ]
    }
