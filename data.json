@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:36:51+00:00",
+ "updated": "2026-12-03T19:59:44+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -10061,7 +10061,7 @@
   "GNTX": {
    "ticker": "GNTX",
    "name": "Gentex Corporation",
-   "price": 19.92,
+   "price": 20.135,
    "currency": "USD",
    "sector": "Consumer Cyclical",
    "industry": "Auto Parts",
@@ -10089,7 +10089,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "9.33x",
+     "val": "9.43x",
      "barre": "<= 20x",
      "margin": "-53 % vs la barre de 20x."
     },
@@ -10110,16 +10110,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-24.8 %",
+     "val": "-24.0 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -24.8 % (barre 25 % — échoue) · marge sous le DCF +47.1 % (prix 19.92 vs valeur 37.68 USD — barre 20 % — passe)."
+     "margin": "Décote -24.0 % (barre 25 % — échoue) · marge sous le DCF +46.6 % (prix 20.14 vs valeur 37.68 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "4.09 Md$",
+     "val": "4.13 Md$",
      "barre": ">= 2 Md$",
-     "margin": "2.0x le plancher."
+     "margin": "2.1x le plancher."
     }
    ],
    "flags": [
@@ -10127,22 +10127,22 @@
    ],
    "dcf": {
     "value": 37.678898210075786,
-    "mos": 0.8915109543210735,
-    "implied": -0.08603366072870139,
+    "mos": 0.8713135440812407,
+    "implied": -0.08361569045254419,
     "implied_note": null,
     "note": "Hypothèses : FCF 449 M$ en base, croissance prudente (min. des mesures) 6.3 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
    "rdca": {
-    "anchor": 27.583269119262695,
+    "anchor": 27.583271026611328,
     "buy": [
-     11.03330764770508,
-     13.51580186843872
+     11.033308410644532,
+     13.51580280303955
     ],
     "sm": [
-     9.378311500549318,
-     11.03330764770508
+     9.378312149047852,
+     11.033308410644532
     ],
-    "add_hi": 20.411619148254395,
+    "add_hi": 20.411620559692384,
     "zone": "Add Zone",
     "mult": "1X DCA"
    },
@@ -10180,7 +10180,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-02T17:01:54+00:00",
+   "date": "2026-12-03T19:59:44+00:00",
    "compounders": {
     "verdict": "PAS ENCORE",
     "rows": [
