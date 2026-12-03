@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:57:12+00:00",
+ "updated": "2026-12-03T16:18:12+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -4938,6 +4938,69 @@
    "rendement_estime": 0.05034180348083672,
    "prix_a_payer": 17.76420858439583,
    "date": "2026-12-03T15:57:12+00:00"
+  },
+  "NVR": {
+   "ticker": "NVR",
+   "name": "NVR, Inc.",
+   "price": 5586.69,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Consumer Cyclical",
+   "industry": "Residential Construction",
+   "cap": 14781197312.0,
+   "eps_ttm": 362.71000000000004,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 491.82
+    },
+    {
+     "annee": 2023,
+     "eps": 463.31
+    },
+    {
+     "annee": 2024,
+     "eps": 506.69
+    },
+    {
+     "annee": 2025,
+     "eps": 436.55
+    }
+   ],
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 4612.580078125
+    },
+    {
+     "annee": 2023,
+     "prix": 7000.4501953125
+    },
+    {
+     "annee": 2024,
+     "prix": 8178.89990234375
+    },
+    {
+     "annee": 2025,
+     "prix": 7292.77001953125
+    },
+    {
+     "annee": 2026,
+     "prix": 5586.68994140625
+    }
+   ],
+   "regularite": 0.2743206829018413,
+   "cagr_hist": -0.038957481088154444,
+   "g_defaut": 0.0,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 362.71000000000004,
+   "prix_5ans": 6166.070000000001,
+   "rendement_estime": 0.019930961088437504,
+   "prix_a_payer": 3065.626552220727,
+   "date": "2026-12-03T16:18:12+00:00"
   }
  }
 }
