@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:40:59+00:00",
+ "updated": "2026-12-07T14:55:50+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -5212,6 +5212,73 @@
    "rendement_estime": 0.21766096819191239,
    "prix_a_payer": 228.8975384346236,
    "date": "2026-12-03T18:17:47+00:00"
+  },
+  "IESC": {
+   "ticker": "IESC",
+   "name": "IES Holdings, Inc.",
+   "price": 186.89,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Industrials",
+   "industry": "Engineering & Construction",
+   "cap": 7459141120.0,
+   "eps_ttm": null,
+   "eps_base_note": "",
+   "eps_hist": [],
+   "prix_hist": [
+    {
+     "annee": 2017,
+     "prix": 8.625
+    },
+    {
+     "annee": 2018,
+     "prix": 7.775000095367432
+    },
+    {
+     "annee": 2019,
+     "prix": 12.829999923706055
+    },
+    {
+     "annee": 2020,
+     "prix": 23.020000457763672
+    },
+    {
+     "annee": 2021,
+     "prix": 25.31999969482422
+    },
+    {
+     "annee": 2022,
+     "prix": 17.78499984741211
+    },
+    {
+     "annee": 2023,
+     "prix": 39.61000061035156
+    },
+    {
+     "annee": 2024,
+     "prix": 100.4800033569336
+    },
+    {
+     "annee": 2025,
+     "prix": 194.50999450683594
+    },
+    {
+     "annee": 2026,
+     "prix": 186.88999938964844
+    }
+   ],
+   "regularite": null,
+   "cagr_hist": null,
+   "g_defaut": 0.0,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": null,
+   "prix_5ans": null,
+   "rendement_estime": null,
+   "prix_a_payer": null,
+   "date": "2026-12-07T14:55:50+00:00",
+   "nd": "BPA indisponible — historique des bénéfices introuvable (Yahoo)."
   }
  }
 }
