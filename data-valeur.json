@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T15:44:45+00:00",
+ "updated": "2026-12-07T19:53:51+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -3431,27 +3431,27 @@
    "ticker": "GNTX",
    "nom": "Gentex Corporation",
    "secteur": "Consumer Cyclical",
-   "prix": 19.94,
-   "capi": 4094210816.0,
+   "prix": 20.085,
+   "capi": 4123982848.0,
    "actions": 205326516.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-02T16:39:13+00:00",
-   "valeur": 30.726882040054655,
-   "valeur_ponderee": 30.244332625659723,
-   "ecart": 54.096700301176796,
-   "ecart_pondere": 51.67669320792236,
+   "date": "2026-12-07T19:53:51+00:00",
+   "valeur": 31.007174854794105,
+   "valeur_ponderee": 30.51409849794828,
+   "ecart": 54.37976029272642,
+   "ecart_pondere": 51.92481203857744,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 22.232138183380098,
+     "valeur": 22.387665223718475,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 30.726882040054655,
+     "valeur": 31.007174854794105,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 37.29142823914948,
+     "valeur": 37.65437905848642,
      "proba": 25
     }
    },
@@ -3460,16 +3460,16 @@
     "marge_actuelle": 19.446474003656128,
     "croissance_1_5": 6.29,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 5.072000026702881,
+    "taux_sans_risque": 5.01200008392334,
     "prime_risque": 4.5,
     "beta_sectoriel": 0.94,
-    "beta": 0.9407126035581608,
-    "cout_fonds_propres": 9.305206742714605,
-    "cout_dette_apres_impot": 5.711915947561205,
-    "wacc": 9.30195624873817,
+    "beta": 0.9407074591003105,
+    "cout_fonds_propres": 9.245183649874736,
+    "cout_dette_apres_impot": 5.661679267896331,
+    "wacc": 9.241965389872785,
     "taux_impot": 16.272120709418818,
     "roc_actuel": 18.207321408697116,
-    "roc_stable": 13.754638828717644,
+    "roc_stable": 13.724643399284952,
     "ventes_sur_capital": 1.1182401981761496,
     "dette_nette": -141962765.0
    },
@@ -3477,13 +3477,13 @@
     "revenu_an10": 4324727561.256324,
     "multiple_revenu_10ans": 1.651381639060671,
     "roc_an10": 18.207321408697112,
-    "part_valeur_terminale": 57.84730398971598
+    "part_valeur_terminale": 58.11252987546237
    },
    "sensibilite": {
     "wacc": [
-     8.3,
-     9.3,
-     10.3
+     8.24,
+     9.24,
+     10.24
     ],
     "g": [
      2.0,
@@ -3492,19 +3492,19 @@
     ],
     "valeurs": [
      [
-      35.14,
-      36.33,
-      37.73
+      35.5,
+      36.72,
+      38.16
      ],
      [
-      30.01,
-      30.73,
-      31.55
+      30.27,
+      31.01,
+      31.85
      ],
      [
-      26.13,
-      26.58,
-      27.07
+      26.33,
+      26.79,
+      27.3
      ]
     ]
    }
