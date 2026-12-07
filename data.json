@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:02:41+00:00",
+ "updated": "2026-12-07T19:56:56+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -10123,7 +10123,7 @@
   "GNTX": {
    "ticker": "GNTX",
    "name": "Gentex Corporation",
-   "price": 20.135,
+   "price": 20.05,
    "currency": "USD",
    "sector": "Consumer Cyclical",
    "industry": "Auto Parts",
@@ -10151,7 +10151,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "9.43x",
+     "val": "9.37x",
      "barre": "<= 20x",
      "margin": "-53 % vs la barre de 20x."
     },
@@ -10172,14 +10172,14 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-24.0 %",
+     "val": "-24.3 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -24.0 % (barre 25 % — échoue) · marge sous le DCF +46.6 % (prix 20.14 vs valeur 37.68 USD — barre 20 % — passe)."
+     "margin": "Décote -24.3 % (barre 25 % — échoue) · marge sous le DCF +46.8 % (prix 20.05 vs valeur 37.68 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "4.13 Md$",
+     "val": "4.12 Md$",
      "barre": ">= 2 Md$",
      "margin": "2.1x le plancher."
     }
@@ -10189,8 +10189,8 @@
    ],
    "dcf": {
     "value": 37.678898210075786,
-    "mos": 0.8713135440812407,
-    "implied": -0.08361569045254419,
+    "mos": 0.8792467935199892,
+    "implied": -0.08456884393093972,
     "implied_note": null,
     "note": "Hypothèses : FCF 449 M$ en base, croissance prudente (min. des mesures) 6.3 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -10242,14 +10242,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-03T19:59:44+00:00",
+   "date": "2026-12-07T19:56:56+00:00",
    "compounders": {
     "verdict": "PAS ENCORE",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": false,
-      "det": "Croissance +8.6 % (plafonnée à 25 %) + dividende 2.4 % + rachats nets 0.0 % - contraction 0.0 % = +11.0 %/an (barre 12 % ; croissance brute +8.6 %/an, plancher +7 %)."
+      "det": "Croissance +8.6 % (plafonnée à 25 %) + dividende 2.3 % + rachats nets 0.0 % - contraction 0.0 % = +11.0 %/an (barre 12 % ; croissance brute +8.6 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -10264,7 +10264,7 @@
      {
       "label": "Discipline du capital",
       "ok": true,
-      "det": "Retour 2.4 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +33.7 %/an — branche réinvestissement OK."
+      "det": "Retour 2.3 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +33.7 %/an — branche réinvestissement OK."
      },
      {
       "label": "Ancre prix (comme le filtre principal)",
