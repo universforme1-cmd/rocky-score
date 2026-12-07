@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:40:17+00:00",
+ "updated": "2026-12-07T19:44:35+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -3718,41 +3718,42 @@
   "AGX": {
    "ticker": "AGX",
    "name": "Argan, Inc.",
-   "price": 295.35,
+   "price": 303.94,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Industrials",
    "industry": "Engineering & Construction",
-   "cap": 4143714048.0,
-   "eps_ttm": 12.64,
-   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "cap": 4203709696.0,
+   "eps_ttm": 9.875768347880738,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
    "eps_hist": [
     {
      "annee": 2023,
-     "eps": 2.33
+     "eps": 2.4623575038369716
     },
     {
      "annee": 2024,
-     "eps": 2.39
+     "eps": 2.443492628291292
     },
     {
      "annee": 2025,
-     "eps": 6.15
+     "eps": 6.267981417924055
     },
     {
      "annee": 2026,
-     "eps": 9.74
+     "eps": 9.875768347880738
     }
    ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
    "prix_hist": [
     {
      "annee": 2023,
-     "prix": 45.32034683227539
+     "prix": 45.320350646972656
     },
     {
      "annee": 2024,
-     "prix": 135.19656372070312
+     "prix": 135.196533203125
     },
     {
      "annee": 2025,
@@ -3760,19 +3761,19 @@
     },
     {
      "annee": 2026,
-     "prix": 295.3500061035156
+     "prix": 303.94000244140625
     }
    ],
-   "regularite": 0.9038222252313554,
-   "cagr_hist": 0.610896650948549,
+   "regularite": 0.892800132730018,
+   "cagr_hist": 0.5888147474618948,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 38.57421875,
-   "prix_5ans": 655.76171875,
-   "rendement_estime": 0.17295625899714318,
-   "prix_a_payer": 326.0294704617204,
-   "date": "2026-11-30T19:28:49+00:00"
+   "eps_5ans": 30.13845321008526,
+   "prix_5ans": 512.3537045714494,
+   "rendement_estime": 0.11008543458006104,
+   "prix_a_payer": 254.7303421568177,
+   "date": "2026-12-07T19:44:35+00:00"
   },
   "NXT": {
    "ticker": "NXT",
