@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T17:20:17+00:00",
+ "updated": "2026-12-07T18:12:14+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -5285,6 +5285,66 @@
    "rendement_estime": -0.042833695982681275,
    "prix_a_payer": 74.03955942062133,
    "date": "2026-12-07T17:20:17+00:00"
+  },
+  "STX": {
+   "ticker": "STX",
+   "name": "Seagate Technology Holdings plc",
+   "price": 507.61,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Technology",
+   "industry": "Computer Hardware",
+   "cap": 116527505408.0,
+   "eps_ttm": 19.040515,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2023,
+     "eps": -2.560115
+    },
+    {
+     "annee": 2024,
+     "eps": 1.580071
+    },
+    {
+     "annee": 2025,
+     "eps": 6.770305
+    },
+    {
+     "annee": 2026,
+     "eps": 13.900626
+    }
+   ],
+   "eps_hist_source": "Yahoo (Diluted EPS)",
+   "prix_hist": [
+    {
+     "annee": 2023,
+     "prix": 81.09866333007812
+    },
+    {
+     "annee": 2024,
+     "prix": 84.39171600341797
+    },
+    {
+     "annee": 2025,
+     "prix": 274.4945373535156
+    },
+    {
+     "annee": 2026,
+     "prix": 507.6099853515625
+    }
+   ],
+   "regularite": null,
+   "cagr_hist": null,
+   "g_defaut": 0.25,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 58.10704040527344,
+   "prix_5ans": 987.8196868896484,
+   "rendement_estime": 0.1424297436234967,
+   "prix_a_payer": 491.1209669911743,
+   "date": "2026-12-07T18:12:14+00:00"
   }
  }
 }
