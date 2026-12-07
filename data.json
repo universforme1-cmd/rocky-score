@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:47:00+00:00",
+ "updated": "2026-12-07T12:43:14+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -873,7 +873,7 @@
   "LMAT": {
    "ticker": "LMAT",
    "name": "LeMaitre Vascular, Inc.",
-   "price": 79.29,
+   "price": 73.32,
    "currency": "USD",
    "sector": "Healthcare",
    "industry": "Medical Instruments & Supplies",
@@ -881,7 +881,7 @@
    "verdict": "NON",
    "fails": [
     "Croissance BPA forward (parcours)",
-    "Croissance revenus forward (3 ans)",
+    "Croissance revenus forward",
     "P/E forward",
     "Capitalisation"
    ],
@@ -891,21 +891,21 @@
      "ok": false,
      "val": "0y +11 % · +1y +12 %",
      "barre": "plancher +10 % · parcours >= +20 %/an",
-     "margin": "Année la plus faible : +11 % (plancher +10 %) ; parcours composé : +11.8 %/an (barre +20 %/an). Moyenne du parcours : +11.8 % — à titre de référence seulement."
+     "margin": "Année la plus faible : +11 % (plancher +10 %) ; parcours composé : +11.4 %/an (barre +20 %/an). Moyenne du parcours : +11.4 % — à titre de référence seulement."
     },
     {
-     "label": "Croissance revenus forward (3 ans)",
+     "label": "Croissance revenus forward",
      "ok": false,
-     "val": "+10.2 %",
+     "val": "+10.0 %",
      "barre": ">= +20 %/an",
-     "margin": "-9.8 pts vs la barre."
+     "margin": "-10.0 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
     },
     {
      "label": "P/E forward",
      "ok": false,
-     "val": "25.17x",
+     "val": "23.44x",
      "barre": "<= 20x",
-     "margin": "+26 % vs la barre de 20x."
+     "margin": "+17 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -924,43 +924,107 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-32.8 %",
+     "val": "-37.9 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -32.8 % (barre 25 % — passe) · marge sous le DCF -11.8 % (prix 79.29 vs valeur 70.90 USD — barre 20 % — échoue)."
+     "margin": "Décote -37.9 % (barre 25 % — passe) · marge sous le DCF -10.1 % (prix 73.32 vs valeur 66.59 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": false,
-     "val": "1.81 Md$",
+     "val": "1.68 Md$",
      "barre": ">= 2 Md$",
-     "margin": "0.9x le plancher."
+     "margin": "0.8x le plancher."
     }
    ],
    "flags": [
-    "Bêta 0.49."
+    "Bêta 0.51."
    ],
    "dcf": {
-    "value": 70.89528246388052,
-    "mos": -0.10587359737822533,
-    "implied": 0.14978063227237903,
+    "value": 66.5856797028896,
+    "mos": -0.09184834011334408,
+    "implied": 0.12756622818349184,
     "implied_note": null,
-    "note": "Hypothèses : FCF 67 M$ en base, croissance 11.8 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
+    "note": "Hypothèses : FCF 67 M$ en base, croissance prudente (min. des mesures) 10.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
    "rdca": {
-    "anchor": 109.15315246582031,
+    "anchor": 118.01,
     "buy": [
-     43.66126098632813,
-     53.485044708251955
+     47.20400000000001,
+     57.8249
     ],
     "sm": [
-     37.11207183837891,
-     43.66126098632813
+     40.123400000000004,
+     47.20400000000001
     ],
-    "add_hi": 80.77333282470703,
+    "add_hi": 87.3274,
     "zone": "Add Zone",
     "mult": "1X DCA"
    },
-   "date": "2026-11-12T13:36:22+00:00"
+   "qualite": [
+    {
+     "label": "ROE",
+     "val": 0.15618,
+     "seuil": 0.15,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIC",
+     "val": 0.11204693717505591,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIIC",
+     "val": 0.14403046973888592,
+     "seuil": 0.1,
+     "lo": -0.1,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROCE",
+     "val": 0.1458944494466874,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    }
+   ],
+   "date": "2026-12-07T12:43:14+00:00",
+   "compounders": {
+    "verdict": "NON",
+    "rows": [
+     {
+      "label": "Rendement espéré >= 12 %/an",
+      "ok": false,
+      "det": "Croissance +11.4 % (plafonnée à 25 %) + dividende 1.4 % + rachats nets 0.0 % - contraction 8.5 % = +4.2 %/an (barre 12 % ; croissance brute +11.4 %/an, plancher +7 %)."
+     },
+     {
+      "label": "ROIC soutenu >= 15 %",
+      "ok": false,
+      "det": "ROIC 9.5 % (moyenne sur 4 exercice(s)) — barre 15 %."
+     },
+     {
+      "label": "Intouchables (FCF, levier, cap)",
+      "ok": false,
+      "det": "FCF > 0, levier <= 2x, cap >= 2 Md$ : au moins un intouchable échoue."
+     },
+     {
+      "label": "Discipline du capital",
+      "ok": false,
+      "det": "Retour 1.4 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +49.8 %/an."
+     },
+     {
+      "label": "Ancre prix (comme le filtre principal)",
+      "ok": true,
+      "det": "Reprend le check 6 principal : décote >= 25 % ou >= 20 % sous le DCF."
+     }
+    ]
+   }
   },
   "LITE": {
    "ticker": "LITE",
