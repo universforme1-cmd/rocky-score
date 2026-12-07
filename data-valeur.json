@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T12:41:46+00:00",
+ "updated": "2026-12-07T15:44:45+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -2206,27 +2206,27 @@
    "ticker": "CRDO",
    "nom": "Credo Technology Group Holding Ltd",
    "secteur": "Technology",
-   "prix": 102.25,
-   "capi": 19334653952.0,
+   "prix": 95.9,
+   "capi": 18133919744.0,
    "actions": 189091968.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-05T03:47:02+00:00",
-   "valeur": 117.5510302433755,
-   "valeur_ponderee": 111.72255575780329,
-   "ecart": 14.964332756357447,
-   "ecart_pondere": 9.264113210565572,
+   "date": "2026-12-07T15:44:45+00:00",
+   "valeur": 117.68155391633144,
+   "valeur_ponderee": 111.84410854122768,
+   "ecart": 22.712777806393557,
+   "ecart_pondere": 16.62576490221863,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 50.094141306658244,
+     "valeur": 50.13298228943637,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 117.5510302433755,
+     "valeur": 117.68155391633144,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 161.69402123780395,
+     "valeur": 161.88034404281146,
      "proba": 25
     }
    },
@@ -2235,16 +2235,16 @@
     "marge_actuelle": 31.73782011193901,
     "croissance_1_5": 30.0,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 5.022000312805176,
+    "taux_sans_risque": 5.015999794006348,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.0213791606838671,
-    "cout_fonds_propres": 9.618206535882578,
-    "cout_dette_apres_impot": 6.7559107769175135,
-    "wacc": 9.614332407128806,
+    "beta": 1.0214704815584945,
+    "cout_fonds_propres": 9.612616961019572,
+    "cout_dette_apres_impot": 6.7499245146984395,
+    "wacc": 9.608486105278583,
     "taux_impot": 0.2375891190855228,
     "roc_actuel": 25.309178982132675,
-    "roc_stable": 17.46175569463074,
+    "roc_stable": 17.458832543705626,
     "ventes_sur_capital": 0.7993445660425323,
     "dette_nette": -738053000.0
    },
@@ -2252,7 +2252,7 @@
     "revenu_an10": 10996614988.159435,
     "multiple_revenu_10ans": 6.911567547215468,
     "roc_an10": 25.309178982132675,
-    "part_valeur_terminale": 79.86923662566105
+    "part_valeur_terminale": 79.88358707898144
    },
    "sensibilite": {
     "wacc": [
@@ -2267,19 +2267,19 @@
     ],
     "valeurs": [
      [
-      137.32,
-      144.31,
-      152.46
+      137.48,
+      144.49,
+      152.66
      ],
      [
-      113.02,
-      117.55,
-      122.71
+      113.14,
+      117.68,
+      122.85
      ],
      [
-      94.78,
-      97.83,
-      101.22
+      94.88,
+      97.92,
+      101.32
      ]
     ]
    }
@@ -4103,6 +4103,7 @@
   "ADYEN": "ADYEN.AS",
   "VISTA": "VIST",
   "NAPCO": "NSSC",
-  "GENTEX": "GNTX"
+  "GENTEX": "GNTX",
+  "CREDO": "CRDO"
  }
 }
