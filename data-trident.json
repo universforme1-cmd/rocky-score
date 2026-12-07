@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:51:30+00:00",
+ "updated": "2026-12-07T20:15:40+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -18,7 +18,8 @@
   "HERSHEY": "HSY",
   "COPART": "CPRT",
   "DEXCOM": "DXCM",
-  "CREDO": "CRDO"
+  "CREDO": "CRDO",
+  "PRYSMIAN": "PRY.MI"
  },
  "fiches": {
   "NFLX": {
@@ -5346,6 +5347,70 @@
    "rendement_estime": 0.1424297436234967,
    "prix_a_payer": 491.1209669911743,
    "date": "2026-12-07T18:12:14+00:00"
+  },
+  "PRY.MI": {
+   "ticker": "PRY.MI",
+   "name": "Prysmian S.p.A.",
+   "price": 104.6,
+   "currency": "EUR",
+   "devise_fin": "EUR",
+   "devise_mix": false,
+   "sector": "Industrials",
+   "industry": "Electrical Equipment & Parts",
+   "cap": 31310411776.0,
+   "eps_ttm": 4.427993090336439,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 1.9124796564245476
+    },
+    {
+     "annee": 2023,
+     "eps": 1.9391113607608037
+    },
+    {
+     "annee": 2024,
+     "eps": 2.5408273044537744
+    },
+    {
+     "annee": 2025,
+     "eps": 4.427993090336439
+    }
+   ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 32.7952880859375
+    },
+    {
+     "annee": 2023,
+     "prix": 39.579994201660156
+    },
+    {
+     "annee": 2024,
+     "prix": 60.11357498168945
+    },
+    {
+     "annee": 2025,
+     "prix": 85.74093627929688
+    },
+    {
+     "annee": 2026,
+     "prix": 104.5999984741211
+    }
+   ],
+   "regularite": 0.8412614600360032,
+   "cagr_hist": 0.322929507807735,
+   "g_defaut": 0.25,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 13.513162507130245,
+   "prix_5ans": 229.72376262121415,
+   "rendement_estime": 0.17040143954016318,
+   "prix_a_payer": 114.21331032045457,
+   "date": "2026-12-07T20:15:40+00:00"
   }
  }
 }
