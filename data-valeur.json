@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T03:47:16+00:00",
+ "updated": "2026-12-07T12:41:46+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -4009,6 +4009,88 @@
       235.76,
       238.5,
       241.45
+     ]
+    ]
+   }
+  },
+  "LMAT": {
+   "ticker": "LMAT",
+   "nom": "LeMaitre Vascular, Inc.",
+   "secteur": "Healthcare",
+   "prix": 73.32,
+   "capi": 1677625472.0,
+   "actions": 22880871.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-07T12:41:46+00:00",
+   "valeur": 59.30061622822525,
+   "valeur_ponderee": 58.07997912575746,
+   "ecart": -19.12081801933271,
+   "ecart_pondere": -20.785625851394617,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": 41.35043267559243,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": 59.30061622822525,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 72.36825137098691,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 269356000.0,
+    "marge_actuelle": 27.733185820995267,
+    "croissance_1_5": 10.03,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 5.021999835968018,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 0.86,
+    "beta": 0.9349251147332502,
+    "cout_fonds_propres": 9.229162852267644,
+    "cout_dette_apres_impot": 4.351064454219275,
+    "wacc": 8.735594476566291,
+    "taux_impot": 22.606464226797826,
+    "roc_actuel": 24.99934928844023,
+    "roc_stable": 16.86747188250326,
+    "ventes_sur_capital": 1.1647272994581879,
+    "dette_nette": -200870000.0
+   },
+   "controles": {
+    "revenu_an10": 567477904.8611423,
+    "multiple_revenu_10ans": 2.1067951144995556,
+    "roc_an10": 24.999349288440232,
+    "part_valeur_terminale": 63.850192490593805
+   },
+   "sensibilite": {
+    "wacc": [
+     7.74,
+     8.74,
+     9.74
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      67.16,
+      70.19,
+      73.81
+     ],
+     [
+      57.42,
+      59.3,
+      61.48
+     ],
+     [
+      50.26,
+      51.48,
+      52.86
      ]
     ]
    }
