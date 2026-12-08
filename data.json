@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:05:27+00:00",
+ "updated": "2026-12-08T20:08:45+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -7527,7 +7527,7 @@
   "ADBE": {
    "ticker": "ADBE",
    "name": "Adobe Inc.",
-   "price": 214.91,
+   "price": 220.74,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Application",
@@ -7555,9 +7555,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "7.79x",
+     "val": "8.00x",
      "barre": "<= 20x",
-     "margin": "-61 % vs la barre de 20x."
+     "margin": "-60 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -7576,16 +7576,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-40.7 %",
+     "val": "-39.1 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -40.7 % (barre 25 % — passe) · marge sous le DCF +58.2 % (prix 214.91 vs valeur 514.27 USD — barre 20 % — passe)."
+     "margin": "Décote -39.1 % (barre 25 % — passe) · marge sous le DCF +57.1 % (prix 220.74 vs valeur 514.27 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "83.64 Md$",
+     "val": "85.91 Md$",
      "barre": ">= 2 Md$",
-     "margin": "41.8x le plancher."
+     "margin": "43.0x le plancher."
     }
    ],
    "flags": [
@@ -7595,8 +7595,8 @@
    ],
    "dcf": {
     "value": 514.2675104077895,
-    "mos": 1.3929436061969636,
-    "implied": -0.10636393677537043,
+    "mos": 1.329743183871475,
+    "implied": -0.10067898747514464,
     "implied_note": null,
     "note": "Hypothèses : FCF 10.59 Md$ en base, croissance prudente (min. des mesures) 9.1 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -7648,7 +7648,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-08T14:05:27+00:00",
+   "date": "2026-12-08T20:08:45+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
