@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:08:45+00:00",
+ "updated": "2026-12-08T21:13:58+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -4768,7 +4768,7 @@
   "STX": {
    "ticker": "STX",
    "name": "Seagate Technology Holdings plc",
-   "price": 457.36,
+   "price": 513.79,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Computer Hardware",
@@ -4781,23 +4781,23 @@
     {
      "label": "Croissance BPA forward (parcours)",
      "ok": false,
-     "val": "0y +2 % · +1y +63 %",
+     "val": "0y +2 % · +1y +60 %",
      "barre": "plancher +10 % · parcours >= +20 %/an",
-     "margin": "Année la plus faible : +2 % (plancher +10 %) ; parcours composé : +28.8 %/an (barre +20 %/an). Moyenne du parcours : +32.5 % — à titre de référence seulement."
+     "margin": "Année la plus faible : +2 % (plancher +10 %) ; parcours composé : +27.3 %/an (barre +20 %/an). Moyenne du parcours : +30.5 % — à titre de référence seulement."
     },
     {
      "label": "Croissance revenus forward",
      "ok": true,
-     "val": "+39.8 %",
+     "val": "+38.4 %",
      "barre": ">= +20 %/an",
-     "margin": "+19.8 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
+     "margin": "+18.4 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
     },
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "7.00x",
+     "val": "7.99x",
      "barre": "<= 20x",
-     "margin": "-65 % vs la barre de 20x."
+     "margin": "-60 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -4816,25 +4816,25 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-60.1 %",
+     "val": "-55.1 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -60.1 % (barre 25 % — passe) · marge sous le DCF +27.8 % (prix 457.36 vs valeur 633.79 USD — barre 20 % — passe)."
+     "margin": "Décote -55.1 % (barre 25 % — passe) · marge sous le DCF +18.9 % (prix 513.79 vs valeur 633.79 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "104.99 Md$",
+     "val": "117.95 Md$",
      "barre": ">= 2 Md$",
-     "margin": "52.5x le plancher."
+     "margin": "59.0x le plancher."
     }
    ],
    "flags": [
-    "Bêta 2.20."
+    "Bêta 2.23."
    ],
    "dcf": {
     "value": 633.7870618088192,
-    "mos": 0.385750965997943,
-    "implied": 0.16530693762102178,
+    "mos": 0.23355273907397822,
+    "implied": 0.19494388672387009,
     "implied_note": null,
     "note": "Hypothèses : FCF 4.16 Md$ en base, croissance prudente (min. des mesures) 25.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -4849,8 +4849,8 @@
      458.0
     ],
     "add_hi": 847.3,
-    "zone": "Smart Money Zone ★ (zone gold)",
-    "mult": "3X DCA"
+    "zone": "Buy Zone",
+    "mult": "2X DCA"
    },
    "qualite": [
     {
@@ -4886,14 +4886,14 @@
      "ok": true
     }
    ],
-   "date": "2026-11-20T20:43:54+00:00",
+   "date": "2026-12-08T21:13:58+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.6 % + rachats nets 0.0 % - contraction 0.0 % = +25.6 %/an (barre 12 % ; croissance brute +28.8 %/an, plancher +7 %)."
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.6 % + rachats nets 0.0 % - contraction 0.0 % = +25.6 %/an (barre 12 % ; croissance brute +27.3 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -4908,7 +4908,7 @@
      {
       "label": "Discipline du capital",
       "ok": true,
-      "det": "Retour 0.6 %/an (dividende + rachats nets) ; croissance FCF +70.5 %/an — branche réinvestissement OK."
+      "det": "Retour 0.6 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +70.5 %/an — branche réinvestissement OK."
      },
      {
       "label": "Ancre prix (comme le filtre principal)",
