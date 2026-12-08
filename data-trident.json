@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T20:07:05+00:00",
+ "updated": "2026-12-08T20:08:55+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -4099,41 +4099,42 @@
   "OPRA": {
    "ticker": "OPRA",
    "name": "Opera Limited",
-   "price": 13.81,
+   "price": 13.72,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Communication Services",
    "industry": "Internet Content & Information",
-   "cap": 1200787584.0,
-   "eps_ttm": 1.48,
-   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "cap": 1192962048.0,
+   "eps_ttm": 1.2078566433163926,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 0.14
+     "eps": 0.16852524360752702
     },
     {
      "annee": 2023,
-     "eps": 1.86
+     "eps": 1.7516454047476524
     },
     {
      "annee": 2024,
-     "eps": 0.9
+     "eps": 0.912871376783544
     },
     {
      "annee": 2025,
-     "eps": 1.19
+     "eps": 1.2078566433163926
     }
    ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
    "prix_hist": [
     {
      "annee": 2022,
-     "prix": 4.724201679229736
+     "prix": 4.7242021560668945
     },
     {
      "annee": 2023,
-     "prix": 11.40107536315918
+     "prix": 11.401074409484863
     },
     {
      "annee": 2024,
@@ -4145,19 +4146,19 @@
     },
     {
      "annee": 2026,
-     "prix": 13.8100004196167
+     "prix": 13.720000267028809
     }
    ],
-   "regularite": 0.4173665076110964,
-   "cagr_hist": 1.040827550958674,
+   "regularite": 0.42990271914219835,
+   "cagr_hist": 0.928043417680122,
    "g_defaut": 0.194772033521458,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 3.6031882879627846,
-   "prix_5ans": 61.25420089536734,
-   "rendement_estime": 0.347064651774855,
-   "prix_a_payer": 30.454163624464318,
-   "date": "2026-12-02T14:52:21+00:00"
+   "eps_5ans": 2.9406316964430195,
+   "prix_5ans": 49.99073883953133,
+   "rendement_estime": 0.29511128853659896,
+   "prix_a_payer": 24.854232331387607,
+   "date": "2026-12-08T20:08:55+00:00"
   },
   "NSSC": {
    "ticker": "NSSC",
