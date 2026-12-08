@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:19:41+00:00",
+ "updated": "2026-12-08T14:29:34+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -5472,6 +5472,67 @@
    "rendement_estime": 0.021810992743724,
    "prix_a_payer": 219.31020301886002,
    "date": "2026-12-08T13:40:00+00:00"
+  },
+  "BIRK": {
+   "ticker": "BIRK",
+   "name": "Birkenstock Holding plc",
+   "price": 32.66,
+   "currency": "USD",
+   "devise_fin": "EUR",
+   "devise_mix": true,
+   "sector": "Consumer Cyclical",
+   "industry": "Footwear & Accessories",
+   "cap": 5393021952.0,
+   "eps_ttm": 1.8940485570524115,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 0.9961954492335634
+    },
+    {
+     "annee": 2023,
+     "eps": 0.3994237377407015
+    },
+    {
+     "annee": 2024,
+     "eps": 1.0200863228924328
+    },
+    {
+     "annee": 2025,
+     "eps": 1.8940485570524115
+    }
+   ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "prix_hist": [
+    {
+     "annee": 2023,
+     "prix": 48.72999954223633
+    },
+    {
+     "annee": 2024,
+     "prix": 56.65999984741211
+    },
+    {
+     "annee": 2025,
+     "prix": 40.900001525878906
+    },
+    {
+     "annee": 2026,
+     "prix": 32.65999984741211
+    }
+   ],
+   "regularite": 0.3328178081029247,
+   "cagr_hist": 0.23884085252606768,
+   "g_defaut": 0.15165481048237717,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 3.8370966511764877,
+   "prix_5ans": 65.2306430700003,
+   "rendement_estime": 0.14838390193210804,
+   "prix_a_payer": 32.431158162950766,
+   "date": "2026-12-08T14:29:34+00:00",
+   "devise_note": "Devises différentes : cours en USD, états financiers en EUR. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
   }
  }
 }
