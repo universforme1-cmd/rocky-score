@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T13:16:14+00:00",
+ "updated": "2026-12-08T13:40:00+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -19,7 +19,8 @@
   "COPART": "CPRT",
   "DEXCOM": "DXCM",
   "CREDO": "CRDO",
-  "PRYSMIAN": "PRY.MI"
+  "PRYSMIAN": "PRY.MI",
+  "LVMH": "MC.PA"
  },
  "fiches": {
   "NFLX": {
@@ -5417,6 +5418,70 @@
    "rendement_estime": 0.34924689190815594,
    "prix_a_payer": 664.3426348121155,
    "date": "2026-12-08T13:16:14+00:00"
+  },
+  "MC.PA": {
+   "ticker": "MC.PA",
+   "name": "LVMH Moët Hennessy - Louis Vuitton, Société Européenne",
+   "price": 396.0,
+   "currency": "EUR",
+   "devise_fin": "EUR",
+   "devise_mix": false,
+   "sector": "Consumer Cyclical",
+   "industry": "Luxury Goods",
+   "cap": 194289549312.0,
+   "eps_ttm": 21.914175996401806,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 28.10745990426141
+    },
+    {
+     "annee": 2023,
+     "eps": 30.377569161290772
+    },
+    {
+     "annee": 2024,
+     "eps": 25.13152407906992
+    },
+    {
+     "annee": 2025,
+     "eps": 21.914175996401806
+    }
+   ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 622.4141845703125
+    },
+    {
+     "annee": 2023,
+     "prix": 682.1925048828125
+    },
+    {
+     "annee": 2024,
+     "prix": 602.172119140625
+    },
+    {
+     "annee": 2025,
+     "prix": 625.8311157226562
+    },
+    {
+     "annee": 2026,
+     "prix": 396.0
+    }
+   ],
+   "regularite": 0.724894141727056,
+   "cagr_hist": -0.07961856811014878,
+   "g_defaut": 0.03436732837034251,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 25.947714890239304,
+   "prix_5ans": 441.11115313406816,
+   "rendement_estime": 0.021810992743724,
+   "prix_a_payer": 219.31020301886002,
+   "date": "2026-12-08T13:40:00+00:00"
   }
  }
 }
