@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T14:48:06+00:00",
+ "updated": "2026-12-08T14:49:56+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -5534,6 +5534,62 @@
    "prix_a_payer": 32.431158162950766,
    "date": "2026-12-08T14:29:34+00:00",
    "devise_note": "Devises différentes : cours en USD, états financiers en EUR. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
+  },
+  "GEV": {
+   "ticker": "GEV",
+   "name": "GE Vernova Inc.",
+   "price": 725.79,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Industrials",
+   "industry": "Specialty Industrial Machinery",
+   "cap": 192099958784.0,
+   "eps_ttm": 18.12046789808479,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": -9.982285711602506
+    },
+    {
+     "annee": 2023,
+     "eps": -1.59804135295391
+    },
+    {
+     "annee": 2024,
+     "eps": 5.630246123307091
+    },
+    {
+     "annee": 2025,
+     "eps": 18.12046789808479
+    }
+   ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "prix_hist": [
+    {
+     "annee": 2024,
+     "prix": 327.6004333496094
+    },
+    {
+     "annee": 2025,
+     "prix": 651.9796752929688
+    },
+    {
+     "annee": 2026,
+     "prix": 725.7899780273438
+    }
+   ],
+   "regularite": null,
+   "cagr_hist": null,
+   "g_defaut": 0.2183833981034049,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 48.65071985305238,
+   "prix_5ans": 827.0622375018904,
+   "rendement_estime": 0.026468065050974765,
+   "prix_a_payer": 411.1961031296887,
+   "date": "2026-12-08T14:49:56+00:00"
   }
  }
 }
