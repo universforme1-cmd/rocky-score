@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T07:49:44+00:00",
+ "updated": "2026-12-08T13:16:14+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -5357,6 +5357,66 @@
    "rendement_estime": 0.17040143954016318,
    "prix_a_payer": 114.21331032045457,
    "date": "2026-12-07T20:15:40+00:00"
+  },
+  "WDC": {
+   "ticker": "WDC",
+   "name": "Western Digital Corporation",
+   "price": 298.83,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Technology",
+   "industry": "Computer Hardware",
+   "cap": 111859015680.0,
+   "eps_ttm": 25.75623268698061,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2023,
+     "eps": -5.229813664596273
+    },
+    {
+     "annee": 2024,
+     "eps": -2.326530612244898
+    },
+    {
+     "annee": 2025,
+     "eps": 5.363112391930835
+    },
+    {
+     "annee": 2026,
+     "eps": 25.75623268698061
+    }
+   ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "prix_hist": [
+    {
+     "annee": 2023,
+     "prix": 39.37032699584961
+    },
+    {
+     "annee": 2024,
+     "prix": 44.82819747924805
+    },
+    {
+     "annee": 2025,
+     "prix": 171.99615478515625
+    },
+    {
+     "annee": 2026,
+     "prix": 298.8299865722656
+    }
+   ],
+   "regularite": null,
+   "cagr_hist": null,
+   "g_defaut": 0.25,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 78.60178432306094,
+   "prix_5ans": 1336.230333492036,
+   "rendement_estime": 0.34924689190815594,
+   "prix_a_payer": 664.3426348121155,
+   "date": "2026-12-08T13:16:14+00:00"
   }
  }
 }
