@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T19:53:51+00:00",
+ "updated": "2026-12-08T07:51:37+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -90,7 +90,9 @@
       268.44
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:25+00:00"
   },
   "MSFT": {
    "ticker": "MSFT",
@@ -172,18 +174,20 @@
       450.18
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:13+00:00"
   },
   "MA": {
    "ticker": "MA",
    "nom": "Mastercard Incorporated",
    "secteur": "Financial Services",
-   "prix": 668.06,
-   "capi": 581997953024.0,
+   "prix": 674.55,
+   "capi": 587651874816.0,
    "actions": 864657109.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-05T03:46:49+00:00",
+   "date": "2026-12-08T07:51:11+00:00",
    "nd": "Entreprise financière : le DCF sur flux à l'entreprise ne s'applique pas (Damodaran évalue les financières par les flux aux actionnaires / dividendes)."
   },
   "AVGO": {
@@ -278,7 +282,9 @@
    "devise": "USD",
    "devise_fin": "USD",
    "date": "2026-12-05T03:46:50+00:00",
-   "nd": "Capital investi comptable négatif ou nul (capitaux propres comptables négatifs, effet des rachats massifs) : la méthode exige un capital investi reconstruit — valeur non calculée."
+   "nd": "Capital investi comptable négatif ou nul (capitaux propres comptables négatifs, effet des rachats massifs) : la méthode exige un capital investi reconstruit — valeur non calculée.",
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:12+00:00"
   },
   "DELL": {
    "ticker": "DELL",
@@ -360,7 +366,9 @@
       1006.21
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:23+00:00"
   },
   "TPL": {
    "ticker": "TPL",
@@ -524,7 +532,9 @@
       418.78
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:36+00:00"
   },
   "MLI": {
    "ticker": "MLI",
@@ -606,7 +616,9 @@
       75.4
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:26+00:00"
   },
   "TTMI": {
    "ticker": "TTMI",
@@ -688,7 +700,9 @@
       46.03
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:24+00:00"
   },
   "FPS": {
    "ticker": "FPS",
@@ -852,7 +866,9 @@
       278.55
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:19+00:00"
   },
   "WDC": {
    "ticker": "WDC",
@@ -1098,7 +1114,9 @@
       326.06
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:30+00:00"
   },
   "IESC": {
    "ticker": "IESC",
@@ -1514,24 +1532,24 @@
    "ticker": "SPGI",
    "nom": "S&P Global Inc.",
    "secteur": "Financial Services",
-   "prix": 469.16,
-   "capi": 136009482240.0,
+   "prix": 475.33,
+   "capi": 137798156288.0,
    "actions": 289900000.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-05T03:46:49+00:00",
+   "date": "2026-12-08T07:51:11+00:00",
    "nd": "Entreprise financière : le DCF sur flux à l'entreprise ne s'applique pas (Damodaran évalue les financières par les flux aux actionnaires / dividendes)."
   },
   "HLNE": {
    "ticker": "HLNE",
    "nom": "Hamilton Lane Incorporated",
    "secteur": "Financial Services",
-   "prix": 87.52,
-   "capi": 5915632128.0,
+   "prix": 83.05,
+   "capi": 5613497344.0,
    "actions": 43993851.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-05T03:46:51+00:00",
+   "date": "2026-12-08T07:51:14+00:00",
    "nd": "Entreprise financière : le DCF sur flux à l'entreprise ne s'applique pas (Damodaran évalue les financières par les flux aux actionnaires / dividendes)."
   },
   "TSM": {
@@ -1544,7 +1562,9 @@
    "devise": "USD",
    "devise_fin": "TWD",
    "date": "2026-12-05T03:46:52+00:00",
-   "nd": "Devises différentes : cours en USD, états financiers en TWD — non converti, valeur non calculée."
+   "nd": "Devises différentes : cours en USD, états financiers en TWD — non converti, valeur non calculée.",
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:14+00:00"
   },
   "FIX": {
    "ticker": "FIX",
@@ -1626,7 +1646,9 @@
       2075.38
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:15+00:00"
   },
   "FLEX": {
    "ticker": "FLEX",
@@ -1708,7 +1730,9 @@
       25.63
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:16+00:00"
   },
   "NFLX": {
    "ticker": "NFLX",
@@ -1790,7 +1814,9 @@
       59.76
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:17+00:00"
   },
   "SE": {
    "ticker": "SE",
@@ -1872,7 +1898,9 @@
       79.32
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:18+00:00"
   },
   "SYK": {
    "ticker": "SYK",
@@ -1954,7 +1982,9 @@
       97.89
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:19+00:00"
   },
   "VEEV": {
    "ticker": "VEEV",
@@ -2036,7 +2066,9 @@
       150.98
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:20+00:00"
   },
   "STRL": {
    "ticker": "STRL",
@@ -2118,7 +2150,9 @@
       710.17
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:21+00:00"
   },
   "RDDT": {
    "ticker": "RDDT",
@@ -2200,7 +2234,9 @@
       335.48
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:22+00:00"
   },
   "CRDO": {
    "ticker": "CRDO",
@@ -2282,7 +2318,9 @@
       101.32
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:23+00:00"
   },
   "INTU": {
    "ticker": "INTU",
@@ -2364,7 +2402,9 @@
       265.93
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:27+00:00"
   },
   "ADBE": {
    "ticker": "ADBE",
@@ -2446,7 +2486,9 @@
       316.82
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:27+00:00"
   },
   "JD": {
    "ticker": "JD",
@@ -2458,7 +2500,9 @@
    "devise": "USD",
    "devise_fin": "CNY",
    "date": "2026-12-05T03:47:07+00:00",
-   "nd": "Devises différentes : cours en USD, états financiers en CNY — non converti, valeur non calculée."
+   "nd": "Devises différentes : cours en USD, états financiers en CNY — non converti, valeur non calculée.",
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:28+00:00"
   },
   "NOW": {
    "ticker": "NOW",
@@ -2540,7 +2584,9 @@
       -2.63
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:29+00:00"
   },
   "DASH": {
    "ticker": "DASH",
@@ -2622,18 +2668,20 @@
       37.01
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:31+00:00"
   },
   "NU": {
    "ticker": "NU",
    "nom": "Nu Holdings Ltd.",
    "secteur": "Financial Services",
-   "prix": 11.99,
-   "capi": 58014023680.0,
+   "prix": 12.08,
+   "capi": 58449494016.0,
    "actions": 3815933617.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-05T03:47:10+00:00",
+   "date": "2026-12-08T07:51:31+00:00",
    "nd": "Entreprise financière : le DCF sur flux à l'entreprise ne s'applique pas (Damodaran évalue les financières par les flux aux actionnaires / dividendes)."
   },
   "DLO": {
@@ -2646,7 +2694,9 @@
    "devise": "USD",
    "devise_fin": "USD",
    "date": "2026-12-05T03:47:11+00:00",
-   "nd": "Capital investi comptable négatif ou nul (capitaux propres comptables négatifs, effet des rachats massifs) : la méthode exige un capital investi reconstruit — valeur non calculée."
+   "nd": "Capital investi comptable négatif ou nul (capitaux propres comptables négatifs, effet des rachats massifs) : la méthode exige un capital investi reconstruit — valeur non calculée.",
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:32+00:00"
   },
   "AXTI": {
    "ticker": "AXTI",
@@ -2728,7 +2778,9 @@
       4.05
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:33+00:00"
   },
   "COHR": {
    "ticker": "COHR",
@@ -2810,7 +2862,9 @@
       -14.86
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:33+00:00"
   },
   "LRCX": {
    "ticker": "LRCX",
@@ -2892,7 +2946,9 @@
       208.71
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:34+00:00"
   },
   "AMAT": {
    "ticker": "AMAT",
@@ -2974,7 +3030,9 @@
       220.11
      ]
     ]
-   }
+   },
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:35+00:00"
   },
   "CSU.TO": {
    "ticker": "CSU.TO",
@@ -2986,12 +3044,14 @@
    "devise": "CAD",
    "devise_fin": "USD",
    "date": "2026-12-05T03:47:16+00:00",
-   "nd": "Devises différentes : cours en CAD, états financiers en USD — non converti, valeur non calculée."
+   "nd": "Devises différentes : cours en CAD, états financiers en USD — non converti, valeur non calculée.",
+   "erreur_maj": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
+   "date_tentative": "2026-12-08T07:51:37+00:00"
   },
   "TOI.TO": {
    "ticker": "TOI.TO",
    "erreur": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
-   "date": "2026-12-05T03:47:16+00:00"
+   "date": "2026-12-08T07:51:37+00:00"
   },
   "VICR": {
    "ticker": "VICR",
