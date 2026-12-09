@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:59:53+00:00",
+ "updated": "2026-12-09T20:43:09+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -8902,7 +8902,7 @@
   "EME": {
    "ticker": "EME",
    "name": "EMCOR Group, Inc.",
-   "price": 628.72,
+   "price": 660.19,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Engineering & Construction",
@@ -8929,9 +8929,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "15.31x",
+     "val": "16.08x",
      "barre": "<= 20x",
-     "margin": "-23 % vs la barre de 20x."
+     "margin": "-20 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -8950,25 +8950,25 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-34.0 %",
+     "val": "-30.6 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -34.0 % (barre 25 % — passe) · marge sous le DCF +20.3 % (prix 628.72 vs valeur 788.57 USD — barre 20 % — passe)."
+     "margin": "Décote -30.6 % (barre 25 % — passe) · marge sous le DCF +16.3 % (prix 660.19 vs valeur 788.57 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "27.53 Md$",
+     "val": "28.90 Md$",
      "barre": ">= 2 Md$",
-     "margin": "13.8x le plancher."
+     "margin": "14.5x le plancher."
     }
    ],
    "flags": [
-    "Bêta 1.16."
+    "Bêta 1.17."
    ],
    "dcf": {
     "value": 788.572459372866,
-    "mos": 0.2542506352157812,
-    "implied": 0.08362369688340754,
+    "mos": 0.19446289609486045,
+    "implied": 0.09558945312972067,
     "implied_note": null,
     "note": "Hypothèses : FCF 1.48 Md$ en base, croissance prudente (min. des mesures) 14.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -9020,14 +9020,14 @@
      "ok": true
     }
    ],
-   "date": "2026-11-26T19:39:30+00:00",
+   "date": "2026-12-09T20:43:09+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 8.0 % (plafonné à 8 % — donnée Yahoo brute 25.0 %) + rachats nets 0.0 % - contraction 0.4 % = +32.6 %/an (barre 12 % ; croissance brute +26.0 %/an, plancher +7 %)."
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 8.0 % (plafonné à 8 % — donnée Yahoo brute 25.0 %) + rachats nets 0.0 % - contraction 1.4 % = +31.6 %/an (barre 12 % ; croissance brute +26.0 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
