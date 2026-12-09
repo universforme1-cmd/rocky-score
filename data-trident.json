@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T06:56:31+00:00",
+ "updated": "2026-12-09T20:38:00+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -1281,37 +1281,38 @@
   "EME": {
    "ticker": "EME",
    "name": "EMCOR Group, Inc.",
-   "price": 693.375,
+   "price": 657.42,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Industrials",
    "industry": "Engineering & Construction",
-   "cap": 30357346304.0,
-   "eps_ttm": 34.62,
-   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "cap": 28783163392.0,
+   "eps_ttm": 28.5895441967044,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 8.1
+     "eps": 8.520031531429945
     },
     {
      "annee": 2023,
-     "eps": 13.31
+     "eps": 13.454427159580902
     },
     {
      "annee": 2024,
-     "eps": 21.52
+     "eps": 21.9852052357421
     },
     {
      "annee": 2025,
-     "eps": 28.19
+     "eps": 28.5895441967044
     }
    ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
    "prix_hist": [
     {
      "annee": 2022,
-     "prix": 146.51622009277344
+     "prix": 146.5162811279297
     },
     {
      "annee": 2023,
@@ -1319,27 +1320,27 @@
     },
     {
      "annee": 2024,
-     "prix": 452.0337829589844
+     "prix": 452.0338134765625
     },
     {
      "annee": 2025,
-     "prix": 610.4774169921875
+     "prix": 610.4773559570312
     },
     {
      "annee": 2026,
-     "prix": 693.375
+     "prix": 657.4199829101562
     }
    ],
-   "regularite": 0.9837376797861117,
-   "cagr_hist": 0.5154328097260492,
+   "regularite": 0.9850753464950688,
+   "cagr_hist": 0.49711562547751575,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 105.65185546874999,
-   "prix_5ans": 1796.0815429687498,
-   "rendement_estime": 0.209682991031501,
-   "prix_a_payer": 892.9699578627182,
-   "date": "2026-12-02T20:01:27+00:00"
+   "eps_5ans": 87.24836485810668,
+   "prix_5ans": 1483.2222025878136,
+   "rendement_estime": 0.17671871626783764,
+   "prix_a_payer": 737.4235724045479,
+   "date": "2026-12-09T20:38:00+00:00"
   },
   "ATD.TO": {
    "ticker": "ATD.TO",
