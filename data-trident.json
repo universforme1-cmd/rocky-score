@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:36:32+00:00",
+ "updated": "2026-12-10T14:35:47+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -5656,6 +5656,70 @@
    "rendement_estime": -0.06271763299001709,
    "prix_a_payer": 17.676104248679845,
    "date": "2026-12-08T19:45:56+00:00"
+  },
+  "WRB": {
+   "ticker": "WRB",
+   "name": "W. R. Berkley Corporation",
+   "price": 76.35,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Financial Services",
+   "industry": "Insurance - Property & Casualty",
+   "cap": 28365228032.0,
+   "eps_ttm": 4.7179521161227065,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 3.480331027371033
+    },
+    {
+     "annee": 2023,
+     "eps": 3.5896504452692835
+    },
+    {
+     "annee": 2024,
+     "eps": 4.6205518950955025
+    },
+    {
+     "annee": 2025,
+     "eps": 4.7179521161227065
+    }
+   ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 44.18312454223633
+    },
+    {
+     "annee": 2023,
+     "prix": 44.29240417480469
+    },
+    {
+     "annee": 2024,
+     "prix": 56.335227966308594
+    },
+    {
+     "annee": 2025,
+     "prix": 69.30621337890625
+    },
+    {
+     "annee": 2026,
+     "prix": 76.3499984741211
+    }
+   ],
+   "regularite": 0.8683529141595437,
+   "cagr_hist": 0.10673673449417276,
+   "g_defaut": 0.057787961333508386,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 6.248080680106702,
+   "prix_5ans": 106.21737156181393,
+   "rendement_estime": 0.06826082358195351,
+   "prix_a_payer": 52.80880602506807,
+   "date": "2026-12-10T14:35:47+00:00"
   }
  }
 }
