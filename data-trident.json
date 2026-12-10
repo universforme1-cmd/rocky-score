@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:35:47+00:00",
+ "updated": "2026-12-10T17:07:48+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -5720,6 +5720,70 @@
    "rendement_estime": 0.06826082358195351,
    "prix_a_payer": 52.80880602506807,
    "date": "2026-12-10T14:35:47+00:00"
+  },
+  "GMED": {
+   "ticker": "GMED",
+   "name": "Globus Medical, Inc.",
+   "price": 73.535,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Healthcare",
+   "industry": "Medical Devices",
+   "cap": 9741306880.0,
+   "eps_ttm": 3.982578296879344,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 1.898038572374851
+    },
+    {
+     "annee": 2023,
+     "eps": 0.9012535546275486
+    },
+    {
+     "annee": 2024,
+     "eps": 0.7494088428671638
+    },
+    {
+     "annee": 2025,
+     "eps": 3.982578296879344
+    }
+   ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 74.2699966430664
+    },
+    {
+     "annee": 2023,
+     "prix": 53.290000915527344
+    },
+    {
+     "annee": 2024,
+     "prix": 82.70999908447266
+    },
+    {
+     "annee": 2025,
+     "prix": 87.30999755859375
+    },
+    {
+     "annee": 2026,
+     "prix": 73.53500366210938
+    }
+   ],
+   "regularite": 0.11877070215248087,
+   "cagr_hist": 0.28022537084595167,
+   "g_defaut": 0.15806187289626283,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 8.295128921442553,
+   "prix_5ans": 141.01719166452338,
+   "rendement_estime": 0.1390835837903579,
+   "prix_a_payer": 70.11046697270095,
+   "date": "2026-12-10T17:07:48+00:00"
   }
  }
 }
