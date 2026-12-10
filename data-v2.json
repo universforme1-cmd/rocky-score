@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:48:47+00:00",
+ "updated": "2026-12-10T13:51:17+00:00",
  "aliases": {
   "NAPCO": "NSSC"
  },
@@ -411,6 +411,142 @@
    "cyclique": true,
    "sommet": 951.96,
    "decote": 0.2992877852010589
+  },
+  "CIEN": {
+   "ticker": "CIEN",
+   "name": "Ciena Corporation",
+   "price": 264.25,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Communication Equipment",
+   "earn_date": "2026-12-10",
+   "journal": "2026-12-10 | CIEN | NON | 264.25 USD | Échec structurel : ROIC moyen ≥ 15 % | +26.7 %/an",
+   "date": "2026-12-10T13:51:17+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "814 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "0.64×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "37.47 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-1.7 %",
+     "barre": "< +5 %/an",
+     "note": "Nombre d'actions au bilan sur les exercices disponibles (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Communication Equipment) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "6.6 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "+25.0 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (historique BPA indisponible) · Consensus +54.1 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 69.3 % · DCF 198.32 (prix +33 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+26.7 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 1.7 % + contraction +0.0 % (P/E 22.3 → 22.3 ; médiane n/d sur 0 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [
+    "Croissance retenue sur une seule mesure : l'autre est indisponible."
+   ],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 198.3193842997879,
+    "g": 0.25,
+    "g_source": "revenus forward",
+    "vt_share": 0.7889759589888494,
+    "value_g_moins5": 163.49169718766805,
+    "mos": -0.24950091088065118,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.3115123243417832,
+     "BPA forward": 0.5411198716243963,
+     "FCF": null,
+     "BPA historique": null
+    }
+   },
+   "rendement": {
+    "g": 0.25,
+    "dy": 0.0,
+    "bb": 0.016896642232568815,
+    "pe_fwd": 22.254824,
+    "pe_med": null,
+    "pe_med_n": 0.0,
+    "pe_sortie": 22.254824,
+    "contraction": 0.0,
+    "base": 0.2668966422325688,
+    "total": 0.2668966422325688,
+    "prix_max": 656.9352772623415
+   },
+   "prix_max": 644.765625,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 859.6875,
+   "decote": 0.692620865139949
   }
  }
 }
