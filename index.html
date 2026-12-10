@@ -13,7 +13,7 @@
       :root{
         --bg:#0e1116; --card:#171b22; --border:#262c36; --txt:#e8ebf0; --sec:#8b94a3;
         --vert:#3ccf8e; --rouge:#f0616d; --jaune:#e9c46a; --bleu:#38bdf8;
-        --violet:#7a5cf0; --turq:#2a9d8f; --grisseg:#3a4250; --trident:#a78bfa;
+        --violet:#7a5cf0; --turq:#2a9d8f; --grisseg:#3a4250; --trident:#a78bfa; --orange:#f4a261;
       }
       *{ box-sizing:border-box; }
       html{ -webkit-text-size-adjust:100%; }
@@ -44,13 +44,30 @@
       .tabs{ display:flex; padding:0 10px; gap:6px; }
       .tab{
         flex:1; min-height:46px; border:0; background:transparent; color:var(--sec);
-        font-size:17px; font-weight:700; border-bottom:3px solid transparent; border-radius:8px 8px 0 0;
+        font-size:15px; font-weight:700; border-bottom:3px solid transparent; border-radius:8px 8px 0 0;
       }
       .tab-score.on{ color:var(--jaune); border-bottom-color:var(--jaune); background:rgba(233,196,106,.08); }
       .tab-dcf.on{ color:var(--bleu); border-bottom-color:var(--bleu); background:rgba(56,189,248,.08); }
       .tab-valeur.on{ color:var(--vert); border-bottom-color:var(--vert); background:rgba(60,207,142,.08); }
       .tab-trident.on{ color:var(--trident); border-bottom-color:var(--trident); background:rgba(167,139,250,.08); }
       .tab-trident{ font-size:14px; }
+      .tab-v2.on{ color:var(--orange); border-bottom-color:var(--orange); background:rgba(244,162,97,.08); }
+      .btn-v2{ background:var(--orange); }
+      .b-verif{ background:rgba(139,148,163,.15); color:var(--sec); }
+      .dot.nd{ background:var(--sec); }
+      .pastille.nd{ background:rgba(139,148,163,.18); color:var(--sec); }
+      .grp{ margin:12px 0 4px; font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--sec); }
+      .seg{ display:flex; gap:6px; margin:10px 0 2px; }
+      .seg button{ flex:1; min-height:40px; border-radius:10px; border:1px solid var(--border); background:transparent; color:var(--sec); font-weight:700; font-size:14px; }
+      .seg button.on{ border-color:var(--orange); color:var(--orange); background:rgba(244,162,97,.08); }
+      .cmp-row{ display:grid; grid-template-columns:86px 1fr 1fr; gap:8px; align-items:center; width:100%; text-align:left; padding:10px 12px; margin:6px 0; border-radius:12px; border:1px solid var(--border); background:var(--card, transparent); color:var(--txt); }
+      .cmp-row.div{ border-color:var(--orange); }
+      .cmp-head{ display:grid; grid-template-columns:86px 1fr 1fr; gap:8px; padding:4px 12px; font-size:12px; color:var(--sec); text-transform:uppercase; letter-spacing:.05em; }
+      .cmp-row .tk{ font-size:15px; overflow-wrap:anywhere; }
+      .cmp-cell{ font-size:13px; line-height:1.3; }
+      .cmp-cell b{ font-size:14px; }
+      .c-passe{ color:var(--vert); } .c-encore{ color:var(--jaune); } .c-non{ color:var(--rouge); } .c-nd{ color:var(--sec); }
+      .journal{ font-family:ui-monospace,Menlo,monospace; font-size:12px; word-break:break-word; user-select:all; }
 
       main{ max-width:760px; margin:0 auto; padding:14px 12px 40px; }
 
@@ -256,6 +273,7 @@
         <button class="tab tab-dcf" id="tabBtnDcf" role="tab">DCF</button>
         <button class="tab tab-valeur" id="tabBtnValeur" role="tab">Valeur</button>
         <button class="tab tab-trident" id="tabBtnTrident" role="tab">Valorisation</button>
+        <button class="tab tab-v2" id="tabBtnV2" role="tab">v2</button>
       </nav>
     </header>
 
@@ -306,6 +324,22 @@
         <div id="listTrident"></div>
         <div class="foot" id="footTrident"></div>
       </section>
+
+      <!-- ======== ONGLET SYSTÈME V2 ======== -->
+      <section id="viewV2" hidden>
+        <div class="bar">
+          <input id="inV2" type="text" placeholder="Ticker ou nom (ex. INTU, Expedia)" autocomplete="off" autocapitalize="characters" spellcheck="false" />
+          <button class="btn btn-v2" id="btnAnalyseV2">Analyser</button>
+        </div>
+        <div class="seg" role="tablist">
+          <button id="v2ModeFiches" class="on">Fiches v2</button>
+          <button id="v2ModeComparer">Comparer v1 ↔ v2</button>
+        </div>
+        <div class="status" id="statusV2"></div>
+        <div class="legend" id="legendV2"></div>
+        <div id="listV2"></div>
+        <div class="foot" id="footV2"></div>
+      </section>
     </main>
 
     <!-- ======== FICHE SCORE ======== -->
@@ -326,6 +360,11 @@
     <!-- ======== FICHE VALORISATION ======== -->
     <div class="overlay" id="sheetTrident" hidden>
       <div class="sheet-in" id="sheetTridentIn"></div>
+    </div>
+
+    <!-- ======== FICHE SYSTÈME V2 ======== -->
+    <div class="overlay" id="sheetV2" hidden>
+      <div class="sheet-in" id="sheetV2In"></div>
     </div>
 
     <!-- ======== RÉGLAGES ======== -->
@@ -355,6 +394,7 @@
           <button class="btn-ghost" id="btnResetDcf">DCF : rétablir les scénarios du script et les fiches retirées</button>
           <button class="btn-ghost" id="btnResetValeur">Valeur : réafficher les fiches retirées</button>
           <button class="btn-ghost" id="btnResetTrident">Valorisation : réafficher les fiches retirées</button>
+          <button class="btn-ghost" id="btnResetV2">v2 : réafficher les fiches retirées</button>
         </div>
         <p class="settings-note">Filtre personnel, pas un conseil financier. Données : Yahoo Finance.</p>
       </div>
@@ -432,6 +472,12 @@
           fiches: LS.get("trident-fiches", {}),
           hidden: LS.get("trident-hidden", []),
           updated: LS.get("trident-updated", "")
+        },
+        v2: {
+          workflow: "v2.yml", file: "data-v2.json",
+          fiches: LS.get("v2-fiches", {}),
+          hidden: LS.get("v2-hidden", []),
+          updated: LS.get("v2-updated", "")
         }
       };
       function persiste(tab){
@@ -448,7 +494,7 @@
         }
         return out;
       }
-      function setStatus(tab, msg){ $({score: "statusScore", dcf: "statusDcf", valeur: "statusValeur", trident: "statusTrident"}[tab]).textContent = msg || ""; }
+      function setStatus(tab, msg){ $({score: "statusScore", dcf: "statusDcf", valeur: "statusValeur", trident: "statusTrident", v2: "statusV2"}[tab]).textContent = msg || ""; }
 
       /* ================= Mécanique commune ================= */
       function appliqueData(tab, obj){
@@ -574,9 +620,9 @@
         closeSheet(tab);
         renderOnglet(tab);
       }
-      function renderOnglet(tab){ if(tab === "score") renderScore(); else if(tab === "dcf") renderDcf(); else if(tab === "valeur") renderValeur(); else renderTrident(); }
-      function openSheet(tab, t){ if(tab === "score") openSheetScore(t); else if(tab === "dcf") openSheetDcf(t); else if(tab === "valeur") openSheetValeur(t); else openSheetTrident(t); }
-      function closeSheet(tab){ $({score: "sheetScore", dcf: "sheetDcf", valeur: "sheetValeur", trident: "sheetTrident"}[tab]).hidden = true; }
+      function renderOnglet(tab){ if(tab === "v2") renderV2(); else if(tab === "score"){ renderScore(); if(v2Mode === "comparer") renderV2(); } else if(tab === "dcf") renderDcf(); else if(tab === "valeur") renderValeur(); else renderTrident(); }
+      function openSheet(tab, t){ if(tab === "v2") openSheetV2(t); else if(tab === "score") openSheetScore(t); else if(tab === "dcf") openSheetDcf(t); else if(tab === "valeur") openSheetValeur(t); else openSheetTrident(t); }
+      function closeSheet(tab){ $({score: "sheetScore", dcf: "sheetDcf", valeur: "sheetValeur", trident: "sheetTrident", v2: "sheetV2"}[tab]).hidden = true; }
 
       /* ================= ONGLET SCORE ================= */
       function fichesVisiblesScore(){
@@ -1325,6 +1371,215 @@
         renderTrident();
       }
 
+      /* ================= ONGLET SYSTÈME V2 (critères du 10 déc. 2026) ================= */
+      const V2_ORDRE = {"PASSE": 0, "PAS ENCORE": 1, "À VÉRIFIER": 2, "NON": 3};
+      const v2Cls = (v) => v === "PASSE" ? "b-passe" : (v === "PAS ENCORE" ? "b-encore" : (v === "À VÉRIFIER" ? "b-verif" : "b-non"));
+      const v2Sym = (v) => v === "PASSE" ? "✓" : (v === "PAS ENCORE" ? "…" : (v === "À VÉRIFIER" ? "?" : "✗"));
+      const pctV2 = (x, dec) => (x === null || x === undefined || isNaN(x)) ? "n/d" : fmtPctSigne(x * 100, dec === undefined ? 1 : dec);
+      function fichesVisiblesV2(){
+        const st = etat.v2;
+        return Object.keys(st.fiches)
+          .filter((t) => !st.hidden.includes(t))
+          .map((t) => st.fiches[t])
+          .sort((a, b) => {
+            const oa = a.erreur ? 9 : (V2_ORDRE[a.verdict] === undefined ? 8 : V2_ORDRE[a.verdict]);
+            const ob = b.erreur ? 9 : (V2_ORDRE[b.verdict] === undefined ? 8 : V2_ORDRE[b.verdict]);
+            if(oa !== ob) return oa - ob;
+            const ra = a.rendement ? a.rendement.total : -9, rb = b.rendement ? b.rendement.total : -9;
+            if(ra !== rb) return rb - ra;
+            return String(a.ticker).localeCompare(String(b.ticker));
+          });
+      }
+      let v2Mode = LS.get("v2-mode", "fiches");
+      function setV2Mode(m){
+        v2Mode = m;
+        LS.set("v2-mode", m);
+        $("v2ModeFiches").classList.toggle("on", m === "fiches");
+        $("v2ModeComparer").classList.toggle("on", m === "comparer");
+        renderV2();
+      }
+      const v1Cls = (v) => v === "PASSE" ? "c-passe" : (v === "PAS ENCORE" ? "c-encore" : (v ? "c-non" : "c-nd"));
+      const v2CCls = (v) => v === "PASSE" ? "c-passe" : (v === "PAS ENCORE" ? "c-encore" : (v === "NON" ? "c-non" : "c-nd"));
+      function renderComparer(){
+        const s1 = etat.score, s2 = etat.v2;
+        const tickers = Array.from(new Set(
+          Object.keys(s1.fiches).filter((t) => !s1.hidden.includes(t))
+            .concat(Object.keys(s2.fiches).filter((t) => !s2.hidden.includes(t)))));
+        const lignes = tickers.map((t) => {
+          const a = s1.fiches[t], b = s2.fiches[t];
+          const va1 = a && !a.erreur ? a.verdict : null;
+          const vb = b && !b.erreur ? b.verdict : null;
+          const div = !!(va1 && vb && vb !== "À VÉRIFIER" && va1 !== vb);
+          return {t, a, b, va1, vb, div};
+        });
+        const rang = (l) => l.div ? 0 : (!l.vb ? 2 : 1);
+        lignes.sort((x, y) => rang(x) - rang(y) || String(x.t).localeCompare(String(y.t)));
+        const manquants = lignes.filter((l) => !l.vb).map((l) => l.t);
+        const nDiv = lignes.filter((l) => l.div).length;
+        $("legendV2").textContent = "v1 = ancien filtre 7 checks (onglet Score) · v2 = système du 10 déc. 2026. Bordure orange = les deux systèmes ne disent pas la même chose (" + nDiv + "). Touche une ligne pour la fiche.";
+        const el = $("listV2");
+        if(!lignes.length){
+          el.innerHTML = '<div class="empty">Rien à comparer : analyse d\'abord des tickers dans Score et dans v2.</div>';
+        } else {
+          let h = '<div class="cmp-head"><span>Ticker</span><span>v1 (Score)</span><span>v2</span></div>';
+          h += lignes.map((l) => {
+            const c1 = l.va1
+              ? '<b class="' + v1Cls(l.va1) + '">' + esc(l.va1) + "</b><br/>" + esc((l.a.score === null || l.a.score === undefined) ? "?" : l.a.score) + "/7"
+              : '<span class="c-nd">' + (l.a ? "erreur" : "pas analysé") + "</span>";
+            const c2 = l.vb
+              ? '<b class="' + v2CCls(l.vb) + '">' + esc(l.vb) + "</b><br/>" + (l.b.rendement ? esc(pctV2(l.b.rendement.total)) + "/an" : "rendement n/d")
+              : '<span class="c-nd">' + (l.b ? "erreur" : "pas analysé") + "</span>";
+            return '<button class="cmp-row' + (l.div ? " div" : "") + '" data-ticker="' + esc(l.t) + '">' +
+              '<span class="tk">' + esc(l.t) + "</span>" +
+              '<span class="cmp-cell">' + c1 + "</span>" +
+              '<span class="cmp-cell">' + c2 + "</span></button>";
+          }).join("");
+          if(manquants.length){
+            h += '<div class="sheet-actions"><button class="btn btn-v2" id="btnV2Manquants">Analyser en v2 les ' + manquants.length + " ticker(s) manquant(s)</button></div>";
+          }
+          h += '<p class="note-sec">Pourquoi comparer : une divergence montre exactement ce que le changement de règles fait gagner ou perdre. Un « NON v1 → PASSE v2 » est une occasion que l\'ancien filtre ratait ; un « PASSE v1 → NON v2 » est souvent un cyclique au pic ou une croissance que l\'historique ne confirme pas.</p>';
+          el.innerHTML = h;
+          el.querySelectorAll(".cmp-row").forEach((btn) => btn.addEventListener("click", () => {
+            const t = btn.getAttribute("data-ticker");
+            if(etat.v2.fiches[t]) openSheetV2(t); else { setOnglet("score"); openSheetScore(t); }
+          }));
+          const bm = $("btnV2Manquants");
+          if(bm) bm.addEventListener("click", () => analyserLot("v2", manquants));
+        }
+        $("footV2").textContent = s2.updated ? "Dernière mise à jour v2 : " + fmtDateFr(s2.updated) : "";
+      }
+      async function analyserLot(tab, liste){
+        const st = etat[tab];
+        const c = cfg();
+        if(!c.token || !c.owner || !c.repo){ setStatus(tab, "Ajoute d'abord ton jeton GitHub dans les réglages."); return; }
+        const lot = liste.filter((t) => RE_TICKER.test(String(t).toUpperCase())).slice(0, 40);
+        if(!lot.length) return;
+        let r;
+        try{
+          r = await gh("actions/workflows/" + st.workflow + "/dispatches", {
+            method: "POST",
+            body: JSON.stringify({ref: "main", inputs: {tickers: lot.join(", ")}})
+          });
+        }catch(e){ setStatus(tab, "Lancement impossible : " + (e && e.message ? e.message : e)); return; }
+        if(r.status !== 204){ setStatus(tab, "GitHub a répondu " + r.status + " — vérifie le jeton dans les réglages."); return; }
+        setStatus(tab, "Analyse v2 lancée pour " + lot.length + " ticker(s). Compte environ 1 minute par ticker, puis touche ↻.");
+      }
+      function renderV2(){
+        if(v2Mode === "comparer") return renderComparer();
+        const st = etat.v2;
+        $("legendV2").textContent = "Système v2 : porte unique, rendement espéré ≥ 12 %/an. Touche une fiche pour le détail.";
+        const liste = fichesVisiblesV2();
+        const el = $("listV2");
+        if(!liste.length){
+          el.innerHTML = '<div class="empty">Aucune fiche pour l\'instant. Tape un ticker ou un nom puis « Analyser », ou attends la mise à jour du soir.</div>';
+        } else {
+          el.innerHTML = liste.map((f) => {
+            const err = !!f.erreur;
+            const cls = err ? "b-err" : v2Cls(f.verdict);
+            const badge = '<div class="badge52 ' + cls + '"><span class="big">' + (err ? "?" : esc(v2Sym(f.verdict))) + '</span><span class="small">v2</span></div>';
+            let dots = "";
+            if(Array.isArray(f.checks) && f.checks.length){
+              dots = '<div class="dots">' + f.checks.map((c) => '<span class="dot ' + (c.ok === true ? "ok" : (c.ok === false ? "ko" : "nd")) + '"></span>').join("") + "</div>";
+            }
+            const nom = err ? "Analyse impossible" : (f.name || "");
+            const prix = (f.price === null || f.price === undefined) ? "—" : fmtNum(f.price, 2);
+            const sous = err ? "" : esc(f.verdict || "") + (f.rendement ? " · " + esc(pctV2(f.rendement.total)) + "/an" : "");
+            return '<button class="row" data-ticker="' + esc(f.ticker) + '">' + badge +
+              '<span class="grow"><span class="tk">' + esc(f.ticker) + "</span>" +
+              '<div class="nm">' + esc(nom) + "</div>" + dots + "</span>" +
+              '<span class="right"><span class="prix">' + esc(prix) + " " + esc(f.currency || "") + "</span>" +
+              (sous ? '<div class="mult">' + sous + "</div>" : "") + "</span></button>";
+          }).join("");
+          el.querySelectorAll(".row").forEach((b) => b.addEventListener("click", () => openSheetV2(b.getAttribute("data-ticker"))));
+        }
+        $("footV2").textContent = st.updated ? "Dernière mise à jour : " + fmtDateFr(st.updated) : "";
+      }
+      function openSheetV2(t){
+        const f = etat.v2.fiches[t];
+        if(!f) return;
+        const cur = f.currency || "";
+        let h = "";
+        if(f.erreur){
+          h += '<div class="sheet-head"><div><div class="sheet-title">' + esc(f.ticker) + "</div>" +
+            '<div class="sheet-sub">Fiche du ' + esc(f.date || "") + '</div></div>' +
+            '<button class="btn-ghost btn-close" data-close="v2">Fermer</button></div>';
+          h += '<div class="alert">Analyse impossible : ' + esc(f.erreur) + "</div>";
+          h += '<p class="note-sec">Vérifie le symbole tel qu\'il apparaît sur Yahoo Finance (ex. CSU.TO pour Toronto).</p>';
+        } else {
+          h += '<div class="sheet-head"><div><div class="sheet-title">' + esc(f.ticker) + " · " + esc(fmtNum(f.price, 2)) + " " + esc(cur) + "</div>" +
+            '<div class="sheet-sub">' + esc(f.name || "") + (f.industry ? " · " + esc(f.industry) : "") + "</div>" +
+            '<div class="sheet-sub">Fiche du ' + esc(fmtDateFr(f.date) || f.date || "") + (f.earn_date ? " · prochains résultats " + esc(f.earn_date) : "") + '</div></div>' +
+            '<button class="btn-ghost btn-close" data-close="v2">Fermer</button></div>';
+          if(f.erreur_maj){
+            h += '<div class="alert alert-jaune">La dernière mise à jour a échoué (' + esc(f.erreur_maj) + "). Cette fiche date du " + esc(f.date || "") + ".</div>";
+          }
+          const gros = f.rendement ? pctV2(f.rendement.total) : "n/d";
+          h += blocVerdict(f.verdict === "À VÉRIFIER" ? "PAS ENCORE" : f.verdict, gros, f.raison || "");
+          h = h.replace('<span class="lib">PAS ENCORE</span>', '<span class="lib">' + esc(f.verdict) + "</span>");
+          if(f.prix_max && f.verdict !== "NON"){
+            h += '<div class="box"><div class="kv"><span class="k">Prix maximum pour passer (ancre + rendement)</span><span class="v">' +
+              esc(fmtNum(f.prix_max, 2)) + " " + esc(cur) + "</span></div>" +
+              '<div class="note-sec">Écart avec le cours : ' + esc(fmtPctSigne((f.prix_max / f.price - 1) * 100, 1)) + ". Jugé à la clôture.</div></div>";
+          }
+          let groupe = "";
+          (f.checks || []).forEach((c) => {
+            if(c.groupe !== groupe){ groupe = c.groupe; h += '<div class="grp">' + esc(groupe) + "</div>"; }
+            const k = c.ok === true ? "ok" : (c.ok === false ? "ko" : "nd");
+            h += '<div class="check"><span class="pastille ' + k + '">' + (k === "ok" ? "✓" : (k === "ko" ? "✗" : "?")) + "</span>" +
+              '<div><div class="cl">' + esc(c.label) + "</div>" +
+              '<div class="cv">' + esc(c.val) + " · barre " + esc(c.barre) + "</div>" +
+              (c.note ? '<div class="cm">' + esc(c.note) + "</div>" : "") +
+              (c.pourquoi ? '<div class="cm">Pourquoi : ' + esc(c.pourquoi) + "</div>" : "") + "</div></div>";
+          });
+          if(Array.isArray(f.manuels) && f.manuels.length){
+            h += '<div class="grp">À juger toi-même</div><div class="box">' + f.manuels.map((m) => "<div>• " + esc(m) + "</div>").join("") + "</div>";
+          }
+          const r = f.rendement;
+          if(r){
+            h += '<h3 class="sec">Rendement espéré</h3><div class="box">' +
+              '<div class="kv"><span class="k">Croissance retenue g</span><span class="v">' + esc(pctV2(r.g)) + "</span></div>" +
+              '<div class="kv"><span class="k">+ dividende</span><span class="v">' + esc(pctV2(r.dy)) + "</span></div>" +
+              '<div class="kv"><span class="k">+ rachats nets</span><span class="v">' + esc(pctV2(r.bb)) + "</span></div>" +
+              '<div class="kv"><span class="k">− contraction du multiple (P/E ' + esc(fmtNum(r.pe_fwd, 1)) + " → " + esc(fmtNum(r.pe_sortie, 1)) + ')</span><span class="v">' + esc(pctV2(r.contraction)) + "</span></div>" +
+              '<div class="kv"><span class="k"><b>= rendement espéré</b></span><span class="v"><b>' + esc(pctV2(r.total)) + "/an</b></span></div>" +
+              '<div class="note-sec">P/E de sortie = min(P/E forward, médiane historique ' + esc(r.pe_med ? fmtNum(r.pe_med, 1) : "n/d") + " sur " + esc(r.pe_med_n || 0) + " exercices, 25×). Plus le titre est cher, plus son multiple risque de baisser : c'est ce qui remplace l'ancien plafond P/E ≤ 20×.</div></div>";
+          }
+          const d = f.dcf;
+          if(d){
+            h += '<h3 class="sec">DCF prudent figé</h3><div class="box">' +
+              '<div class="kv"><span class="k">Valeur par action</span><span class="v">' + esc(fmtNum(d.value, 2)) + " " + esc(cur) + (d.significatif ? "" : " (non significatif)") + "</span></div>" +
+              '<div class="kv"><span class="k">Croissance g (limitée par : ' + esc(d.g_source) + ')</span><span class="v">' + esc(pctV2(d.g)) + "</span></div>" +
+              '<div class="kv"><span class="k">Part de la valeur terminale</span><span class="v">' + esc(d.vt_share === null || d.vt_share === undefined ? "n/d" : fmtNum(d.vt_share * 100, 0) + " %") + "</span></div>" +
+              '<div class="kv"><span class="k">Valeur si g − 5 points</span><span class="v">' + esc(fmtNum(d.value_g_moins5, 2)) + " " + esc(cur) + "</span></div>" +
+              '<div class="note-sec">Base FCF TTM · actualisation 10 % · terminale 3 % · 5 ans · g = min(revenus forward, BPA forward, FCF, BPA historique), plafond 25 %.</div></div>';
+          }
+          if(Array.isArray(f.flags) && f.flags.length){
+            h += f.flags.map((x) => '<div class="alert alert-jaune">' + esc(x) + "</div>").join("");
+          }
+          const f1 = etat.score.fiches[f.ticker];
+          h += '<h3 class="sec">Comparaison avec l\'ancien système (Score v1)</h3><div class="box">';
+          if(f1 && !f1.erreur){
+            h += '<div class="kv"><span class="k">v1 (7 checks)</span><span class="v ' + v1Cls(f1.verdict) + '">' + esc(f1.verdict) + " · " + esc(f1.score) + "/7</span></div>" +
+              '<div class="kv"><span class="k">v2 (porte unique)</span><span class="v ' + v2CCls(f.verdict) + '">' + esc(f.verdict) + "</span></div>" +
+              (f1.verdict !== f.verdict && f.verdict !== "À VÉRIFIER" ? '<div class="note-sec">Les deux systèmes divergent : regarde quel check v2 fait la différence (croissance retenue, ROIC, rendement).</div>' : '<div class="note-sec">Les deux systèmes sont d\'accord.</div>');
+          } else {
+            h += '<div class="note-sec">Pas de fiche Score v1 pour ce ticker. Lance-le aussi dans l\'onglet Score pour comparer.</div>';
+          }
+          h += "</div>";
+          if(f.journal){
+            h += '<h3 class="sec">Ligne de journal</h3><div class="box journal">' + esc(f.journal) + "</div>";
+          }
+          h += '<p class="note-sec">Source : Yahoo Finance (gratuit). Historique de 4 à 5 exercices et 2 ans de consensus seulement : compare avec InvestingPro avant toute décision. Ni l\'appli ni l\'équipe ne passent d\'ordre.</p>';
+        }
+        h += '<div class="sheet-actions">' +
+          '<button class="btn btn-v2" data-relancer="v2" data-ticker="' + esc(f.ticker) + '">Relancer l\'analyse</button>' +
+          '<button class="btn-ghost" data-retirer="v2" data-ticker="' + esc(f.ticker) + '">Retirer de ma liste</button></div>';
+        $("sheetV2In").innerHTML = h;
+        $("sheetV2").hidden = false;
+        $("sheetV2").scrollTop = 0;
+        brancherActionsSheet("sheetV2In");
+      }
+
       /* ================= Actions communes des fiches ================= */
       function brancherActionsSheet(conteneurId){
         const c = $(conteneurId);
@@ -1378,6 +1633,12 @@
         renderValeur();
         $("statusSettings").textContent = "Fiches Valeur réaffichées ✓";
       });
+      $("btnResetV2").addEventListener("click", () => {
+        etat.v2.hidden = [];
+        persiste("v2");
+        renderV2();
+        $("statusSettings").textContent = "Fiches v2 réaffichées ✓";
+      });
       $("btnResetTrident").addEventListener("click", () => {
         etat.trident.hidden = [];
         persiste("trident");
@@ -1387,7 +1648,7 @@
 
       /* ================= Onglets et navigation ================= */
       let ongletActif = LS.get("onglet", "score");
-      if(["score", "dcf", "valeur", "trident"].indexOf(ongletActif) < 0) ongletActif = "score";
+      if(["score", "dcf", "valeur", "trident", "v2"].indexOf(ongletActif) < 0) ongletActif = "score";
       function setOnglet(nom){
         ongletActif = nom;
         LS.set("onglet", nom);
@@ -1395,24 +1656,31 @@
         $("tabBtnDcf").classList.toggle("on", nom === "dcf");
         $("tabBtnValeur").classList.toggle("on", nom === "valeur");
         $("tabBtnTrident").classList.toggle("on", nom === "trident");
+        $("tabBtnV2").classList.toggle("on", nom === "v2");
         $("viewScore").hidden = nom !== "score";
         $("viewDcf").hidden = nom !== "dcf";
         $("viewValeur").hidden = nom !== "valeur";
         $("viewTrident").hidden = nom !== "trident";
+        $("viewV2").hidden = nom !== "v2";
       }
       $("tabBtnScore").addEventListener("click", () => setOnglet("score"));
       $("tabBtnDcf").addEventListener("click", () => setOnglet("dcf"));
       $("tabBtnValeur").addEventListener("click", () => setOnglet("valeur"));
       $("tabBtnTrident").addEventListener("click", () => setOnglet("trident"));
+      $("tabBtnV2").addEventListener("click", () => setOnglet("v2"));
+      $("v2ModeFiches").addEventListener("click", () => setV2Mode("fiches"));
+      $("v2ModeComparer").addEventListener("click", () => setV2Mode("comparer"));
       $("btnRefresh").addEventListener("click", () => chargeOnglet(ongletActif, false));
       $("btnAnalyseScore").addEventListener("click", () => analyser("score", $("inScore").value));
       $("btnAnalyseDcf").addEventListener("click", () => analyser("dcf", $("inDcf").value));
       $("btnAnalyseValeur").addEventListener("click", () => analyser("valeur", $("inValeur").value));
       $("btnAnalyseTrident").addEventListener("click", () => analyser("trident", $("inTrident").value));
+      $("btnAnalyseV2").addEventListener("click", () => analyser("v2", $("inV2").value));
       $("inScore").addEventListener("keydown", (e) => { if(e.key === "Enter") analyser("score", $("inScore").value); });
       $("inDcf").addEventListener("keydown", (e) => { if(e.key === "Enter") analyser("dcf", $("inDcf").value); });
       $("inValeur").addEventListener("keydown", (e) => { if(e.key === "Enter") analyser("valeur", $("inValeur").value); });
       $("inTrident").addEventListener("keydown", (e) => { if(e.key === "Enter") analyser("trident", $("inTrident").value); });
+      $("inV2").addEventListener("keydown", (e) => { if(e.key === "Enter") analyser("v2", $("inV2").value); });
       document.addEventListener("visibilitychange", () => {
         if(document.visibilityState === "visible") chargeOnglet(ongletActif, true);
       });
@@ -1423,14 +1691,16 @@
       renderDcf();
       renderValeur();
       renderTrident();
+      setV2Mode(v2Mode);
       chargeOnglet("score", false);
       chargeOnglet("dcf", false);
       chargeOnglet("valeur", false);
       chargeOnglet("trident", false);
+      chargeOnglet("v2", false);
       chargeMoats();
 
       /* Accès pour vérification (lecture des fonctions du moteur et des rendus) */
-      window.Rocky = { va, rendement, rendementCentral, etat, cfg, analyser, chargeOnglet, openSheetScore, openSheetDcf, openSheetValeur, openSheetTrident, tridentCalc, getSc: () => sc() };
+      window.Rocky = { va, rendement, rendementCentral, etat, cfg, analyser, chargeOnglet, openSheetScore, openSheetDcf, openSheetValeur, openSheetTrident, openSheetV2, tridentCalc, getSc: () => sc() };
 
       if("serviceWorker" in navigator){
         navigator.serviceWorker.register("sw.js").catch(function(){});

@@ -1,9 +1,10 @@
-// Service worker — Rocky Score · DCF · Valeur · Valorisation (appli fusionnée)
+// Service worker — Rocky Score · DCF · Valeur · Valorisation · v2 (appli fusionnée)
 // Met en cache uniquement l'enveloppe de l'appli. Les fichiers de données
-// (data.json, data-dcf.json, data-valeur.json, data-trident.json) passent toujours par le réseau.
-// v4 : nouvel onglet Valorisation (Trident) — force la mise à jour du cache.
+// (data.json, data-dcf.json, data-valeur.json, data-trident.json, data-v2.json) passent toujours par le réseau.
+// v4 : nouvel onglet Valorisation (Trident).
+// v5 : nouvel onglet v2 (système du 10 déc. 2026) — force la mise à jour du cache.
 
-const CACHE = "rocky-fusion-v4";
+const CACHE = "rocky-fusion-v5";
 const SHELL = [
   "./",
   "./index.html",
