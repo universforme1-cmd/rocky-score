@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:54:23+00:00",
+ "updated": "2026-12-10T15:31:03+00:00",
  "aliases": {
   "NAPCO": "NSSC"
  },
@@ -919,6 +919,140 @@
    "cyclique": true,
    "sommet": 323.25,
    "decote": 0.21973704563031704
+  },
+  "MLI": {
+   "ticker": "MLI",
+   "name": "Mueller Industries, Inc.",
+   "price": 51.22,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Metal Fabrication",
+   "earn_date": "2027-02-02",
+   "journal": "2026-12-10 | MLI | NON | 51.22 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +8.2 %/an",
+   "date": "2026-12-10T15:31:03+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "690 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "11.16 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-0.8 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": null,
+     "val": "marge TTM 20.8 % = 95 % du max",
+     "barre": "< 90 % du max (10 ans)",
+     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM. Au max sur cette courte période, mais la règle exige 10 ans : confirme avec l'historique InvestingPro.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "44.0 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "+6.0 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +6.0 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +9.1 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 28.0 % · DCF 47.60 (prix +8 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "+8.2 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +6.0 % + dividende 1.4 % + rachats nets 0.8 % + contraction +0.0 % (P/E 11.0 → 11.0 ; médiane 11.6 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 47.5980474200217,
+    "g": 0.00016268082746262458,
+    "g_source": "FCF",
+    "vt_share": 0.7068326955901261,
+    "value_g_moins5": 39.471442452988505,
+    "mos": -0.07071363881254,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.10869982715575177,
+     "BPA forward": 0.09053120634875023,
+     "FCF": 0.00016268082746262458,
+     "BPA historique": 0.06025169076009851
+    }
+   },
+   "rendement": {
+    "g": 0.06025169076009851,
+    "dy": 0.013666536509176102,
+    "bb": 0.008324674883529393,
+    "pe_fwd": 11.015054,
+    "pe_med": 11.597667444171188,
+    "pe_med_n": 4.0,
+    "pe_sortie": 11.015054,
+    "contraction": 0.0,
+    "base": 0.082242902152804,
+    "total": 0.082242902152804,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": true,
+   "sommet": 71.12,
+   "decote": 0.2798087739032622
   }
  }
 }
