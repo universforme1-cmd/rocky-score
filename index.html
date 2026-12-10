@@ -511,7 +511,18 @@
       async function chargeOnglet(tab, silencieux){
         const st = etat[tab];
         try{
-          const r = await fetch(st.file + "?t=" + Date.now(), {cache: "no-store"});
+          // Avec un jeton : lecture directe du dépôt (toujours à jour). Sans jeton :
+          // copie publiée par GitHub Pages, qui peut avoir 1 à 2 minutes de retard
+          // quand le robot publie plusieurs fois de suite.
+          let r;
+          if(cfg().token){
+            r = await gh("contents/" + st.file + "?ref=main&t=" + Date.now(), {
+              headers: {"Accept": "application/vnd.github.raw+json"}, cache: "no-store"
+            });
+            if(!r.ok && r.status !== 404) r = await fetch(st.file + "?t=" + Date.now(), {cache: "no-store"});
+          } else {
+            r = await fetch(st.file + "?t=" + Date.now(), {cache: "no-store"});
+          }
           if(r.status === 404){
             if(!silencieux) setStatus(tab, "pas encore de fiches (lance le robot une première fois)");
             renderOnglet(tab);

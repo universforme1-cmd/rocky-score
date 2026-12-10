@@ -140,7 +140,45 @@ def complements_v2(ticker, d):
         bs = tk.balance_sheet
     except Exception:  # noqa: BLE001
         bs = None
-    x["eps_hist"] = _ligne_annuelle(fin, ("Diluted EPS", "Basic EPS"))
+    x["eps_hist"] = _ligne_annuelle(fin, ("Diluted EPS", "DilutedEPS", "Basic EPS", "BasicEPS"))
+    x["eps_src"] = "BPA dilué publié"
+    ni_c = _ligne_annuelle(fin, ("Net Income Common Stockholders", "NetIncomeCommonStockholders",
+                                 "Diluted NI Availto Com Stockholders", "Net Income", "NetIncome"))
+    sh_d = _ligne_annuelle(fin, ("Diluted Average Shares", "DilutedAverageShares",
+                                 "Basic Average Shares", "BasicAverageShares"))
+    x["shares_hist"] = sh_d
+    if len(x["eps_hist"]) < 3 and ni_c and sh_d:
+        sh = dict(sh_d)
+        calc = [(dt, ni / sh[dt]) for dt, ni in ni_c if sh.get(dt)]
+        if len(calc) > len(x["eps_hist"]):
+            x["eps_hist"] = calc
+            x["eps_src"] = "bénéfice net / actions diluées moyennes"
+    if len(x["eps_hist"]) < 3:
+        try:
+            x["diag_lignes"] = [str(i) for i in list(fin.index)[:80]] if fin is not None else []
+        except Exception:  # noqa: BLE001
+            x["diag_lignes"] = []
+    # Dilution v2 : actions diluées moyennes (compte de résultat), repli bilan
+    x["dilution"] = None
+    x["dilution_src"] = None
+    if len(sh_d) >= 2:
+        x["dilution"] = cagr(sh_d[0][1], sh_d[-1][1], len(sh_d) - 1)
+        x["dilution_src"] = f"actions diluées moyennes {sh_d[0][0][:4]}→{sh_d[-1][0][:4]}"
+    if x["dilution"] is None:
+        so = _ligne_annuelle(bs, ("Ordinary Shares Number", "OrdinarySharesNumber", "Share Issued", "ShareIssued"))
+        if len(so) >= 2:
+            x["dilution"] = cagr(so[0][1], so[-1][1], len(so) - 1)
+            x["dilution_src"] = f"actions au bilan {so[0][0][:4]}→{so[-1][0][:4]}"
+    # Dividende : montant annuel / prix (le champ dividendYield de Yahoo a changé d'unité)
+    price = _num(d.get("price"))
+    dr = _num(info.get("dividendRate"))
+    tay = _num(info.get("trailingAnnualDividendYield"))
+    if dr is not None and price:
+        x["div_yield"], x["div_src"] = dr / price, "dividende annuel / prix"
+    elif tay is not None and tay < 0.25:
+        x["div_yield"], x["div_src"] = tay, "rendement sur 12 mois (Yahoo)"
+    else:
+        x["div_yield"], x["div_src"] = 0.0, "aucun dividende trouvé"
     x["op_inc"] = _ligne_annuelle(fin, ("Operating Income", "EBIT"))
     x["revenue_hist"] = _ligne_annuelle(fin, ("Total Revenue", "Operating Revenue"))
     x["net_inc"] = _ligne_annuelle(fin, ("Net Income", "Net Income Common Stockholders"))
@@ -254,9 +292,9 @@ def calcule(d, x):
           rocky.fmt_money(cap, d.get("currency", "")) if cap is not None else "n/d", "≥ 2 Md$", "",
           "Sous cette taille, liquidité et information sont moins fiables.")
 
-    dil = _num(d.get("dilution"))
+    dil = x.get("dilution") if "dilution" in x else _num(d.get("dilution"))
     check("Intouchables", "Dilution < 5 %/an", None if dil is None else dil < BARRE_DILUTION,
-          pct(dil), "< +5 %/an", "Nombre d'actions au bilan sur les exercices disponibles (Yahoo). Émissions annoncées : à vérifier.",
+          pct(dil), "< +5 %/an", (x.get("dilution_src") or "source n/d") + " (Yahoo). Émissions annoncées : à vérifier.",
           "Chaque action émise réduit ta part du gâteau.")
 
     # Cyclique au pic
@@ -279,9 +317,15 @@ def calcule(d, x):
         mmax = max(marges + [m_ttm])
         ratio = m_ttm / mmax if mmax > 0 else None
         ok = None if ratio is None else ratio < BARRE_PIC
+        note = f"Secteur cyclique ; max sur {len(marges)} exercices disponibles + TTM."
+        if ok is False and len(marges) < 10:
+            # Sur 4 ou 5 ans, une entreprise dont la marge progresse chaque année est
+            # toujours « au max » : la règle exige 10 ans. On ne conclut pas.
+            ok = None
+            note += " Au max sur cette courte période, mais la règle exige 10 ans : confirme avec l'historique InvestingPro."
         check("Intouchables", "Pas de cyclique au pic", ok,
               f"marge TTM {pct0(m_ttm)} = {ratio * 100:.0f} % du max" if ratio is not None else "n/d",
-              "< 90 % du max", f"Secteur cyclique ; max sur {len(marges)} exercices disponibles + TTM (pas 10 ans).",
+              "< 90 % du max (10 ans)", note,
               "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet.")
 
     # ---------- 2. Qualité ----------
@@ -305,7 +349,7 @@ def calcule(d, x):
     g_hist, hist_note = None, "historique BPA indisponible"
     if len(eps_h) >= 3:
         g_hist = cagr(eps_h[0][1], eps_h[-1][1], len(eps_h) - 1)
-        hist_note = f"BPA dilué {eps_h[0][0][:4]}→{eps_h[-1][0][:4]} ({len(eps_h) - 1} ans)"
+        hist_note = f"{x.get('eps_src') or 'BPA'} {eps_h[0][0][:4]}→{eps_h[-1][0][:4]} ({len(eps_h) - 1} ans)"
         if g_hist is None:
             hist_note += " : base négative, non significatif"
     g_fwd, fwd_note = None, "consensus indisponible"
@@ -323,8 +367,9 @@ def calcule(d, x):
         limitante = "historique" if (g_hist is not None and g_hist == min(mesures)) else "consensus"
     if len(mesures) == 1:
         flags.append("Croissance retenue sur une seule mesure : l'autre est indisponible.")
+    val_g = pct(g) if len(mesures) == 2 else (pct(g) + " (une seule mesure, non concluant)" if mesures else "n/d")
     check("Croissance", "Croissance retenue g ≥ +7 %/an", None if len(mesures) < 2 else g >= BARRE_G,
-          pct(g), "≥ +7 %/an",
+          val_g, "≥ +7 %/an",
           f"Historique {pct(g_hist)} ({hist_note}) · Consensus {pct(g_fwd)} ({fwd_note}) · retenue : {limitante or 'n/d'}, plafond 25 %.",
           "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques.")
 
@@ -371,7 +416,7 @@ def calcule(d, x):
           "Même une excellente entreprise est un mauvais placement si on la paie trop cher.")
 
     # ---------- 5. Rendement espéré ----------
-    dy = _num(d.get("div_yield")) or 0.0
+    dy = x.get("div_yield") if "div_yield" in x else (_num(d.get("div_yield")) or 0.0)
     bb = -dil if (dil is not None and dil < 0) else 0.0
     pe = _num(d.get("pe_fwd"))
     pes = pe_historiques(eps_h, x.get("closes") or [])
@@ -462,6 +507,8 @@ def fiche_dict(ticker):
         "date": date,
     }
     out.update(r)
+    if x.get("diag_lignes") is not None:
+        out["diag_lignes"] = x["diag_lignes"]
     return propre(out)
 
 
