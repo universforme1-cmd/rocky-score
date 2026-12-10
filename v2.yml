@@ -1,0 +1,76 @@
+name: Système v2
+
+on:
+  schedule:
+    - cron: "0 23 * * 1-5"    # soirs de semaine, 30 min après les autres robots
+  workflow_dispatch:
+    inputs:
+      tickers:
+        description: "Tickers séparés par des espaces (vide = liste de tickers.txt)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: systeme-v2
+  cancel-in-progress: false
+
+jobs:
+  v2:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main          # toujours la dernière version, même si le lancement a attendu son tour
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Installer yfinance
+        run: pip install --quiet yfinance
+      - name: Calculer les fiches
+        env:
+          TICKERS: ${{ inputs.tickers }}
+        run: |
+          set -f
+          python systeme-v2.py --json data-v2.json "$TICKERS"
+      - name: Publier data-v2.json
+        run: |
+          git config user.name "rocky-bot"
+          git config user.email "rocky-bot@users.noreply.github.com"
+          cp data-v2.json /tmp/nouveau.json
+          for essai in 1 2 3 4 5; do
+            # On repart de la version en ligne et on y fusionne nos fiches :
+            # pour chaque ticker, la fiche la plus récente gagne. Aucun conflit possible.
+            git fetch --quiet origin main
+            git reset --quiet --hard origin/main
+            python - <<'PY'
+          import json, os
+          def lire(p):
+              try:
+                  with open(p, encoding="utf-8") as f:
+                      d = json.load(f)
+                  return d if isinstance(d.get("fiches"), dict) else {"fiches": {}}
+              except Exception:
+                  return {"fiches": {}}
+          cle = lambda f: str(f.get("date_tentative") or f.get("date") or "")
+          en_ligne, nouveau = lire("data-v2.json"), lire("/tmp/nouveau.json")
+          fiches = en_ligne["fiches"]
+          for t, f in nouveau["fiches"].items():
+              if t not in fiches or cle(f) >= cle(fiches[t]):
+                  fiches[t] = f
+          aliases = dict(en_ligne.get("aliases") or {})
+          aliases.update(nouveau.get("aliases") or {})
+          out = {"updated": max(str(en_ligne.get("updated") or ""), str(nouveau.get("updated") or "")), "aliases": aliases, "fiches": fiches}
+          with open("data-v2.json", "w", encoding="utf-8") as f:
+              json.dump(out, f, ensure_ascii=False, indent=1)
+          PY
+            git add data-v2.json
+            if git diff --cached --quiet; then echo "Rien à publier."; exit 0; fi
+            git commit --quiet -m "Fiches Système v2"
+            if git push --quiet origin HEAD:main; then echo "Publié (essai $essai)."; exit 0; fi
+            echo "Le dépôt a changé entre-temps, nouvel essai…"
+            sleep $((essai * 3))
+          done
+          echo "Impossible de publier après 5 essais."; exit 1
