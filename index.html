@@ -57,6 +57,16 @@
       .dot.nd{ background:var(--sec); }
       .pastille.nd{ background:rgba(139,148,163,.18); color:var(--sec); }
       .grp{ margin:12px 0 4px; font-size:12px; letter-spacing:.06em; text-transform:uppercase; color:var(--sec); }
+      .seg{ display:flex; gap:6px; margin:10px 0 2px; }
+      .seg button{ flex:1; min-height:40px; border-radius:10px; border:1px solid var(--border); background:transparent; color:var(--sec); font-weight:700; font-size:14px; }
+      .seg button.on{ border-color:var(--orange); color:var(--orange); background:rgba(244,162,97,.08); }
+      .cmp-row{ display:grid; grid-template-columns:86px 1fr 1fr; gap:8px; align-items:center; width:100%; text-align:left; padding:10px 12px; margin:6px 0; border-radius:12px; border:1px solid var(--border); background:var(--card, transparent); color:var(--txt); }
+      .cmp-row.div{ border-color:var(--orange); }
+      .cmp-head{ display:grid; grid-template-columns:86px 1fr 1fr; gap:8px; padding:4px 12px; font-size:12px; color:var(--sec); text-transform:uppercase; letter-spacing:.05em; }
+      .cmp-row .tk{ font-size:15px; overflow-wrap:anywhere; }
+      .cmp-cell{ font-size:13px; line-height:1.3; }
+      .cmp-cell b{ font-size:14px; }
+      .c-passe{ color:var(--vert); } .c-encore{ color:var(--jaune); } .c-non{ color:var(--rouge); } .c-nd{ color:var(--sec); }
       .journal{ font-family:ui-monospace,Menlo,monospace; font-size:12px; word-break:break-word; user-select:all; }
 
       main{ max-width:760px; margin:0 auto; padding:14px 12px 40px; }
@@ -320,6 +330,10 @@
         <div class="bar">
           <input id="inV2" type="text" placeholder="Ticker ou nom (ex. INTU, Expedia)" autocomplete="off" autocapitalize="characters" spellcheck="false" />
           <button class="btn btn-v2" id="btnAnalyseV2">Analyser</button>
+        </div>
+        <div class="seg" role="tablist">
+          <button id="v2ModeFiches" class="on">Fiches v2</button>
+          <button id="v2ModeComparer">Comparer v1 ↔ v2</button>
         </div>
         <div class="status" id="statusV2"></div>
         <div class="legend" id="legendV2"></div>
@@ -606,7 +620,7 @@
         closeSheet(tab);
         renderOnglet(tab);
       }
-      function renderOnglet(tab){ if(tab === "v2") renderV2(); else if(tab === "score") renderScore(); else if(tab === "dcf") renderDcf(); else if(tab === "valeur") renderValeur(); else renderTrident(); }
+      function renderOnglet(tab){ if(tab === "v2") renderV2(); else if(tab === "score"){ renderScore(); if(v2Mode === "comparer") renderV2(); } else if(tab === "dcf") renderDcf(); else if(tab === "valeur") renderValeur(); else renderTrident(); }
       function openSheet(tab, t){ if(tab === "v2") openSheetV2(t); else if(tab === "score") openSheetScore(t); else if(tab === "dcf") openSheetDcf(t); else if(tab === "valeur") openSheetValeur(t); else openSheetTrident(t); }
       function closeSheet(tab){ $({score: "sheetScore", dcf: "sheetDcf", valeur: "sheetValeur", trident: "sheetTrident", v2: "sheetV2"}[tab]).hidden = true; }
 
@@ -1376,7 +1390,82 @@
             return String(a.ticker).localeCompare(String(b.ticker));
           });
       }
+      let v2Mode = LS.get("v2-mode", "fiches");
+      function setV2Mode(m){
+        v2Mode = m;
+        LS.set("v2-mode", m);
+        $("v2ModeFiches").classList.toggle("on", m === "fiches");
+        $("v2ModeComparer").classList.toggle("on", m === "comparer");
+        renderV2();
+      }
+      const v1Cls = (v) => v === "PASSE" ? "c-passe" : (v === "PAS ENCORE" ? "c-encore" : (v ? "c-non" : "c-nd"));
+      const v2CCls = (v) => v === "PASSE" ? "c-passe" : (v === "PAS ENCORE" ? "c-encore" : (v === "NON" ? "c-non" : "c-nd"));
+      function renderComparer(){
+        const s1 = etat.score, s2 = etat.v2;
+        const tickers = Array.from(new Set(
+          Object.keys(s1.fiches).filter((t) => !s1.hidden.includes(t))
+            .concat(Object.keys(s2.fiches).filter((t) => !s2.hidden.includes(t)))));
+        const lignes = tickers.map((t) => {
+          const a = s1.fiches[t], b = s2.fiches[t];
+          const va1 = a && !a.erreur ? a.verdict : null;
+          const vb = b && !b.erreur ? b.verdict : null;
+          const div = !!(va1 && vb && vb !== "À VÉRIFIER" && va1 !== vb);
+          return {t, a, b, va1, vb, div};
+        });
+        const rang = (l) => l.div ? 0 : (!l.vb ? 2 : 1);
+        lignes.sort((x, y) => rang(x) - rang(y) || String(x.t).localeCompare(String(y.t)));
+        const manquants = lignes.filter((l) => !l.vb).map((l) => l.t);
+        const nDiv = lignes.filter((l) => l.div).length;
+        $("legendV2").textContent = "v1 = ancien filtre 7 checks (onglet Score) · v2 = système du 10 déc. 2026. Bordure orange = les deux systèmes ne disent pas la même chose (" + nDiv + "). Touche une ligne pour la fiche.";
+        const el = $("listV2");
+        if(!lignes.length){
+          el.innerHTML = '<div class="empty">Rien à comparer : analyse d\'abord des tickers dans Score et dans v2.</div>';
+        } else {
+          let h = '<div class="cmp-head"><span>Ticker</span><span>v1 (Score)</span><span>v2</span></div>';
+          h += lignes.map((l) => {
+            const c1 = l.va1
+              ? '<b class="' + v1Cls(l.va1) + '">' + esc(l.va1) + "</b><br/>" + esc((l.a.score === null || l.a.score === undefined) ? "?" : l.a.score) + "/7"
+              : '<span class="c-nd">' + (l.a ? "erreur" : "pas analysé") + "</span>";
+            const c2 = l.vb
+              ? '<b class="' + v2CCls(l.vb) + '">' + esc(l.vb) + "</b><br/>" + (l.b.rendement ? esc(pctV2(l.b.rendement.total)) + "/an" : "rendement n/d")
+              : '<span class="c-nd">' + (l.b ? "erreur" : "pas analysé") + "</span>";
+            return '<button class="cmp-row' + (l.div ? " div" : "") + '" data-ticker="' + esc(l.t) + '">' +
+              '<span class="tk">' + esc(l.t) + "</span>" +
+              '<span class="cmp-cell">' + c1 + "</span>" +
+              '<span class="cmp-cell">' + c2 + "</span></button>";
+          }).join("");
+          if(manquants.length){
+            h += '<div class="sheet-actions"><button class="btn btn-v2" id="btnV2Manquants">Analyser en v2 les ' + manquants.length + " ticker(s) manquant(s)</button></div>";
+          }
+          h += '<p class="note-sec">Pourquoi comparer : une divergence montre exactement ce que le changement de règles fait gagner ou perdre. Un « NON v1 → PASSE v2 » est une occasion que l\'ancien filtre ratait ; un « PASSE v1 → NON v2 » est souvent un cyclique au pic ou une croissance que l\'historique ne confirme pas.</p>';
+          el.innerHTML = h;
+          el.querySelectorAll(".cmp-row").forEach((btn) => btn.addEventListener("click", () => {
+            const t = btn.getAttribute("data-ticker");
+            if(etat.v2.fiches[t]) openSheetV2(t); else { setOnglet("score"); openSheetScore(t); }
+          }));
+          const bm = $("btnV2Manquants");
+          if(bm) bm.addEventListener("click", () => analyserLot("v2", manquants));
+        }
+        $("footV2").textContent = s2.updated ? "Dernière mise à jour v2 : " + fmtDateFr(s2.updated) : "";
+      }
+      async function analyserLot(tab, liste){
+        const st = etat[tab];
+        const c = cfg();
+        if(!c.token || !c.owner || !c.repo){ setStatus(tab, "Ajoute d'abord ton jeton GitHub dans les réglages."); return; }
+        const lot = liste.filter((t) => RE_TICKER.test(String(t).toUpperCase())).slice(0, 40);
+        if(!lot.length) return;
+        let r;
+        try{
+          r = await gh("actions/workflows/" + st.workflow + "/dispatches", {
+            method: "POST",
+            body: JSON.stringify({ref: "main", inputs: {tickers: lot.join(", ")}})
+          });
+        }catch(e){ setStatus(tab, "Lancement impossible : " + (e && e.message ? e.message : e)); return; }
+        if(r.status !== 204){ setStatus(tab, "GitHub a répondu " + r.status + " — vérifie le jeton dans les réglages."); return; }
+        setStatus(tab, "Analyse v2 lancée pour " + lot.length + " ticker(s). Compte environ 1 minute par ticker, puis touche ↻.");
+      }
       function renderV2(){
+        if(v2Mode === "comparer") return renderComparer();
         const st = etat.v2;
         $("legendV2").textContent = "Système v2 : porte unique, rendement espéré ≥ 12 %/an. Touche une fiche pour le détail.";
         const liste = fichesVisiblesV2();
@@ -1467,6 +1556,16 @@
           if(Array.isArray(f.flags) && f.flags.length){
             h += f.flags.map((x) => '<div class="alert alert-jaune">' + esc(x) + "</div>").join("");
           }
+          const f1 = etat.score.fiches[f.ticker];
+          h += '<h3 class="sec">Comparaison avec l\'ancien système (Score v1)</h3><div class="box">';
+          if(f1 && !f1.erreur){
+            h += '<div class="kv"><span class="k">v1 (7 checks)</span><span class="v ' + v1Cls(f1.verdict) + '">' + esc(f1.verdict) + " · " + esc(f1.score) + "/7</span></div>" +
+              '<div class="kv"><span class="k">v2 (porte unique)</span><span class="v ' + v2CCls(f.verdict) + '">' + esc(f.verdict) + "</span></div>" +
+              (f1.verdict !== f.verdict && f.verdict !== "À VÉRIFIER" ? '<div class="note-sec">Les deux systèmes divergent : regarde quel check v2 fait la différence (croissance retenue, ROIC, rendement).</div>' : '<div class="note-sec">Les deux systèmes sont d\'accord.</div>');
+          } else {
+            h += '<div class="note-sec">Pas de fiche Score v1 pour ce ticker. Lance-le aussi dans l\'onglet Score pour comparer.</div>';
+          }
+          h += "</div>";
           if(f.journal){
             h += '<h3 class="sec">Ligne de journal</h3><div class="box journal">' + esc(f.journal) + "</div>";
           }
@@ -1569,6 +1668,8 @@
       $("tabBtnValeur").addEventListener("click", () => setOnglet("valeur"));
       $("tabBtnTrident").addEventListener("click", () => setOnglet("trident"));
       $("tabBtnV2").addEventListener("click", () => setOnglet("v2"));
+      $("v2ModeFiches").addEventListener("click", () => setV2Mode("fiches"));
+      $("v2ModeComparer").addEventListener("click", () => setV2Mode("comparer"));
       $("btnRefresh").addEventListener("click", () => chargeOnglet(ongletActif, false));
       $("btnAnalyseScore").addEventListener("click", () => analyser("score", $("inScore").value));
       $("btnAnalyseDcf").addEventListener("click", () => analyser("dcf", $("inDcf").value));
@@ -1590,7 +1691,7 @@
       renderDcf();
       renderValeur();
       renderTrident();
-      renderV2();
+      setV2Mode(v2Mode);
       chargeOnglet("score", false);
       chargeOnglet("dcf", false);
       chargeOnglet("valeur", false);
