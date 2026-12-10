@@ -146,13 +146,20 @@ def complements_v2(ticker, d):
                                  "Diluted NI Availto Com Stockholders", "Net Income", "NetIncome"))
     sh_d = _ligne_annuelle(fin, ("Diluted Average Shares", "DilutedAverageShares",
                                  "Basic Average Shares", "BasicAverageShares"))
+    sh_b = _ligne_annuelle(bs, ("Ordinary Shares Number", "OrdinarySharesNumber", "Share Issued", "ShareIssued"))
     x["shares_hist"] = sh_d
-    if len(x["eps_hist"]) < 3 and ni_c and sh_d:
-        sh = dict(sh_d)
+    # Yahoo ne publie plus toujours le BPA ni les actions moyennes dans le compte
+    # de résultat (constaté le 10 déc. 2026 sur EME) : on reconstruit le BPA avec
+    # les actions moyennes, sinon avec les actions au bilan de fin d'exercice.
+    for sh_src, nom in ((sh_d, "bénéfice net / actions diluées moyennes"),
+                        (sh_b, "bénéfice net / actions au bilan (fin d'exercice)")):
+        if len(x["eps_hist"]) >= 3 or not ni_c or not sh_src:
+            continue
+        sh = dict(sh_src)
         calc = [(dt, ni / sh[dt]) for dt, ni in ni_c if sh.get(dt)]
         if len(calc) > len(x["eps_hist"]):
             x["eps_hist"] = calc
-            x["eps_src"] = "bénéfice net / actions diluées moyennes"
+            x["eps_src"] = nom
     if len(x["eps_hist"]) < 3:
         try:
             x["diag_lignes"] = [str(i) for i in list(fin.index)[:80]] if fin is not None else []
@@ -165,7 +172,7 @@ def complements_v2(ticker, d):
         x["dilution"] = cagr(sh_d[0][1], sh_d[-1][1], len(sh_d) - 1)
         x["dilution_src"] = f"actions diluées moyennes {sh_d[0][0][:4]}→{sh_d[-1][0][:4]}"
     if x["dilution"] is None:
-        so = _ligne_annuelle(bs, ("Ordinary Shares Number", "OrdinarySharesNumber", "Share Issued", "ShareIssued"))
+        so = sh_b
         if len(so) >= 2:
             x["dilution"] = cagr(so[0][1], so[-1][1], len(so) - 1)
             x["dilution_src"] = f"actions au bilan {so[0][0][:4]}→{so[-1][0][:4]}"
@@ -368,7 +375,14 @@ def calcule(d, x):
     if len(mesures) == 1:
         flags.append("Croissance retenue sur une seule mesure : l'autre est indisponible.")
     val_g = pct(g) if len(mesures) == 2 else (pct(g) + " (une seule mesure, non concluant)" if mesures else "n/d")
-    check("Croissance", "Croissance retenue g ≥ +7 %/an", None if len(mesures) < 2 else g >= BARRE_G,
+    if len(mesures) == 2:
+        ok_g = g >= BARRE_G
+    elif len(mesures) == 1 and g < BARRE_G:
+        ok_g = False  # la 2e mesure ne pourrait que baisser le minimum
+        val_g = pct(g) + " (une seule mesure, déjà sous la barre)"
+    else:
+        ok_g = None
+    check("Croissance", "Croissance retenue g ≥ +7 %/an", ok_g,
           val_g, "≥ +7 %/an",
           f"Historique {pct(g_hist)} ({hist_note}) · Consensus {pct(g_fwd)} ({fwd_note}) · retenue : {limitante or 'n/d'}, plafond 25 %.",
           "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques.")
