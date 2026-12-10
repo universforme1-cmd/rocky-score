@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:51:17+00:00",
+ "updated": "2026-12-10T14:10:50+00:00",
  "aliases": {
   "NAPCO": "NSSC"
  },
@@ -284,10 +284,10 @@
    "sector": "Industrials",
    "industry": "Engineering & Construction",
    "earn_date": "2027-02-25",
-   "journal": "2026-12-10 | EME | NON | 667.05 USD | Échec structurel : Pas de cyclique au pic | +34.2 %/an",
-   "date": "2026-12-10T13:48:47+00:00",
+   "journal": "2026-12-10 | EME | NON | 667.05 USD | Échec structurel : rendement < 12 % même sans contraction du multiple | +11.7 %/an",
+   "date": "2026-12-10T14:10:50+00:00",
    "verdict": "NON",
-   "raison": "Échec structurel : Pas de cyclique au pic",
+   "raison": "Échec structurel : rendement < 12 % même sans contraction du multiple",
    "checks": [
     {
      "groupe": "Intouchables",
@@ -319,19 +319,19 @@
     {
      "groupe": "Intouchables",
      "label": "Dilution < 5 %/an",
-     "ok": null,
-     "val": "n/d",
+     "ok": true,
+     "val": "-2.3 %",
      "barre": "< +5 %/an",
-     "note": "Nombre d'actions au bilan sur les exercices disponibles (Yahoo). Émissions annoncées : à vérifier.",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
      "pourquoi": "Chaque action émise réduit ta part du gâteau."
     },
     {
      "groupe": "Intouchables",
      "label": "Pas de cyclique au pic",
-     "ok": false,
+     "ok": null,
      "val": "marge TTM 9.9 % = 100 % du max",
-     "barre": "< 90 % du max",
-     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM (pas 10 ans).",
+     "barre": "< 90 % du max (10 ans)",
+     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM. Au max sur cette courte période, mais la règle exige 10 ans : confirme avec l'historique InvestingPro.",
      "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
     },
     {
@@ -347,7 +347,7 @@
      "groupe": "Croissance",
      "label": "Croissance retenue g ≥ +7 %/an",
      "ok": null,
-     "val": "+9.2 %",
+     "val": "+9.2 % (une seule mesure, non concluant)",
      "barre": "≥ +7 %/an",
      "note": "Historique n/d (historique BPA indisponible) · Consensus +9.2 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
@@ -364,10 +364,10 @@
     {
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
-     "ok": true,
-     "val": "+34.2 %",
+     "ok": false,
+     "val": "+11.7 %",
      "barre": "≥ +12 %/an",
-     "note": "g +9.2 % + dividende 25.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 16.2 → 16.2 ; médiane n/d sur 0 exercices)",
+     "note": "g +9.2 % + dividende 0.2 % + rachats nets 2.3 % + contraction +0.0 % (P/E 16.2 → 16.2 ; médiane n/d sur 0 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -395,22 +395,62 @@
    },
    "rendement": {
     "g": 0.09208144480143132,
-    "dy": 0.25,
-    "bb": 0.0,
+    "dy": 0.002398620793044,
+    "bb": 0.022505159276995812,
     "pe_fwd": 16.244686,
     "pe_med": null,
     "pe_med_n": 0.0,
     "pe_sortie": 16.244686,
     "contraction": 0.0,
-    "base": 0.3420814448014313,
-    "total": 0.3420814448014313,
-    "prix_max": 3603.432765840395
+    "base": 0.11698522487147113,
+    "total": 0.11698522487147113,
+    "prix_max": null
    },
-   "prix_max": 713.97,
+   "prix_max": null,
    "financiere": false,
    "cyclique": true,
    "sommet": 951.96,
-   "decote": 0.2992877852010589
+   "decote": 0.2992877852010589,
+   "diag_lignes": [
+    "Tax Effect Of Unusual Items",
+    "Tax Rate For Calcs",
+    "Normalized EBITDA",
+    "Total Unusual Items",
+    "Total Unusual Items Excluding Goodwill",
+    "Net Income From Continuing Operation Net Minority Interest",
+    "Reconciled Depreciation",
+    "Reconciled Cost Of Revenue",
+    "EBIT",
+    "Net Interest Income",
+    "Interest Expense",
+    "Interest Income",
+    "Normalized Income",
+    "Net Income From Continuing And Discontinued Operation",
+    "Total Expenses",
+    "Total Operating Income As Reported",
+    "Diluted NI Availto Com Stockholders",
+    "Net Income Common Stockholders",
+    "Net Income",
+    "Minority Interests",
+    "Net Income Including Noncontrolling Interests",
+    "Net Income Continuous Operations",
+    "Tax Provision",
+    "Other Income Expense",
+    "Other Non Operating Income Expenses",
+    "Special Income Charges",
+    "Gain On Sale Of Business",
+    "Impairment Of Capital Assets",
+    "Restructuring And Mergern Acquisition",
+    "Net Non Operating Interest Income Expense",
+    "Interest Expense Non Operating",
+    "Interest Income Non Operating",
+    "Operating Income",
+    "Operating Expense",
+    "Selling General And Administration",
+    "Gross Profit",
+    "Cost Of Revenue",
+    "Operating Revenue"
+   ]
   },
   "CIEN": {
    "ticker": "CIEN",
