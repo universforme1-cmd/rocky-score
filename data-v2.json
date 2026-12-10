@@ -1,0 +1,144 @@
+{
+ "updated": "2026-12-10T13:45:56+00:00",
+ "aliases": {
+  "NAPCO": "NSSC"
+ },
+ "fiches": {
+  "NSSC": {
+   "ticker": "NSSC",
+   "name": "Napco Security Technologies, Inc.",
+   "price": 32.275,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Security & Protection Services",
+   "earn_date": "2027-02-01",
+   "journal": "2026-12-10 | NSSC | NON | 32.27 USD | Échec structurel : Capitalisation ≥ 2 Md$ | +20.9 %/an",
+   "date": "2026-12-10T13:45:56+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Capitalisation ≥ 2 Md$",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "50 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": false,
+     "val": "1.15 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": null,
+     "val": "n/d",
+     "barre": "< +5 %/an",
+     "note": "Nombre d'actions au bilan sur les exercices disponibles (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Security & Protection Services) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "46.2 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "+18.8 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (historique BPA indisponible) · Consensus +18.8 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 40.1 % · DCF 28.40 (prix +14 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+20.9 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +18.8 % + dividende 2.1 % + rachats nets 0.0 % + contraction +0.0 % (P/E 18.3 → 18.3 ; médiane n/d sur 0 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [
+    "Croissance retenue sur une seule mesure : l'autre est indisponible."
+   ],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 28.398676362594696,
+    "g": 0.07370450885854285,
+    "g_source": "revenus forward",
+    "vt_share": 0.7369943827156534,
+    "value_g_moins5": 23.68180100583545,
+    "mos": -0.12010297869574915,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.07370450885854285,
+     "BPA forward": 0.1877137702325422,
+     "FCF": 0.39669794588260077,
+     "BPA historique": null
+    }
+   },
+   "rendement": {
+    "g": 0.1877137702325422,
+    "dy": 0.021400000000000002,
+    "bb": 0.0,
+    "pe_fwd": 18.303438,
+    "pe_med": null,
+    "pe_med_n": 0.0,
+    "pe_sortie": 18.303438,
+    "contraction": 0.0,
+    "base": 0.2091137702325422,
+    "total": 0.2091137702325422,
+    "prix_max": 70.29960803085224
+   },
+   "prix_max": 40.392394065856934,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 53.85652542114258,
+   "decote": 0.4007225726572823
+  }
+ }
+}
