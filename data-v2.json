@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:47:19+00:00",
+ "updated": "2026-12-10T13:48:47+00:00",
  "aliases": {
   "NAPCO": "NSSC"
  },
@@ -275,6 +275,142 @@
    "cyclique": true,
    "sommet": 805.75,
    "decote": 0.6084765746199192
+  },
+  "EME": {
+   "ticker": "EME",
+   "name": "EMCOR Group, Inc.",
+   "price": 667.05,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Engineering & Construction",
+   "earn_date": "2027-02-25",
+   "journal": "2026-12-10 | EME | NON | 667.05 USD | Échec structurel : Pas de cyclique au pic | +34.2 %/an",
+   "date": "2026-12-10T13:48:47+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Pas de cyclique au pic",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "1.48 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "29.20 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": null,
+     "val": "n/d",
+     "barre": "< +5 %/an",
+     "note": "Nombre d'actions au bilan sur les exercices disponibles (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": false,
+     "val": "marge TTM 9.9 % = 100 % du max",
+     "barre": "< 90 % du max",
+     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM (pas 10 ans).",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "36.6 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "+9.2 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (historique BPA indisponible) · Consensus +9.2 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 29.9 % · DCF 650.83 (prix +2 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+34.2 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +9.2 % + dividende 25.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 16.2 → 16.2 ; médiane n/d sur 0 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [
+    "Croissance retenue sur une seule mesure : l'autre est indisponible."
+   ],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 650.828660917561,
+    "g": 0.09208144480143132,
+    "g_source": "BPA forward",
+    "vt_share": 0.7436218785995005,
+    "value_g_moins5": 529.1563636206569,
+    "mos": -0.024318025758847006,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.13989463136621483,
+     "BPA forward": 0.09208144480143132,
+     "FCF": 0.38398516207054656,
+     "BPA historique": null
+    }
+   },
+   "rendement": {
+    "g": 0.09208144480143132,
+    "dy": 0.25,
+    "bb": 0.0,
+    "pe_fwd": 16.244686,
+    "pe_med": null,
+    "pe_med_n": 0.0,
+    "pe_sortie": 16.244686,
+    "contraction": 0.0,
+    "base": 0.3420814448014313,
+    "total": 0.3420814448014313,
+    "prix_max": 3603.432765840395
+   },
+   "prix_max": 713.97,
+   "financiere": false,
+   "cyclique": true,
+   "sommet": 951.96,
+   "decote": 0.2992877852010589
   }
  }
 }
