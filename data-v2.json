@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:34:39+00:00",
+ "updated": "2026-12-10T14:54:23+00:00",
  "aliases": {
   "NAPCO": "NSSC"
  },
@@ -799,6 +799,126 @@
    "cyclique": false,
    "sommet": 382.65,
    "decote": 0.660734352541487
+  },
+  "MOD": {
+   "ticker": "MOD",
+   "name": "Modexus Solutions, Inc.",
+   "price": 252.22,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Building Products & Equipment",
+   "earn_date": "2027-02-03",
+   "journal": "2026-12-10 | MOD | NON | 252.22 USD | Échec structurel : FCF TTM > 0, ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | -7.8 %/an",
+   "date": "2026-12-10T14:54:23+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : FCF TTM > 0, ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": false,
+     "val": "-10 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "1.45×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "13.42 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+0.4 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2023→2026 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": null,
+     "val": "marge TTM 11.3 % = 94 % du max",
+     "barre": "< 90 % du max (10 ans)",
+     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM. Au max sur cette courte période, mais la règle exige 10 ans : confirme avec l'historique InvestingPro.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "13.8 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "-7.8 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique -7.8 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +102.2 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": false,
+     "val": "décote 22.0 % · DCF n/d",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "-7.8 %",
+     "barre": "≥ +12 %/an",
+     "note": "g -7.8 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 24.6 → 24.6 ; médiane 26.4 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": null,
+   "rendement": {
+    "g": -0.07827444332826339,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 24.57365,
+    "pe_med": 26.365698685709088,
+    "pe_med_n": 4.0,
+    "pe_sortie": 24.57365,
+    "contraction": 0.0,
+    "base": -0.07827444332826339,
+    "total": -0.07827444332826339,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": true,
+   "sommet": 323.25,
+   "decote": 0.21973704563031704
   }
  }
 }
