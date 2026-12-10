@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T18:15:28+00:00",
+ "updated": "2026-12-10T18:57:30+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -1894,7 +1894,7 @@
   "CAT": {
    "ticker": "CAT",
    "name": "Caterpillar Inc.",
-   "price": 574.87,
+   "price": 532.35,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Farm & Heavy Construction Machinery",
@@ -1922,9 +1922,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "17.87x",
+     "val": "16.55x",
      "barre": "<= 20x",
-     "margin": "-11 % vs la barre de 20x."
+     "margin": "-17 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -1943,16 +1943,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-46.4 %",
+     "val": "-50.4 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -46.4 % (barre 25 % — passe) · marge sous le DCF -61.5 % (prix 574.87 vs valeur 355.94 USD — barre 20 % — échoue)."
+     "margin": "Décote -50.4 % (barre 25 % — passe) · marge sous le DCF -49.6 % (prix 532.35 vs valeur 355.94 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "263.06 Md$",
+     "val": "243.60 Md$",
      "barre": ">= 2 Md$",
-     "margin": "131.5x le plancher."
+     "margin": "121.8x le plancher."
     }
    ],
    "flags": [
@@ -1960,8 +1960,8 @@
    ],
    "dcf": {
     "value": 355.9431707073629,
-    "mos": -0.3808284121499419,
-    "implied": 0.2177329763297261,
+    "mos": -0.33137377532194434,
+    "implied": 0.20017772896634167,
     "implied_note": null,
     "note": "Hypothèses : FCF 9.62 Md$ en base, croissance prudente (min. des mesures) 11.4 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -2013,14 +2013,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-10T10:40:39+00:00",
+   "date": "2026-12-10T18:57:30+00:00",
    "compounders": {
     "verdict": "PAS ENCORE",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 1.2 % + rachats nets 0.0 % - contraction 3.4 % = +22.7 %/an (barre 12 % ; croissance brute +29.9 %/an, plancher +7 %)."
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 1.2 % + rachats nets 0.0 % - contraction 1.9 % = +24.2 %/an (barre 12 % ; croissance brute +29.9 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
