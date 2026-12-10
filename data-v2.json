@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T14:21:20+00:00",
+ "updated": "2026-12-10T14:29:37+00:00",
  "aliases": {
   "NAPCO": "NSSC"
  },
@@ -418,10 +418,10 @@
    "sector": "Technology",
    "industry": "Communication Equipment",
    "earn_date": "2026-12-10",
-   "journal": "2026-12-10 | CIEN | NON | 264.25 USD | Échec structurel : ROIC moyen ≥ 15 % | +26.7 %/an",
-   "date": "2026-12-10T13:51:17+00:00",
+   "journal": "2026-12-10 | CIEN | NON | 264.25 USD | Échec structurel : ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | -3.6 %/an",
+   "date": "2026-12-10T14:29:37+00:00",
    "verdict": "NON",
-   "raison": "Échec structurel : ROIC moyen ≥ 15 %",
+   "raison": "Échec structurel : ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
    "checks": [
     {
      "groupe": "Intouchables",
@@ -456,7 +456,7 @@
      "ok": true,
      "val": "-1.7 %",
      "barre": "< +5 %/an",
-     "note": "Nombre d'actions au bilan sur les exercices disponibles (Yahoo). Émissions annoncées : à vérifier.",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
      "pourquoi": "Chaque action émise réduit ta part du gâteau."
     },
     {
@@ -480,17 +480,17 @@
     {
      "groupe": "Croissance",
      "label": "Croissance retenue g ≥ +7 %/an",
-     "ok": null,
-     "val": "+25.0 %",
+     "ok": false,
+     "val": "-5.3 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique n/d (historique BPA indisponible) · Consensus +54.1 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique -5.3 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +54.1 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 69.3 % · DCF 198.32 (prix +33 % vs DCF)",
+     "val": "décote 69.3 % · DCF 54.04 (prix +389 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -498,49 +498,47 @@
     {
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
-     "ok": true,
-     "val": "+26.7 %",
+     "ok": false,
+     "val": "-3.6 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.0 % + rachats nets 1.7 % + contraction +0.0 % (P/E 22.3 → 22.3 ; médiane n/d sur 0 exercices)",
+     "note": "g -5.3 % + dividende 0.0 % + rachats nets 1.7 % + contraction +0.0 % (P/E 22.3 → 22.3 ; médiane 77.2 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
-   "flags": [
-    "Croissance retenue sur une seule mesure : l'autre est indisponible."
-   ],
+   "flags": [],
    "manuels": [
     "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 198.3193842997879,
-    "g": 0.25,
-    "g_source": "revenus forward",
-    "vt_share": 0.7889759589888494,
-    "value_g_moins5": 163.49169718766805,
-    "mos": -0.24950091088065118,
+    "value": 54.03976024674175,
+    "g": -0.05311900656880142,
+    "g_source": "BPA historique",
+    "vt_share": 0.6807536926534882,
+    "value_g_moins5": 42.043310201330065,
+    "mos": -0.7954975960388202,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.3115123243417832,
      "BPA forward": 0.5411198716243963,
      "FCF": null,
-     "BPA historique": null
+     "BPA historique": -0.05311900656880142
     }
    },
    "rendement": {
-    "g": 0.25,
+    "g": -0.05311900656880142,
     "dy": 0.0,
     "bb": 0.016896642232568815,
-    "pe_fwd": 22.254824,
-    "pe_med": null,
-    "pe_med_n": 0.0,
-    "pe_sortie": 22.254824,
+    "pe_fwd": 22.27546,
+    "pe_med": 77.2042202331928,
+    "pe_med_n": 4.0,
+    "pe_sortie": 22.27546,
     "contraction": 0.0,
-    "base": 0.2668966422325688,
-    "total": 0.2668966422325688,
-    "prix_max": 656.9352772623415
+    "base": -0.036222364336232604,
+    "total": -0.036222364336232604,
+    "prix_max": null
    },
-   "prix_max": 644.765625,
+   "prix_max": null,
    "financiere": false,
    "cyclique": false,
    "sommet": 859.6875,
