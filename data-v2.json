@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:44:33+00:00",
+ "updated": "2026-12-11T18:55:58+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -148,15 +148,15 @@
   "AGX": {
    "ticker": "AGX",
    "name": "Argan, Inc.",
-   "price": 315.47,
+   "price": 304.3,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Engineering & Construction",
    "earn_date": "2027-03-25",
-   "journal": "2026-12-10 | AGX | NON | 315.47 USD | Échec structurel : Pas de cyclique au pic, rendement < 12 % même sans contraction du multiple | +1.5 %/an",
-   "date": "2026-12-10T13:47:19+00:00",
+   "journal": "2026-12-11 | AGX | NON | 304.30 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +3.6 %/an",
+   "date": "2026-12-11T18:55:58+00:00",
    "verdict": "NON",
-   "raison": "Échec structurel : Pas de cyclique au pic, rendement < 12 % même sans contraction du multiple",
+   "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
    "checks": [
     {
      "groupe": "Intouchables",
@@ -180,7 +180,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "4.36 Md$",
+     "val": "4.21 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -188,19 +188,19 @@
     {
      "groupe": "Intouchables",
      "label": "Dilution < 5 %/an",
-     "ok": null,
-     "val": "n/d",
+     "ok": true,
+     "val": "+1.2 %",
      "barre": "< +5 %/an",
-     "note": "Nombre d'actions au bilan sur les exercices disponibles (Yahoo). Émissions annoncées : à vérifier.",
+     "note": "actions au bilan 2023→2026 (Yahoo). Émissions annoncées : à vérifier.",
      "pourquoi": "Chaque action émise réduit ta part du gâteau."
     },
     {
      "groupe": "Intouchables",
      "label": "Pas de cyclique au pic",
-     "ok": false,
+     "ok": null,
      "val": "marge TTM 15.9 % = 100 % du max",
-     "barre": "< 90 % du max",
-     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM (pas 10 ans).",
+     "barre": "< 90 % du max (10 ans)",
+     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM. Au max sur cette courte période, mais la règle exige 10 ans : confirme avec l'historique InvestingPro.",
      "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
     },
     {
@@ -215,17 +215,17 @@
     {
      "groupe": "Croissance",
      "label": "Croissance retenue g ≥ +7 %/an",
-     "ok": null,
-     "val": "+0.5 %",
+     "ok": false,
+     "val": "+2.7 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique n/d (historique BPA indisponible) · Consensus +0.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique +58.9 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +2.7 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 60.8 % · DCF 606.84 (prix -48 % vs DCF)",
+     "val": "décote 62.2 % · DCF 657.47 (prix -54 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -234,52 +234,50 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": false,
-     "val": "+1.5 %",
+     "val": "+3.6 %",
      "barre": "≥ +12 %/an",
-     "note": "g +0.5 % + dividende 0.9 % + rachats nets 0.0 % + contraction +0.0 % (P/E 20.2 → 20.2 ; médiane n/d sur 0 exercices)",
+     "note": "g +2.7 % + dividende 0.9 % + rachats nets 0.0 % + contraction +0.0 % (P/E 19.5 → 19.5 ; médiane 19.6 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
-   "flags": [
-    "Croissance retenue sur une seule mesure : l'autre est indisponible."
-   ],
+   "flags": [],
    "manuels": [
     "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 606.8427723504572,
-    "g": 0.005235325437983551,
+    "value": 657.4660579156588,
+    "g": 0.02670154347756637,
     "g_source": "BPA forward",
-    "vt_share": 0.7091175736119332,
-    "value_g_moins5": 503.52494900848524,
-    "mos": 0.9236148361189878,
+    "vt_share": 0.7184351570333503,
+    "value_g_moins5": 545.4998380387982,
+    "mos": 1.1605851393876399,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.10738496824790644,
-     "BPA forward": 0.005235325437983551,
+     "revenus forward": 0.10738291013890966,
+     "BPA forward": 0.02670154347756637,
      "FCF": null,
-     "BPA historique": null
+     "BPA historique": 0.5888147474618948
     }
    },
    "rendement": {
-    "g": 0.005235325437983551,
-    "dy": 0.009300000000000001,
+    "g": 0.02670154347756637,
+    "dy": 0.009201445941505093,
     "bb": 0.0,
-    "pe_fwd": 20.193958,
-    "pe_med": null,
-    "pe_med_n": 0.0,
-    "pe_sortie": 20.193958,
+    "pe_fwd": 19.47894,
+    "pe_med": 19.631964207075857,
+    "pe_med_n": 4.0,
+    "pe_sortie": 19.47894,
     "contraction": 0.0,
-    "base": 0.014535325437983552,
-    "total": 0.014535325437983552,
+    "base": 0.03590298941907146,
+    "total": 0.03590298941907146,
     "prix_max": null
    },
    "prix_max": null,
    "financiere": false,
    "cyclique": true,
    "sommet": 805.75,
-   "decote": 0.6084765746199192
+   "decote": 0.6223394353087186
   },
   "EME": {
    "ticker": "EME",
