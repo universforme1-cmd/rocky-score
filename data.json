@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:43:12+00:00",
+ "updated": "2026-12-11T13:32:19+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -11188,6 +11188,162 @@
       "label": "Discipline du capital",
       "ok": false,
       "det": "Retour 0.0 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +77.0 %/an."
+     },
+     {
+      "label": "Ancre prix (comme le filtre principal)",
+      "ok": true,
+      "det": "Reprend le check 6 principal : décote >= 25 % ou >= 20 % sous le DCF."
+     }
+    ]
+   }
+  },
+  "BSX": {
+   "ticker": "BSX",
+   "name": "Boston Scientific Corporation",
+   "price": 42.72,
+   "currency": "USD",
+   "sector": "Healthcare",
+   "industry": "Medical Devices",
+   "score": 4,
+   "verdict": "NON",
+   "fails": [
+    "Croissance BPA forward (parcours)",
+    "Croissance revenus forward",
+    "Dette nette / EBITDA"
+   ],
+   "checks": [
+    {
+     "label": "Croissance BPA forward (parcours)",
+     "ok": false,
+     "val": "0y +4 % · +1y -1 %",
+     "barre": "plancher +10 % · parcours >= +20 %/an",
+     "margin": "Année la plus faible : -1 % (plancher +10 %) ; parcours composé : +1.1 %/an (barre +20 %/an). Moyenne du parcours : +1.2 % — à titre de référence seulement."
+    },
+    {
+     "label": "Croissance revenus forward",
+     "ok": false,
+     "val": "-0.5 %",
+     "barre": ">= +20 %/an",
+     "margin": "-20.5 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
+    },
+    {
+     "label": "P/E forward",
+     "ok": true,
+     "val": "13.65x",
+     "barre": "<= 20x",
+     "margin": "-32 % vs la barre de 20x."
+    },
+    {
+     "label": "FCF TTM",
+     "ok": true,
+     "val": "2.99 Md$",
+     "barre": "> 0",
+     "margin": "Source : 4 derniers trimestres, OCF - capex (Yahoo)."
+    },
+    {
+     "label": "Dette nette / EBITDA",
+     "ok": false,
+     "val": "2.04x",
+     "barre": "<= 2x",
+     "margin": "Dette nette 11.34 Md$ / EBITDA 5.57 Md$."
+    },
+    {
+     "label": "Ancre prix (décote ou DCF)",
+     "ok": true,
+     "val": "-57.7 %",
+     "barre": ">= 25 % ou >= 20 % sous le DCF",
+     "margin": "Décote -57.7 % (barre 25 % — passe) · marge sous le DCF -126.3 % (prix 42.72 vs valeur 18.88 USD — barre 20 % — échoue)."
+    },
+    {
+     "label": "Capitalisation",
+     "ok": true,
+     "val": "61.92 Md$",
+     "barre": ">= 2 Md$",
+     "margin": "31.0x le plancher."
+    }
+   ],
+   "flags": [
+    "Qualité du reporting : prospectus 424B2 déposé le 2026-11-23 — émission récente ; vérifier les titres annoncés non encore livrés (forward sale, ATM).",
+    "Bêta 0.56."
+   ],
+   "dcf": {
+    "value": 18.87584917235643,
+    "mos": -0.5581495980253646,
+    "implied": 0.15385480697386844,
+    "implied_note": null,
+    "note": "Hypothèses : FCF 2.99 Md$ en base, croissance prudente (min. des mesures) 0.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
+   },
+   "rdca": {
+    "anchor": 107.41000366210938,
+    "buy": [
+     42.964001464843754,
+     52.63090179443359
+    ],
+    "sm": [
+     36.51940124511719,
+     42.964001464843754
+    ],
+    "add_hi": 79.48340270996094,
+    "zone": "Smart Money Zone ★ (zone gold)",
+    "mult": "3X DCA"
+   },
+   "qualite": [
+    {
+     "label": "ROE",
+     "val": 0.14116,
+     "seuil": 0.15,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": false
+    },
+    {
+     "label": "ROIC",
+     "val": 0.09461579087915023,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": false
+    },
+    {
+     "label": "ROIIC",
+     "val": 0.28353890675241156,
+     "seuil": 0.1,
+     "lo": -0.1,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROCE",
+     "val": 0.11079132421446163,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    }
+   ],
+   "date": "2026-12-11T13:32:19+00:00",
+   "compounders": {
+    "verdict": "NON",
+    "rows": [
+     {
+      "label": "Rendement espéré >= 12 %/an",
+      "ok": false,
+      "det": "Croissance +1.1 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 0.0 % = +1.1 %/an (barre 12 % ; croissance brute +1.1 %/an, plancher +7 %)."
+     },
+     {
+      "label": "ROIC soutenu >= 15 %",
+      "ok": false,
+      "det": "ROIC 6.6 % (moyenne sur 4 exercice(s)) — barre 15 %."
+     },
+     {
+      "label": "Intouchables (FCF, levier, cap)",
+      "ok": false,
+      "det": "FCF > 0, levier <= 2x, cap >= 2 Md$ : au moins un intouchable échoue."
+     },
+     {
+      "label": "Discipline du capital",
+      "ok": false,
+      "det": "Retour 0.0 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +55.0 %/an."
      },
      {
       "label": "Ancre prix (comme le filtre principal)",
