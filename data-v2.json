@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:20:51+00:00",
+ "updated": "2026-12-11T14:55:17+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO"
@@ -5676,6 +5676,140 @@
    "cyclique": false,
    "sommet": 107.41000366210938,
    "decote": 0.602271682864953
+  },
+  "IESC": {
+   "ticker": "IESC",
+   "name": "IES Holdings, Inc.",
+   "price": 174.71,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Engineering & Construction",
+   "earn_date": "2027-01-29",
+   "journal": "2026-12-11 | IESC | NON | 174.71 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +5.5 %/an",
+   "date": "2026-12-11T14:55:17+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "201 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "6.97 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+1.6 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2023→2026 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": null,
+     "val": "marge TTM 13.5 % = 100 % du max",
+     "barre": "< 90 % du max (10 ans)",
+     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM. Au max sur cette courte période, mais la règle exige 10 ans : confirme avec l'historique InvestingPro.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "35.4 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "+5.5 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +76.6 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +5.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 57.2 % · DCF 90.95 (prix +92 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "+5.5 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +5.5 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 11.8 → 11.8 ; médiane 22.6 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 90.95105018472451,
+    "g": 0.05548488306018862,
+    "g_source": "BPA forward",
+    "vt_share": 0.7300852660091525,
+    "value_g_moins5": 75.03392921631246,
+    "mos": -0.4794170328846402,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.10757613358386209,
+     "BPA forward": 0.05548488306018862,
+     "FCF": 0.1392404909006928,
+     "BPA historique": 0.766187360538936
+    }
+   },
+   "rendement": {
+    "g": 0.05548488306018862,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 11.844747,
+    "pe_med": 22.581869475519767,
+    "pe_med_n": 4.0,
+    "pe_sortie": 11.844747,
+    "contraction": 0.0,
+    "base": 0.05548488306018862,
+    "total": 0.05548488306018862,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": true,
+   "sommet": 408.255,
+   "decote": 0.5720566802611113
   }
  }
 }
