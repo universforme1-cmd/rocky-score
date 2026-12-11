@@ -41,7 +41,12 @@ la confrontation des deux, puis la valeur.
   d'exploitation négatif (il faudrait normaliser la marge), entreprise
   financière (le FCFF ne s'applique pas — Damodaran évalue les financières
   par les flux aux actionnaires), capital investi négatif ou devises
-  différentes entre le cours et les états financiers.
+  différentes entre le cours et les états financiers. Exception : quand les
+  capitaux propres sont positifs mais que le capital investi sort négatif
+  parce que le cash comptable inclut le float (fonds marchands des
+  processeurs de paiement), le capital investi est reconstruit avec le cash
+  net des dettes fournisseurs (plancher 0) — et le même cash d'exploitation
+  sert au passage à la valeur des fonds propres.
 
 Tous les pourcentages des fiches JSON sont en unités de % (9,2 = 9,2 %).
 """
@@ -184,14 +189,16 @@ def donnees(ticker):
 
     # Compte de résultat — 12 mois (trimestriel, repli annuel)
     inc = t.quarterly_income_stmt
-    revenus = somme_ttm(ligne(inc, ["Total Revenue"]))
+    # « Operating Revenue » : libellé Yahoo pour certains émetteurs étrangers
+    # (ex. DLO), qui n'ont pas de ligne « Total Revenue ».
+    revenus = somme_ttm(ligne(inc, ["Total Revenue", "Operating Revenue"]))
     ebit = somme_ttm(ligne(inc, ["Operating Income"]))
     impots = somme_ttm(ligne(inc, ["Tax Provision"]))
     avant_impot = somme_ttm(ligne(inc, ["Pretax Income"]))
     interets = somme_ttm(ligne(inc, ["Interest Expense"]))
     if revenus is None or ebit is None:
         inc = t.income_stmt
-        revenus = dernier(ligne(inc, ["Total Revenue"]))
+        revenus = dernier(ligne(inc, ["Total Revenue", "Operating Revenue"]))
         ebit = dernier(ligne(inc, ["Operating Income"]))
         impots = dernier(ligne(inc, ["Tax Provision"]))
         avant_impot = dernier(ligne(inc, ["Pretax Income"]))
@@ -217,6 +224,11 @@ def donnees(ticker):
                               "Cash And Cash Equivalents"]))
     fonds = dernier(ligne(bs, ["Stockholders Equity",
                                "Total Equity Gross Minority Interest"]))
+    # Dettes fournisseurs : proxy du float pour les entreprises à fonds
+    # marchands (processeurs de paiement). Optionnel : son absence n'empêche
+    # pas l'évaluation, elle empêche seulement la reconstruction du float.
+    fournisseurs = dernier(ligne(bs, ["Payables And Accrued Expenses",
+                                      "Payables"]))
     if dette is None or cash is None or fonds is None:
         return None
 
@@ -261,6 +273,7 @@ def donnees(ticker):
         "devise": info.get("currency"), "devise_fin": info.get("financialCurrency"),
         "revenus": float(revenus), "ebit": float(ebit),
         "dette": float(dette), "cash": float(cash), "fonds_propres": float(fonds),
+        "fournisseurs": float(fournisseurs) if fournisseurs is not None else None,
         "interets": abs(float(interets)) if interets else None,
         "taux_impot": taux_impot, "croissance_1_5": g1,
         "beta_yahoo": _f(info.get("beta")),
@@ -313,12 +326,34 @@ def evaluer(d):
     if d["ebit"] <= 0:
         return None, ("Résultat d'exploitation (12 mois) négatif ou nul : la méthode "
                       "exige une marge normalisée avant de projeter — valeur non calculée.")
-    ic = d["fonds_propres"] + d["dette"] - d["cash"]
+    # Cash d'exploitation : par défaut tout le cash comptable. Si le capital
+    # investi sort négatif alors que les capitaux propres sont positifs, ce
+    # n'est pas un problème de rachats : c'est le float (le cash comptable
+    # inclut les fonds marchands, adossés aux dettes fournisseurs — ex. DLO :
+    # capitaux propres +577 M$, dette +167 M$, cash 1 034 M$ dont le float).
+    # On reconstruit alors le capital investi avec le cash net du float
+    # (cash − dettes fournisseurs, plancher 0) et on utilise ce même cash
+    # d'exploitation pour le passage à la valeur des fonds propres.
+    cash_expl = d["cash"]
+    reconstruit = False
+    ic = d["fonds_propres"] + d["dette"] - cash_expl
+    if ic <= 0 and d["fonds_propres"] > 0:
+        fournisseurs = d.get("fournisseurs")
+        if fournisseurs is not None:
+            cash_expl = max(0.0, d["cash"] - fournisseurs)
+            ic = d["fonds_propres"] + d["dette"] - cash_expl
+            reconstruit = ic > 0
     if ic <= 0:
-        return None, ("Capital investi comptable négatif ou nul (capitaux propres "
-                      "comptables négatifs, effet des rachats massifs) : la méthode "
-                      "exige un capital investi reconstruit — valeur non calculée.")
+        if d["fonds_propres"] <= 0:
+            return None, ("Capital investi comptable négatif ou nul (capitaux propres "
+                          "comptables négatifs, effet des rachats massifs) : la méthode "
+                          "exige un capital investi reconstruit — valeur non calculée.")
+        return None, ("Capital investi comptable négatif ou nul malgré la "
+                      "reconstruction du float (cash net des dettes fournisseurs) : "
+                      "valeur non calculée.")
     d["capital_investi"] = ic
+    d["cash_exploitation"] = cash_expl
+    d["capital_investi_reconstruit"] = reconstruit
 
     rf = taux_sans_risque() / 100.0
     erp = PRIME_RISQUE / 100.0
@@ -371,7 +406,7 @@ def evaluer(d):
     resultats, details = {}, {}
     for nom_s, p in scen.items():
         r = projeter(d, wacc, p["g1"], p["marge"], p["g_term"], p["roc_stable"], s2c)
-        valeur_eq = r["va_operations"] + d["cash"] - d["dette"]
+        valeur_eq = r["va_operations"] + d["cash_exploitation"] - d["dette"]
         resultats[nom_s] = valeur_eq / d["actions"]
         details[nom_s] = r
     ponderee = sum(resultats[s] * PROBAS[s] / 100.0 for s in PROBAS)
@@ -385,7 +420,7 @@ def evaluer(d):
             for dg in (-0.005, 0.0, 0.005):
                 gt = min(max(g_term_base + dg, 0.0), wacc + dw - 0.005)
                 r = projeter(d, wacc + dw, g1, marge0, gt, roc_stable_central, s2c)
-                rang.append((r["va_operations"] + d["cash"] - d["dette"]) / d["actions"])
+                rang.append((r["va_operations"] + d["cash_exploitation"] - d["dette"]) / d["actions"])
             grille.append(rang)
         return {"wacc": [round((wacc + dw) * 100, 2) for dw in (-0.01, 0.0, 0.01)],
                 "g": [round((g_term_base + dg) * 100, 2) for dg in (-0.005, 0.0, 0.005)],
@@ -403,7 +438,8 @@ def evaluer(d):
             "cout_fonds_propres": ke * 100, "cout_dette_apres_impot": kd * 100,
             "wacc": wacc * 100, "taux_impot": t * 100,
             "roc_actuel": roc0 * 100, "roc_stable": roc_stable_central * 100,
-            "ventes_sur_capital": s2c, "dette_nette": d["dette"] - d["cash"],
+            "ventes_sur_capital": s2c, "dette_nette": d["dette"] - d["cash_exploitation"],
+            "capital_investi": ic, "cash_exploitation": d["cash_exploitation"],
         },
         "controles": {
             "revenu_an10": details["Centrale"]["revenu_an10"],
@@ -553,6 +589,8 @@ def fiche_dict(ticker):
         "controles": {k: _num(v) for k, v in res["controles"].items()},
         "sensibilite": res["sensibilite"],
     })
+    if d.get("capital_investi_reconstruit"):
+        fiche["capital_investi_reconstruit"] = True
     return fiche
 
 
