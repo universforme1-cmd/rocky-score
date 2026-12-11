@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T18:56:26+00:00",
+ "updated": "2026-12-11T19:05:10+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -148,13 +148,13 @@
   "AGX": {
    "ticker": "AGX",
    "name": "Argan, Inc.",
-   "price": 304.3,
+   "price": 306.01,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Engineering & Construction",
    "earn_date": "2027-03-25",
-   "journal": "2026-12-11 | AGX | NON | 304.30 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +3.6 %/an",
-   "date": "2026-12-11T18:56:26+00:00",
+   "journal": "2026-12-11 | AGX | NON | 306.01 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +3.6 %/an",
+   "date": "2026-12-11T19:05:10+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
    "checks": [
@@ -180,7 +180,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "4.21 Md$",
+     "val": "4.23 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -225,7 +225,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 62.2 % · DCF 657.47 (prix -54 % vs DCF)",
+     "val": "décote 62.0 % · DCF 657.47 (prix -53 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -236,7 +236,7 @@
      "ok": false,
      "val": "+3.6 %",
      "barre": "≥ +12 %/an",
-     "note": "g +2.7 % + dividende 0.9 % + rachats nets 0.0 % + contraction +0.0 % (P/E 19.5 → 19.5 ; médiane 19.6 sur 4 exercices)",
+     "note": "g +2.7 % + dividende 0.9 % + rachats nets 0.0 % + contraction +0.0 % (P/E 19.6 → 19.6 ; médiane 19.6 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -251,7 +251,7 @@
     "g_source": "BPA forward",
     "vt_share": 0.7184351570333503,
     "value_g_moins5": 545.4998380387982,
-    "mos": 1.1605851393876399,
+    "mos": 1.1485116758134009,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.10738291013890966,
@@ -262,22 +262,22 @@
    },
    "rendement": {
     "g": 0.02670154347756637,
-    "dy": 0.009201445941505093,
+    "dy": 0.009150027776870037,
     "bb": 0.0,
-    "pe_fwd": 19.47894,
-    "pe_med": 19.631966204859992,
+    "pe_fwd": 19.588402,
+    "pe_med": 19.631965424277062,
     "pe_med_n": 4.0,
-    "pe_sortie": 19.47894,
+    "pe_sortie": 19.588402,
     "contraction": 0.0,
-    "base": 0.03590298941907146,
-    "total": 0.03590298941907146,
+    "base": 0.03585157125443641,
+    "total": 0.03585157125443641,
     "prix_max": null
    },
    "prix_max": null,
    "financiere": false,
    "cyclique": true,
    "sommet": 805.75,
-   "decote": 0.6223394353087186
+   "decote": 0.6202171889543904
   },
   "EME": {
    "ticker": "EME",
