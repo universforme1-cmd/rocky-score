@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:57:29+00:00",
+ "updated": "2026-12-11T17:03:07+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -4239,6 +4239,90 @@
    "ticker": "YETI",
    "erreur": "données introuvables ou incomplètes (ticker inconnu ou source indisponible)",
    "date": "2026-12-11T14:03:50+00:00"
+  },
+  "SGHC": {
+   "ticker": "SGHC",
+   "nom": "Super Group (SGHC) Limited",
+   "secteur": "Consumer Cyclical",
+   "prix": 11.135,
+   "capi": 5658807296.0,
+   "actions": 508200000.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-11T17:03:06+00:00",
+   "valeur": 18.020140810588586,
+   "valeur_ponderee": 17.460279103843195,
+   "ecart": 61.83332564516017,
+   "ecart_pondere": 56.80538036680014,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": 11.393685493457776,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": 18.020140810588586,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 22.407149300737828,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 2485000000.0,
+    "marge_actuelle": 22.736418511066397,
+    "croissance_1_5": 9.3,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 4.870999813079834,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 0.94,
+    "beta": 0.9495857342672178,
+    "cout_fonds_propres": 9.144135617282314,
+    "cout_dette_apres_impot": 4.04757154312809,
+    "wacc": 9.07484062840214,
+    "taux_impot": 26.017699115044245,
+    "roc_actuel": 100.96618357487924,
+    "roc_stable": 30.0,
+    "ventes_sur_capital": 3.5,
+    "dette_nette": -540000000.0,
+    "capital_investi": 414000000.0,
+    "cash_exploitation": 618000000.0
+   },
+   "controles": {
+    "revenu_an10": 4995233725.694166,
+    "multiple_revenu_10ans": 2.0101544167783363,
+    "roc_an10": 74.27841131634861,
+    "part_valeur_terminale": 58.45365913263382
+   },
+   "sensibilite": {
+    "wacc": [
+     8.07,
+     9.07,
+     10.07
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      20.22,
+      21.29,
+      22.57
+     ],
+     [
+      17.3,
+      18.02,
+      18.85
+     ],
+     [
+      15.12,
+      15.62,
+      16.19
+     ]
+    ]
+   }
   }
  },
  "aliases": {
