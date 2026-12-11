@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:49:14+00:00",
+ "updated": "2026-12-11T17:01:30+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -11499,6 +11499,160 @@
       "label": "Discipline du capital",
       "ok": true,
       "det": "Retour 0.0 %/an (dividende + rachats nets) ; croissance FCF +51.5 %/an — branche réinvestissement OK."
+     },
+     {
+      "label": "Ancre prix (comme le filtre principal)",
+      "ok": true,
+      "det": "Reprend le check 6 principal : décote >= 25 % ou >= 20 % sous le DCF."
+     }
+    ]
+   }
+  },
+  "SGHC": {
+   "ticker": "SGHC",
+   "name": "Super Group (SGHC) Limited",
+   "price": 11.12,
+   "currency": "USD",
+   "sector": "Consumer Cyclical",
+   "industry": "Gambling",
+   "score": 6,
+   "verdict": "PAS ENCORE",
+   "fails": [
+    "Croissance revenus forward"
+   ],
+   "checks": [
+    {
+     "label": "Croissance BPA forward (parcours)",
+     "ok": true,
+     "val": "0y +87 % · +1y +11 %",
+     "barre": "plancher +10 % · parcours >= +20 %/an",
+     "margin": "Année la plus faible : +11 % (plancher +10 %) ; parcours composé : +44.1 %/an (barre +20 %/an). Moyenne du parcours : +48.9 % — à titre de référence seulement."
+    },
+    {
+     "label": "Croissance revenus forward",
+     "ok": false,
+     "val": "+9.3 %",
+     "barre": ">= +20 %/an",
+     "margin": "-10.7 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
+    },
+    {
+     "label": "P/E forward",
+     "ok": true,
+     "val": "12.51x",
+     "barre": "<= 20x",
+     "margin": "-37 % vs la barre de 20x."
+    },
+    {
+     "label": "FCF TTM",
+     "ok": true,
+     "val": "113 M$",
+     "barre": "> 0",
+     "margin": "Source : 4 derniers trimestres, OCF - capex (Yahoo)."
+    },
+    {
+     "label": "Dette nette / EBITDA",
+     "ok": true,
+     "val": "Cash net 540 M$",
+     "barre": "<= 2x",
+     "margin": "Aucune dette nette."
+    },
+    {
+     "label": "Ancre prix (décote ou DCF)",
+     "ok": true,
+     "val": "-29.9 %",
+     "barre": ">= 25 % ou >= 20 % sous le DCF",
+     "margin": "Décote -29.9 % (barre 25 % — passe) · marge sous le DCF -109.0 % (prix 11.12 vs valeur 5.32 USD — barre 20 % — échoue)."
+    },
+    {
+     "label": "Capitalisation",
+     "ok": true,
+     "val": "5.65 Md$",
+     "barre": ">= 2 Md$",
+     "margin": "2.8x le plancher."
+    }
+   ],
+   "flags": [
+    "Qualité du reporting : résultats publiés le 2026-11-03 sans 10-Q/10-K déposé depuis (38 jours) — dépôt périodique en retard.",
+    "Bêta 1.09."
+   ],
+   "dcf": {
+    "value": 5.321459327485024,
+    "mos": -0.5214514993268863,
+    "implied": 0.3180612965749129,
+    "implied_note": null,
+    "note": "Hypothèses : FCF 113 M$ en base, croissance prudente (min. des mesures) 9.3 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
+   },
+   "rdca": {
+    "anchor": 15.86,
+    "buy": [
+     6.344,
+     7.7714
+    ],
+    "sm": [
+     5.3924,
+     6.344
+    ],
+    "add_hi": 11.7364,
+    "zone": "Add Zone",
+    "mult": "1X DCA"
+   },
+   "qualite": [
+    {
+     "label": "ROE",
+     "val": 0.49175,
+     "seuil": 0.15,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIC",
+     "val": 0.6063908355795148,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIIC",
+     "val": 0.41097990092034387,
+     "seuil": 0.1,
+     "lo": -0.1,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROCE",
+     "val": 0.9892183288409704,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    }
+   ],
+   "date": "2026-12-11T17:01:30+00:00",
+   "compounders": {
+    "verdict": "PASSE",
+    "rows": [
+     {
+      "label": "Rendement espéré >= 12 %/an",
+      "ok": true,
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 5.4 % + rachats nets 0.0 % - contraction 0.0 % = +30.4 %/an (barre 12 % ; croissance brute +44.1 %/an, plancher +7 %)."
+     },
+     {
+      "label": "ROIC soutenu >= 15 %",
+      "ok": true,
+      "det": "ROIC 44.6 % (moyenne sur 4 exercice(s)) — barre 15 %."
+     },
+     {
+      "label": "Intouchables (FCF, levier, cap)",
+      "ok": true,
+      "det": "FCF > 0, levier <= 2x, cap >= 2 Md$ : respectés."
+     },
+     {
+      "label": "Discipline du capital",
+      "ok": true,
+      "det": "Retour 5.4 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +17.3 %/an — branche réinvestissement OK."
      },
      {
       "label": "Ancre prix (comme le filtre principal)",
