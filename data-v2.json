@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:39:47+00:00",
+ "updated": "2026-12-11T16:05:40+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO"
@@ -1168,13 +1168,13 @@
   "CAT": {
    "ticker": "CAT",
    "name": "Caterpillar Inc.",
-   "price": 530.2,
+   "price": 531.65,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Farm & Heavy Construction Machinery",
    "earn_date": "2027-02-02",
-   "journal": "2026-12-11 | CAT | NON | 530.20 USD | Échec structurel : Dette nette / EBITDA ≤ 2× | +17.0 %/an",
-   "date": "2026-12-11T11:57:54+00:00",
+   "journal": "2026-12-11 | CAT | NON | 531.65 USD | Échec structurel : Dette nette / EBITDA ≤ 2× | +17.0 %/an",
+   "date": "2026-12-11T16:05:40+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Dette nette / EBITDA ≤ 2×",
    "checks": [
@@ -1200,7 +1200,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "242.62 Md$",
+     "val": "243.28 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -1236,16 +1236,16 @@
      "groupe": "Croissance",
      "label": "Croissance retenue g ≥ +7 %/an",
      "ok": true,
-     "val": "+12.4 %",
+     "val": "+12.3 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +13.7 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +12.4 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique +13.7 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +12.3 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 50.6 % · DCF 355.94 (prix +49 % vs DCF)",
+     "val": "décote 50.5 % · DCF 354.99 (prix +50 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -1256,7 +1256,7 @@
      "ok": true,
      "val": "+17.0 %",
      "barre": "≥ +12 %/an",
-     "note": "g +12.4 % + dividende 1.2 % + rachats nets 3.4 % + contraction +0.0 % (P/E 16.5 → 16.5 ; médiane 16.5 sur 4 exercices)",
+     "note": "g +12.3 % + dividende 1.2 % + rachats nets 3.4 % + contraction -0.0 % (P/E 16.5 → 16.5 ; médiane 16.5 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -1266,38 +1266,38 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 355.9431707073629,
-    "g": 0.1143697822663079,
+    "value": 354.99320509800935,
+    "g": 0.11383473177201853,
     "g_source": "revenus forward",
-    "vt_share": 0.7512275871857388,
-    "value_g_moins5": 274.30445561610213,
-    "mos": -0.32866244679863654,
+    "vt_share": 0.7510503277320301,
+    "value_g_moins5": 273.5054452398006,
+    "mos": -0.33228024998023253,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.1143697822663079,
-     "BPA forward": 0.12354947478604328,
+     "revenus forward": 0.11383473177201853,
+     "BPA forward": 0.12321478799408747,
      "FCF": 0.12987626741358516,
      "BPA historique": 0.137128756490271
     }
    },
    "rendement": {
-    "g": 0.12354947478604328,
-    "dy": 0.012297246322142586,
+    "g": 0.12321478799408747,
+    "dy": 0.012263707326248471,
     "bb": 0.034111607881085915,
-    "pe_fwd": 16.493492,
-    "pe_med": 16.53649405986775,
+    "pe_fwd": 16.53868,
+    "pe_med": 16.536495323147175,
     "pe_med_n": 4.0,
-    "pe_sortie": 16.493492,
-    "contraction": 0.0,
-    "base": 0.16995832898927177,
-    "total": 0.16995832898927177,
-    "prix_max": 686.8426800253911
+    "pe_sortie": 16.536495323147175,
+    "contraction": -2.642039504874294e-05,
+    "base": 0.16959010320142187,
+    "total": 0.16956368280637313,
+    "prix_max": 685.509844552226
    },
-   "prix_max": 686.8426800253911,
+   "prix_max": 685.509844552226,
    "financiere": false,
    "cyclique": true,
    "sommet": 1073.46,
-   "decote": 0.5060831330464106
+   "decote": 0.5047323607772995
   },
   "CRDO": {
    "ticker": "CRDO",
