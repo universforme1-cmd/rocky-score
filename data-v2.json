@@ -1,8 +1,12 @@
 {
- "updated": "2026-12-11T16:54:30+00:00",
+ "updated": "2026-12-11T18:44:33+00:00",
  "aliases": {
   "NAPCO": "NSSC",
-  "CREDO": "CRDO"
+  "CREDO": "CRDO",
+  "FGT": "FGTXX",
+  "FORTINET": "FTNT",
+  "NVIDIA": "NVDA",
+  "ORACLE": "ORCL"
  },
  "fiches": {
   "NSSC": {
@@ -3684,13 +3688,13 @@
   "NVDA": {
    "ticker": "NVDA",
    "name": "NVIDIA Corporation",
-   "price": 125.57,
+   "price": 128.15,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductors",
    "earn_date": "2027-02-24",
-   "journal": "2026-12-11 | NVDA | À VÉRIFIER | 125.57 USD | Données manquantes : Pas de cyclique au pic | +26.3 %/an",
-   "date": "2026-12-11T11:57:44+00:00",
+   "journal": "2026-12-11 | NVDA | À VÉRIFIER | 128.15 USD | Données manquantes : Pas de cyclique au pic | +26.3 %/an",
+   "date": "2026-12-11T18:43:11+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -3716,7 +3720,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "3 013.68 Md$",
+     "val": "3 075.60 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -3761,7 +3765,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 48.4 % · DCF 189.47 (prix -34 % vs DCF)",
+     "val": "décote 47.3 % · DCF 189.47 (prix -32 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -3772,7 +3776,7 @@
      "ok": true,
      "val": "+26.3 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.8 % + rachats nets 0.5 % + contraction +0.0 % (P/E 7.5 → 7.5 ; médiane 45.4 sur 4 exercices)",
+     "note": "g +25.0 % + dividende 0.8 % + rachats nets 0.5 % + contraction +0.0 % (P/E 7.7 → 7.7 ; médiane 45.4 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -3787,10 +3791,10 @@
     "g_source": "BPA forward",
     "vt_share": 0.7889759589888494,
     "value_g_moins5": 157.37958627892976,
-    "mos": 0.5089072584660945,
+    "mos": 0.4785289461224149,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.7166729799756035,
+     "revenus forward": 0.7166715402784982,
      "BPA forward": 0.3374338575452136,
      "FCF": 1.9390518269164572,
      "BPA historique": 2.032681479023197
@@ -3798,22 +3802,22 @@
    },
    "rendement": {
     "g": 0.25,
-    "dy": 0.007963685593692761,
+    "dy": 0.007803355442840421,
     "bb": 0.0048538260437490655,
-    "pe_fwd": 7.5403514,
-    "pe_med": 45.43501468079329,
+    "pe_fwd": 7.695277,
+    "pe_med": 45.43501596197255,
     "pe_med_n": 4.0,
-    "pe_sortie": 7.5403514,
+    "pe_sortie": 7.695277,
     "contraction": 0.0,
-    "base": 0.2628175116374418,
-    "total": 0.2628175116374418,
-    "prix_max": 899.638155940862
+    "base": 0.2626571814865895,
+    "total": 0.2626571814865895,
+    "prix_max": 898.797363975084
    },
    "prix_max": 182.5275,
    "financiere": false,
    "cyclique": true,
    "sommet": 243.37,
-   "decote": 0.48403665201134083
+   "decote": 0.47343550971771375
   },
   "INTU": {
    "ticker": "INTU",
@@ -5541,7 +5545,7 @@
   "TOI.TO": {
    "ticker": "TOI.TO",
    "erreur": "'currentTradingPeriod'",
-   "date": "2026-12-11T11:58:31+00:00"
+   "date": "2026-12-11T18:44:29+00:00"
   },
   "BSX": {
    "ticker": "BSX",
@@ -5950,13 +5954,13 @@
   "SGHC": {
    "ticker": "SGHC",
    "name": "Super Group (SGHC) Limited",
-   "price": 11.12,
+   "price": 11.22,
    "currency": "USD",
    "sector": "Consumer Cyclical",
    "industry": "Gambling",
    "earn_date": "2027-02-23",
-   "journal": "2026-12-11 | SGHC | NON | 11.12 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +8.6 %/an",
-   "date": "2026-12-11T16:54:30+00:00",
+   "journal": "2026-12-11 | SGHC | NON | 11.22 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +8.5 %/an",
+   "date": "2026-12-11T18:43:40+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
    "checks": [
@@ -5982,7 +5986,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "5.65 Md$",
+     "val": "5.70 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -6020,14 +6024,14 @@
      "ok": false,
      "val": "+3.2 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +3.2 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +3.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "note": "Historique +3.2 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +4.8 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 29.9 % · DCF 4.36 (prix +155 % vs DCF)",
+     "val": "décote 29.3 % · DCF 4.36 (prix +158 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -6036,9 +6040,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": false,
-     "val": "+8.6 %",
+     "val": "+8.5 %",
      "barre": "≥ +12 %/an",
-     "note": "g +3.2 % + dividende 5.4 % + rachats nets 0.0 % + contraction +0.0 % (P/E 12.5 → 12.5 ; médiane 24.8 sur 3 exercices)",
+     "note": "g +3.2 % + dividende 5.3 % + rachats nets 0.0 % + contraction +0.0 % (P/E 12.6 → 12.6 ; médiane 24.8 sur 3 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -6053,33 +6057,4456 @@
     "g_source": "BPA historique",
     "vt_share": 0.7204626312085226,
     "value_g_moins5": 3.713638641049833,
-    "mos": -0.6082682633169165,
+    "mos": -0.6117596335190831,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.09295294800444709,
-     "BPA forward": 0.03483890836451464,
+     "BPA forward": 0.04753679330767824,
      "FCF": 0.1728456463767718,
      "BPA historique": 0.031548072913644365
     }
    },
    "rendement": {
     "g": 0.031548072913644365,
-    "dy": 0.053956834532374105,
+    "dy": 0.053475935828877,
     "bb": 0.0,
-    "pe_fwd": 12.510688,
-    "pe_med": 24.774083516004396,
+    "pe_fwd": 12.623195,
+    "pe_med": 24.774085467577862,
     "pe_med_n": 3.0,
-    "pe_sortie": 12.510688,
+    "pe_sortie": 12.623195,
     "contraction": 0.0,
-    "base": 0.08550490744601846,
-    "total": 0.08550490744601846,
+    "base": 0.08502400874252136,
+    "total": 0.08502400874252136,
     "prix_max": null
    },
    "prix_max": null,
    "financiere": false,
    "cyclique": false,
    "sommet": 15.86,
-   "decote": 0.2988650693568726
+   "decote": 0.2925598991172761
+  },
+  "AAOI": {
+   "ticker": "AAOI",
+   "name": "Applied Optoelectronics, Inc.",
+   "price": 35.14,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Communication Equipment",
+   "earn_date": "2027-02-25",
+   "journal": "2026-12-11 | AAOI | NON | 35.14 USD | Échec structurel : FCF TTM > 0, Dilution < 5 %/an, ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +3.8 %/an",
+   "date": "2026-12-11T18:42:33+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : FCF TTM > 0, Dilution < 5 %/an, ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": false,
+     "val": "-884 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "3.19 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": false,
+     "val": "+37.9 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Communication Equipment) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "-18.4 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "+3.8 % (une seule mesure, déjà sous la barre)",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans) : base négative, non significatif) · Consensus +3.8 % (parcours consensus disponible (Yahoo)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 85.0 % · DCF n/d",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "+3.8 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +3.8 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 10.5 → 10.5 ; médiane n/d sur 0 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [
+    "Croissance retenue sur une seule mesure : l'autre est indisponible."
+   ],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": null,
+   "rendement": {
+    "g": 0.038345000000000073,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 10.458333,
+    "pe_med": null,
+    "pe_med_n": 0.0,
+    "pe_sortie": 10.458333,
+    "contraction": 0.0,
+    "base": 0.038345000000000073,
+    "total": 0.038345000000000073,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 233.67,
+   "decote": 0.8496169812128215
+  },
+  "ADYEN.AS": {
+   "ticker": "ADYEN.AS",
+   "name": "Adyen N.V.",
+   "price": 809.6,
+   "currency": "EUR",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "earn_date": "2027-02-11",
+   "journal": "2026-12-11 | ADYEN.AS | NON | 809.60 EUR | Échec structurel : FCF TTM > 0 | +12.2 %/an",
+   "date": "2026-12-11T18:42:35+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : FCF TTM > 0",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": false,
+     "val": "-536 M$",
+     "barre": "> 0",
+     "note": "Yahoo (info)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "25.56 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+0.6 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Software - Infrastructure) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 0 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+12.2 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +22.8 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +12.2 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 70.4 % · DCF n/d",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+12.2 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +12.2 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 18.1 → 18.1 ; médiane 50.4 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": null,
+   "rendement": {
+    "g": 0.12239342653759122,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 18.062353,
+    "pe_med": 50.37359730624144,
+    "pe_med_n": 4.0,
+    "pe_sortie": 18.062353,
+    "contraction": 0.0,
+    "base": 0.12239342653759122,
+    "total": 0.12239342653759122,
+    "prix_max": 1134.0695032766164
+   },
+   "prix_max": 1134.0695032766164,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 2734.5,
+   "decote": 0.7039312488571952
+  },
+  "AXON": {
+   "ticker": "AXON",
+   "name": "Axon Enterprise, Inc.",
+   "price": 399.44,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Aerospace & Defense",
+   "earn_date": "2027-02-24",
+   "journal": "2026-12-11 | AXON | NON | 399.44 USD | Échec structurel : Dette nette / EBITDA ≤ 2×, ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | -19.0 %/an",
+   "date": "2026-12-11T18:42:37+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Dette nette / EBITDA ≤ 2×, ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "81 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": false,
+     "val": "7.59×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "32.53 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+3.9 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Aerospace & Defense) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "7.1 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "-8.9 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique -8.9 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +75.8 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 51.8 % · DCF -12.44 (prix -3310 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "-19.0 %",
+     "barre": "≥ +12 %/an",
+     "note": "g -8.9 % + dividende 0.0 % + rachats nets 0.0 % + contraction -10.1 % (P/E 42.5 → 25.0 ; médiane 115.7 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": -12.443099190277707,
+    "g": -0.2522192343291907,
+    "g_source": "FCF",
+    "vt_share": 0.5406723222933201,
+    "value_g_moins5": -13.320502682599193,
+    "mos": -1.0311513598795257,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.27078664704188915,
+     "BPA forward": 0.7577124281669203,
+     "FCF": -0.2522192343291907,
+     "BPA historique": -0.08902632008774147
+    }
+   },
+   "rendement": {
+    "g": -0.08902632008774147,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 42.52538,
+    "pe_med": 115.71899338408431,
+    "pe_med_n": 4.0,
+    "pe_sortie": 25.0,
+    "contraction": -0.1007957288042961,
+    "base": -0.08902632008774147,
+    "total": -0.18982204889203758,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 827.9400024414062,
+   "decote": 0.5175495823101401
+  },
+  "BABA": {
+   "ticker": "BABA",
+   "name": "Alibaba Group Holding Limited",
+   "price": 87.62,
+   "currency": "USD",
+   "sector": "Consumer Cyclical",
+   "industry": "Internet Retail",
+   "earn_date": "2027-02-17",
+   "journal": "2026-12-11 | BABA | NON | 87.62 USD | Échec structurel : FCF TTM > 0, ROIC moyen ≥ 15 % | +21.8 %/an",
+   "date": "2026-12-11T18:42:39+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : FCF TTM > 0, ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": false,
+     "val": "-42.86 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "218.13 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-3.3 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2023→2026 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Internet Retail) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "9.7 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+17.3 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +17.3 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +198.9 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 69.4 % · DCF n/d",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+21.8 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +17.3 % + dividende 1.2 % + rachats nets 3.3 % + contraction +0.0 % (P/E 9.6 → 9.6 ; médiane 20.4 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": null,
+   "rendement": {
+    "g": 0.17288895464387966,
+    "dy": 0.011983565396028304,
+    "bb": 0.03265085327956063,
+    "pe_fwd": 9.624823,
+    "pe_med": 20.3585058179728,
+    "pe_med_n": 4.0,
+    "pe_sortie": 9.624823,
+    "contraction": 0.0,
+    "base": 0.21752337331946858,
+    "total": 0.21752337331946858,
+    "prix_max": 309.5826284526659
+   },
+   "prix_max": 215.04695892333984,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 286.7292785644531,
+   "decote": 0.6944155810014214
+  },
+  "BR": {
+   "ticker": "BR",
+   "name": "Broadridge Financial Solutions, Inc.",
+   "price": 198.97,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Information Technology Services",
+   "earn_date": "2027-02-02",
+   "journal": "2026-12-11 | BR | PAS ENCORE | 198.97 USD | Seul le prix bloque : Ancre prix | +17.3 %/an",
+   "date": "2026-12-11T18:42:41+00:00",
+   "verdict": "PAS ENCORE",
+   "raison": "Seul le prix bloque : Ancre prix",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "1.30 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "1.87×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "22.50 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-1.2 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2023→2026 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Information Technology Services) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "16.4 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+13.9 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +22.7 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +13.9 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": false,
+     "val": "décote 19.6 % · DCF 154.61 (prix +29 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+17.3 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +13.9 % + dividende 2.2 % + rachats nets 1.2 % + contraction +0.0 % (P/E 17.0 → 17.0 ; médiane 30.2 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 154.60641332800606,
+    "g": 0.050785391154940074,
+    "g_source": "revenus forward",
+    "vt_share": 0.7282461005321099,
+    "value_g_moins5": 119.06469663754395,
+    "mos": -0.22296620933806077,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.050785391154940074,
+     "BPA forward": 0.13912985773335929,
+     "FCF": 0.18123001531241711,
+     "BPA historique": 0.22673404908470918
+    }
+   },
+   "rendement": {
+    "g": 0.13912985773335929,
+    "dy": 0.021912851183595518,
+    "bb": 0.011540237460794245,
+    "pe_fwd": 16.980614,
+    "pe_med": 30.249451829140366,
+    "pe_med_n": 4.0,
+    "pe_sortie": 16.980614,
+    "contraction": 0.0,
+    "base": 0.17258294637774904,
+    "total": 0.17258294637774904,
+    "prix_max": 383.7675324736191
+   },
+   "prix_max": 185.66323471069336,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 247.5509796142578,
+   "decote": 0.19624636383971628
+  },
+  "BWXT": {
+   "ticker": "BWXT",
+   "name": "BWX Technologies, Inc.",
+   "price": 128.3551,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Aerospace & Defense",
+   "earn_date": "2027-02-22",
+   "journal": "2026-12-11 | BWXT | NON | 128.36 USD | Échec structurel : Dette nette / EBITDA ≤ 2×, ROIC moyen ≥ 15 % | +12.1 %/an",
+   "date": "2026-12-11T18:42:43+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Dette nette / EBITDA ≤ 2×, ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "372 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": false,
+     "val": "2.92×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "11.76 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+0.1 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Aerospace & Defense) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "13.9 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+11.3 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +11.3 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +13.2 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 46.9 % · DCF 60.35 (prix +113 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+12.1 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +11.3 % + dividende 0.8 % + rachats nets 0.0 % + contraction +0.0 % (P/E 24.6 → 24.6 ; médiane 31.8 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 60.34756501302103,
+    "g": 0.08782935753940224,
+    "g_source": "revenus forward",
+    "vt_share": 0.742117853061096,
+    "value_g_moins5": 45.95956372948487,
+    "mos": -0.5298389778589161,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.08782935753940224,
+     "BPA forward": 0.13179968014243393,
+     "FCF": 0.8532572379232035,
+     "BPA historique": 0.1128898718370055
+    }
+   },
+   "rendement": {
+    "g": 0.1128898718370055,
+    "dy": 0.00841415728708871,
+    "bb": 0.0,
+    "pe_fwd": 24.61952,
+    "pe_med": 31.758261567994253,
+    "pe_med_n": 4.0,
+    "pe_sortie": 24.61952,
+    "contraction": 0.0,
+    "base": 0.1213040291240942,
+    "total": 0.1213040291240942,
+    "prix_max": 131.1919139094906
+   },
+   "prix_max": 131.1919139094906,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 241.82,
+   "decote": 0.4692122239682408
+  },
+  "ENVA": {
+   "ticker": "ENVA",
+   "name": "Enova International, Inc.",
+   "price": 165.86,
+   "currency": "USD",
+   "sector": "Financial Services",
+   "industry": "Credit Services",
+   "earn_date": "2027-01-26",
+   "journal": "2026-12-11 | ENVA | PASSE | 165.86 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +28.1 %/an",
+   "date": "2026-12-11T18:42:45+00:00",
+   "verdict": "PASSE",
+   "raison": "Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat.",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "2.01 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "non applicable",
+     "barre": "≤ 2×",
+     "note": "Financière : le levier se juge sur le bilan (à juger par l'équipe).",
+     "pourquoi": "Pour une banque ou un assureur, la dette fait partie du métier."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "4.06 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-7.5 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Credit Services) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROE moyen ≥ 15 %",
+     "ok": true,
+     "val": "18.0 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo).",
+     "pourquoi": "La rentabilité durable est la signature d'un avantage concurrentiel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+20.6 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +23.4 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +20.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 38.0 % vs sommet 267.45",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Financière : décote seule (DCF non fiable).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+28.1 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +20.6 % + dividende 0.0 % + rachats nets 7.5 % + contraction +0.0 % (P/E 7.7 → 7.7 ; médiane 10.5 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [
+    "Financière : solidité du bilan à juger manuellement."
+   ],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": null,
+   "rendement": {
+    "g": 0.20587894157710962,
+    "dy": 0.0,
+    "bb": 0.07492879318612466,
+    "pe_fwd": 7.7486567,
+    "pe_med": 10.50505723633227,
+    "pe_med_n": 4.0,
+    "pe_sortie": 7.7486567,
+    "contraction": 0.0,
+    "base": 0.2808077347632343,
+    "total": 0.2808077347632343,
+    "prix_max": 540.2643389400235
+   },
+   "prix_max": 200.58749999999998,
+   "financiere": true,
+   "cyclique": false,
+   "sommet": 267.45,
+   "decote": 0.3798467003178163
+  },
+  "FGTXX": {
+   "ticker": "FGTXX",
+   "name": "Goldman Sachs Trust - Goldman Sachs Financial Square Government Fund",
+   "price": 1.0,
+   "currency": "USD",
+   "sector": null,
+   "industry": null,
+   "earn_date": null,
+   "journal": "2026-12-11 | FGTXX | À VÉRIFIER | 1.00 USD | Données manquantes : FCF TTM > 0, Dette nette / EBITDA ≤ 2×, Capitalisation ≥ 2 Md$, Dilution < 5 %/an, ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, Rendement espéré ≥ 12 %/an | n/d",
+   "date": "2026-12-11T18:42:47+00:00",
+   "verdict": "À VÉRIFIER",
+   "raison": "Données manquantes : FCF TTM > 0, Dette nette / EBITDA ≤ 2×, Capitalisation ≥ 2 Md$, Dilution < 5 %/an, ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, Rendement espéré ≥ 12 %/an",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": null,
+     "val": "n/d",
+     "barre": "> 0",
+     "note": "",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": null,
+     "val": "n/d",
+     "barre": "< +5 %/an",
+     "note": "source n/d (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (n/d) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 0 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (historique BPA indisponible) · Consensus n/d (consensus indisponible) · retenue : n/d, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": false,
+     "val": "décote 0.0 % · DCF n/d",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ +12 %/an",
+     "note": "P/E forward ou croissance indisponible",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": null,
+   "rendement": null,
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 1.0,
+   "decote": 0.0,
+   "diag_lignes": []
+  },
+  "FTNT": {
+   "ticker": "FTNT",
+   "name": "Fortinet, Inc.",
+   "price": 178.2,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "earn_date": "2027-02-04",
+   "journal": "2026-12-11 | FTNT | À VÉRIFIER | 178.20 USD | Données manquantes : ROIC moyen ≥ 15 % | +0.9 %/an",
+   "date": "2026-12-11T18:42:50+00:00",
+   "verdict": "À VÉRIFIER",
+   "raison": "Données manquantes : ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "3.43 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "130.93 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-1.7 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Software - Infrastructure) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 0 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+10.6 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +31.5 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +10.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": false,
+     "val": "décote 9.6 % · DCF 100.08 (prix +78 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "+0.9 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +10.6 % + dividende 0.0 % + rachats nets 1.7 % + contraction -11.4 % (P/E 45.7 → 25.0 ; médiane 40.2 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 100.08158373750165,
+    "g": 0.10590039062349166,
+    "g_source": "BPA forward",
+    "vt_share": 0.7483914420755226,
+    "value_g_moins5": 82.46336779741807,
+    "mos": -0.43837495096800416,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.11708698285170938,
+     "BPA forward": 0.10590039062349166,
+     "FCF": 0.15371700451377657,
+     "BPA historique": 0.31535733940211097
+    }
+   },
+   "rendement": {
+    "g": 0.10590039062349166,
+    "dy": 0.0,
+    "bb": 0.01669870648625338,
+    "pe_fwd": 45.675674,
+    "pe_med": 40.16447774840783,
+    "pe_med_n": 4.0,
+    "pe_sortie": 25.0,
+    "contraction": -0.11355660412178581,
+    "base": 0.12259909710974504,
+    "total": 0.009042492987959228,
+    "prix_max": 98.81297128555345
+   },
+   "prix_max": 98.81297128555345,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 197.13,
+   "decote": 0.09602800182620608
+  },
+  "GNTX": {
+   "ticker": "GNTX",
+   "name": "Gentex Corporation",
+   "price": 20.23,
+   "currency": "USD",
+   "sector": "Consumer Cyclical",
+   "industry": "Auto Parts",
+   "earn_date": "2027-01-29",
+   "journal": "2026-12-11 | GNTX | NON | 20.23 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +11.8 %/an",
+   "date": "2026-12-11T18:42:52+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "449 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "4.15 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-2.7 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "marge TTM 18.8 % = 87 % du max",
+     "barre": "< 90 % du max (10 ans)",
+     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "17.3 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 1 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "+6.7 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +9.5 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +6.7 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 41.7 % · DCF 37.14 (prix -46 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "+11.8 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +6.7 % + dividende 2.4 % + rachats nets 2.7 % + contraction +0.0 % (P/E 9.5 → 9.5 ; médiane 16.3 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 37.14480712963648,
+    "g": 0.05939133271951125,
+    "g_source": "revenus forward",
+    "vt_share": 0.7315959960951874,
+    "value_g_moins5": 30.14400653952439,
+    "mos": 0.8361249199029404,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.05939133271951125,
+     "BPA forward": 0.06706905289037568,
+     "FCF": 0.3367250438946763,
+     "BPA historique": 0.09497523415407771
+    }
+   },
+   "rendement": {
+    "g": 0.06706905289037568,
+    "dy": 0.023727137913989123,
+    "bb": 0.027397275583454395,
+    "pe_fwd": 9.500998,
+    "pe_med": 16.32226352937092,
+    "pe_med_n": 4.0,
+    "pe_sortie": 9.500998,
+    "contraction": 0.0,
+    "base": 0.11819346638781919,
+    "total": 0.11819346638781919,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": true,
+   "sommet": 34.6757698059082,
+   "decote": 0.41659550420267444
+  },
+  "GRAB": {
+   "ticker": "GRAB",
+   "name": "Grab Holdings Limited",
+   "price": 2.815,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Software - Application",
+   "earn_date": "2027-02-10",
+   "journal": "2026-12-11 | GRAB | NON | 2.81 USD | Échec structurel : FCF TTM > 0, ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-11T18:42:54+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : FCF TTM > 0, ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": false,
+     "val": "-18 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "11.36 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+2.1 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Software - Application) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "-5.7 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "+25.0 % (une seule mesure, non concluant)",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans) : base négative, non significatif) · Consensus +25.3 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 79.7 % · DCF n/d",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+25.0 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 17.9 → 17.9 ; médiane 76.1 sur 1 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [
+    "Croissance retenue sur une seule mesure : l'autre est indisponible."
+   ],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": null,
+   "rendement": {
+    "g": 0.25,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 17.931078,
+    "pe_med": 76.14015128826716,
+    "pe_med_n": 1.0,
+    "pe_sortie": 17.931078,
+    "contraction": 0.0,
+    "base": 0.25,
+    "total": 0.25,
+    "prix_max": 7.874368685820797
+   },
+   "prix_max": 7.874368685820797,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 13.899999618530273,
+   "decote": 0.7974820088306127
+  },
+  "HEI": {
+   "ticker": "HEI",
+   "name": "HEICO Corporation",
+   "price": 366.11,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Aerospace & Defense",
+   "earn_date": "2026-12-15",
+   "journal": "2026-12-11 | HEI | NON | 366.11 USD | Échec structurel : ROIC moyen ≥ 15 %, rendement < 12 % même sans contraction du multiple | -3.3 %/an",
+   "date": "2026-12-11T18:42:57+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : ROIC moyen ≥ 15 %, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "1.03 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "1.56×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "51.17 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+0.7 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Aerospace & Defense) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "12.2 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+9.8 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +24.4 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +9.8 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": false,
+     "val": "décote 2.9 % · DCF 323.44 (prix +13 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "-3.3 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +9.8 % + dividende 0.1 % + rachats nets 0.0 % + contraction -13.2 % (P/E 50.7 → 25.0 ; médiane 63.5 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 323.4444443156245,
+    "g": 0.0982660576259895,
+    "g_source": "BPA forward",
+    "vt_share": 0.7457786181576297,
+    "value_g_moins5": 254.93833503418307,
+    "mos": -0.116537531573504,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.11424390082476754,
+     "BPA forward": 0.0982660576259895,
+     "FCF": 0.2549062239736928,
+     "BPA historique": 0.2439032210398162
+    }
+   },
+   "rendement": {
+    "g": 0.0982660576259895,
+    "dy": 0.0006828548796809702,
+    "bb": 0.0,
+    "pe_fwd": 50.6517,
+    "pe_med": 63.51307770644517,
+    "pe_med_n": 4.0,
+    "pe_sortie": 25.0,
+    "contraction": -0.13170120856123746,
+    "base": 0.09894891250567046,
+    "total": -0.032752296055566996,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 376.86,
+   "decote": 0.028525181765111762
+  },
+  "HIMS": {
+   "ticker": "HIMS",
+   "name": "Hims & Hers Health, Inc.",
+   "price": 13.1,
+   "currency": "USD",
+   "sector": "Healthcare",
+   "industry": "Drug Manufacturers - Specialty & Generic",
+   "earn_date": "2027-03-01",
+   "journal": "2026-12-11 | HIMS | NON | 13.10 USD | Échec structurel : Dette nette / EBITDA ≤ 2×, ROIC moyen ≥ 15 % | n/d",
+   "date": "2026-12-11T18:42:59+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Dette nette / EBITDA ≤ 2×, ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "8 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": false,
+     "val": "EBITDA négatif",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "3.07 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+2.9 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Drug Manufacturers - Specialty & Generic) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "-2.8 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans) : base négative, non significatif) · Consensus n/d (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : n/d, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 80.2 % · DCF n/d",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ +12 %/an",
+     "note": "P/E forward ou croissance indisponible",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": -2.577375031383213,
+    "g": 0.22559177486762305,
+    "g_source": "revenus forward",
+    "vt_share": 0.7831212495457172,
+    "value_g_moins5": -2.782211591604507,
+    "mos": -1.196746185601772,
+    "significatif": false,
+    "mesures": {
+     "revenus forward": 0.22559177486762305,
+     "BPA forward": null,
+     "FCF": null,
+     "BPA historique": null
+    }
+   },
+   "rendement": null,
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 66.18000030517578,
+   "decote": 0.8020550024238141
+  },
+  "HOOD": {
+   "ticker": "HOOD",
+   "name": "Robinhood Markets, Inc.",
+   "price": 67.5739,
+   "currency": "USD",
+   "sector": "Financial Services",
+   "industry": "Capital Markets",
+   "earn_date": "2027-02-10",
+   "journal": "2026-12-11 | HOOD | NON | 67.57 USD | Échec structurel : ROE moyen ≥ 15 % | +16.3 %/an",
+   "date": "2026-12-11T18:43:01+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : ROE moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "2.97 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "non applicable",
+     "barre": "≤ 2×",
+     "note": "Financière : le levier se juge sur le bilan (à juger par l'équipe).",
+     "pourquoi": "Pour une banque ou un assureur, la dette fait partie du métier."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "60.86 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+0.3 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Capital Markets) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROE moyen ≥ 15 %",
+     "ok": false,
+     "val": "3.9 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo).",
+     "pourquoi": "La rentabilité durable est la signature d'un avantage concurrentiel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "+16.3 % (une seule mesure, non concluant)",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans) : base négative, non significatif) · Consensus +16.3 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 54.0 % vs sommet 146.78",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Financière : décote seule (DCF non fiable).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+16.3 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +16.3 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 19.8 → 19.8 ; médiane 38.7 sur 2 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [
+    "Financière : solidité du bilan à juger manuellement.",
+    "Croissance retenue sur une seule mesure : l'autre est indisponible."
+   ],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": null,
+   "rendement": {
+    "g": 0.162501672363893,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 19.757784,
+    "pe_med": 38.74688832157482,
+    "pe_med_n": 2.0,
+    "pe_sortie": 19.757784,
+    "contraction": 0.0,
+    "base": 0.162501672363893,
+    "total": 0.162501672363893,
+    "prix_max": 106.24063056748437
+   },
+   "prix_max": 106.24063056748437,
+   "financiere": true,
+   "cyclique": false,
+   "sommet": 146.77999877929688,
+   "decote": 0.5396246044285211
+  },
+  "HSY": {
+   "ticker": "HSY",
+   "name": "The Hershey Company",
+   "price": 181.0717,
+   "currency": "USD",
+   "sector": "Consumer Defensive",
+   "industry": "Confectioners",
+   "earn_date": "2027-02-04",
+   "journal": "2026-12-11 | HSY | NON | 181.07 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | -14.9 %/an",
+   "date": "2026-12-11T18:43:03+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "2.12 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "1.52×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "36.39 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-0.3 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Confectioners) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "20.3 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "-18.4 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique -18.4 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +3.4 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 26.2 % · DCF 47.61 (prix +280 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "-14.9 %",
+     "barre": "≥ +12 %/an",
+     "note": "g -18.4 % + dividende 3.2 % + rachats nets 0.3 % + contraction +0.0 % (P/E 19.2 → 19.2 ; médiane 22.2 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 47.61439263030029,
+    "g": -0.18435926166956962,
+    "g_source": "BPA historique",
+    "vt_share": 0.597104986800084,
+    "value_g_moins5": 30.15717681124025,
+    "mos": -0.7370412238339824,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.02334977867136412,
+     "BPA forward": 0.03391471505586474,
+     "FCF": -0.011035105885078833,
+     "BPA historique": -0.18435926166956962
+    }
+   },
+   "rendement": {
+    "g": -0.18435926166956962,
+    "dy": 0.03208673691140029,
+    "bb": 0.0034679916186207693,
+    "pe_fwd": 19.161472,
+    "pe_med": 22.246778526496165,
+    "pe_med_n": 4.0,
+    "pe_sortie": 19.161472,
+    "contraction": 0.0,
+    "base": -0.14880453313954856,
+    "total": -0.14880453313954856,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 245.35853576660156,
+   "decote": 0.2620118169752803
+  },
+  "LITE": {
+   "ticker": "LITE",
+   "name": "Lumentum Holdings Inc.",
+   "price": 567.0601,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Communication Equipment",
+   "earn_date": "2027-02-02",
+   "journal": "2026-12-11 | LITE | NON | 567.06 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-11T18:43:05+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "356 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "51.42 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": false,
+     "val": "+10.1 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2023→2026 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Communication Equipment) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "-44.0 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "+25.0 % (une seule mesure, non concluant)",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans) : base négative, non significatif) · Consensus +60.1 % (parcours consensus disponible (Yahoo)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 50.4 % · DCF 144.91 (prix +291 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+25.0 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 14.1 → 14.1 ; médiane 256.2 sur 1 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [
+    "Croissance retenue sur une seule mesure : l'autre est indisponible."
+   ],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 144.907362676122,
+    "g": 0.25,
+    "g_source": "revenus forward",
+    "vt_share": 0.7889759589888494,
+    "value_g_moins5": 121.07921678098484,
+    "mos": -0.744458545617789,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.589060983162565,
+     "BPA forward": 0.6013,
+     "FCF": 0.8018399430838636,
+     "BPA historique": null
+    }
+   },
+   "rendement": {
+    "g": 0.25,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 14.1426,
+    "pe_med": 256.18485828532215,
+    "pe_med_n": 1.0,
+    "pe_sortie": 14.1426,
+    "contraction": 0.0,
+    "base": 0.25,
+    "total": 0.25,
+    "prix_max": 2011.145897812873
+   },
+   "prix_max": 857.25,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 1143.0,
+   "decote": 0.5038844269466316
+  },
+  "LMAT": {
+   "ticker": "LMAT",
+   "name": "LeMaitre Vascular, Inc.",
+   "price": 74.435,
+   "currency": "USD",
+   "sector": "Healthcare",
+   "industry": "Medical Instruments & Supplies",
+   "earn_date": "2027-02-24",
+   "journal": "2026-12-11 | LMAT | NON | 74.44 USD | Échec structurel : Capitalisation ≥ 2 Md$, ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +7.9 %/an",
+   "date": "2026-12-11T18:43:07+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Capitalisation ≥ 2 Md$, ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "67 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": false,
+     "val": "1.70 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+1.0 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Medical Instruments & Supplies) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "9.5 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "+6.6 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +39.5 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +6.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 36.9 % · DCF 58.87 (prix +26 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "+7.9 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +6.6 % + dividende 1.3 % + rachats nets 0.0 % + contraction +0.0 % (P/E 23.8 → 23.8 ; médiane 43.6 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 58.867424181261356,
+    "g": 0.06563851964231038,
+    "g_source": "BPA forward",
+    "vt_share": 0.7339783721656774,
+    "value_g_moins5": 49.2877866638156,
+    "mos": -0.20914322319793976,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.0990313603311812,
+     "BPA forward": 0.06563851964231038,
+     "FCF": 0.4980921292733904,
+     "BPA historique": 0.3947964367990522
+    }
+   },
+   "rendement": {
+    "g": 0.06563851964231038,
+    "dy": 0.013434540202861557,
+    "bb": 0.0,
+    "pe_fwd": 23.80016,
+    "pe_med": 43.575965342764086,
+    "pe_med_n": 4.0,
+    "pe_sortie": 23.80016,
+    "contraction": 0.0,
+    "base": 0.07907305984517193,
+    "total": 0.07907305984517193,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 118.01,
+   "decote": 0.3692483687823066
+  },
+  "NOK": {
+   "ticker": "NOK",
+   "name": "Nokia Oyj",
+   "price": 7.475,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Communication Equipment",
+   "earn_date": "2027-01-28",
+   "journal": "2026-12-11 | NOK | NON | 7.47 USD | Échec structurel : ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | -44.7 %/an",
+   "date": "2026-12-11T18:43:09+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "8 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "42.30 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-0.0 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Communication Equipment) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "7.7 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "-46.5 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique -46.5 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +73.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 72.6 % · DCF n/d",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "-44.7 %",
+     "barre": "≥ +12 %/an",
+     "note": "g -46.5 % + dividende 1.7 % + rachats nets 0.0 % + contraction +0.0 % (P/E 15.5 → 15.5 ; médiane 22.4 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 0.29026367223314214,
+    "g": -0.46480317446254416,
+    "g_source": "BPA historique",
+    "vt_share": 0.3032541803323591,
+    "value_g_moins5": 0.2898378142204201,
+    "mos": -0.961168739500583,
+    "significatif": false,
+    "mesures": {
+     "revenus forward": 0.08211437307970981,
+     "BPA forward": 0.7357095091057144,
+     "FCF": 0.18834112487121235,
+     "BPA historique": -0.46480317446254416
+    }
+   },
+   "rendement": {
+    "g": -0.46480317446254416,
+    "dy": 0.017391304347826087,
+    "bb": 0.00026746925045695313,
+    "pe_fwd": 15.507333,
+    "pe_med": 22.410913967010966,
+    "pe_med_n": 4.0,
+    "pe_sortie": 15.507333,
+    "contraction": 0.0,
+    "base": -0.4471444008642611,
+    "total": -0.4471444008642611,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 27.307188034057617,
+   "decote": 0.7262625506999419
+  },
+  "NVTS": {
+   "ticker": "NVTS",
+   "name": "Navitas Semiconductor Corporation",
+   "price": 7.06,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Semiconductors",
+   "earn_date": "2027-02-22",
+   "journal": "2026-12-11 | NVTS | NON | 7.06 USD | Échec structurel : FCF TTM > 0, Capitalisation ≥ 2 Md$, Dilution < 5 %/an, ROIC moyen ≥ 15 % | n/d",
+   "date": "2026-12-11T18:43:13+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : FCF TTM > 0, Capitalisation ≥ 2 Md$, Dilution < 5 %/an, ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": false,
+     "val": "-76 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": false,
+     "val": "1.90 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": false,
+     "val": "+14.5 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": null,
+     "val": "n/d",
+     "barre": "< 90 % du max (10 ans)",
+     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "-39.4 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans) : base négative, non significatif) · Consensus n/d (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : n/d, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 79.3 % · DCF n/d",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ +12 %/an",
+     "note": "P/E forward ou croissance indisponible",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": null,
+   "rendement": null,
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": true,
+   "sommet": 34.17,
+   "decote": 0.7933860111208663
+  },
+  "NXT": {
+   "ticker": "NXT",
+   "name": "Nextpower Inc.",
+   "price": 69.77,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Solar",
+   "earn_date": "2027-01-27",
+   "journal": "2026-12-11 | NXT | NON | 69.77 USD | Échec structurel : Dilution < 5 %/an | +17.6 %/an",
+   "date": "2026-12-11T18:43:15+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Dilution < 5 %/an",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "512 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "10.64 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": false,
+     "val": "+48.2 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2023→2026 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Solar) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "80.0 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 1 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+17.6 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +440.0 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +17.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 57.2 % · DCF 97.38 (prix -28 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+17.6 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +17.6 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 12.8 → 12.8 ; médiane 28.3 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 97.37838733174121,
+    "g": 0.17610814968132726,
+    "g_source": "BPA forward",
+    "vt_share": 0.7700707647183083,
+    "value_g_moins5": 81.09747587946511,
+    "mos": 0.3957057092122862,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.2191829458667356,
+     "BPA forward": 0.17610814968132726,
+     "FCF": 0.7003247906565508,
+     "BPA historique": 4.399744547478484
+    }
+   },
+   "rendement": {
+    "g": 0.17610814968132726,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 12.769594,
+    "pe_med": 28.302362184634383,
+    "pe_med_n": 4.0,
+    "pe_sortie": 12.769594,
+    "contraction": 0.0,
+    "base": 0.17610814968132726,
+    "total": 0.17610814968132726,
+    "prix_max": 182.31418505267553
+   },
+   "prix_max": 122.3475,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 163.13,
+   "decote": 0.5723042971862932
+  },
+  "ON": {
+   "ticker": "ON",
+   "name": "ON Semiconductor Corporation",
+   "price": 63.765,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Semiconductors",
+   "earn_date": "2027-02-08",
+   "journal": "2026-12-11 | ON | NON | 63.77 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | -56.1 %/an",
+   "date": "2026-12-11T18:43:18+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "1.62 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "0.18×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "24.82 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-2.8 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "marge TTM 20.4 % = 61 % du max",
+     "barre": "< 90 % du max (10 ans)",
+     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "19.0 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "-58.9 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique -58.9 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +68.9 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 52.7 % · DCF 2.03 (prix +3048 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "-56.1 %",
+     "barre": "≥ +12 %/an",
+     "note": "g -58.9 % + dividende 0.0 % + rachats nets 2.8 % + contraction +0.0 % (P/E 13.5 → 13.5 ; médiane 16.6 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 2.0254177681172405,
+    "g": -0.5893415092129846,
+    "g_source": "BPA historique",
+    "vt_share": 0.15284676274762637,
+    "value_g_moins5": 1.3759453135475592,
+    "mos": -0.9682362147241081,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.14883255409690643,
+     "BPA forward": 0.6888578874065816,
+     "FCF": -0.038736138805608444,
+     "BPA historique": -0.5893415092129846
+    }
+   },
+   "rendement": {
+    "g": -0.5893415092129846,
+    "dy": 0.0,
+    "bb": 0.027934362909805777,
+    "pe_fwd": 13.482344,
+    "pe_med": 16.63263828083535,
+    "pe_med_n": 4.0,
+    "pe_sortie": 13.482344,
+    "contraction": 0.0,
+    "base": -0.5614071463031788,
+    "total": -0.5614071463031788,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": true,
+   "sommet": 134.92,
+   "decote": 0.5273865994663504
+  },
+  "ORCL": {
+   "ticker": "ORCL",
+   "name": "Oracle Corporation",
+   "price": 98.85,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Software - Infrastructure",
+   "earn_date": "2026-12-14",
+   "journal": "2026-12-11 | ORCL | NON | 98.85 USD | Échec structurel : FCF TTM > 0, Dette nette / EBITDA ≤ 2×, ROIC moyen ≥ 15 % | +25.5 %/an",
+   "date": "2026-12-11T18:43:21+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : FCF TTM > 0, Dette nette / EBITDA ≤ 2×, ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": false,
+     "val": "-28.72 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": false,
+     "val": "3.84×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "308.19 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+2.0 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2023→2026 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Software - Infrastructure) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "13.9 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+23.5 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +23.5 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +31.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 64.3 % · DCF n/d",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+25.5 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +23.5 % + dividende 2.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 9.0 → 9.0 ; médiane 34.6 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": null,
+   "rendement": {
+    "g": 0.23454910614277447,
+    "dy": 0.020232675771370764,
+    "bb": 0.0,
+    "pe_fwd": 8.9538765,
+    "pe_med": 34.55101550888794,
+    "pe_med_n": 4.0,
+    "pe_sortie": 8.9538765,
+    "contraction": 0.0,
+    "base": 0.25478178191414524,
+    "total": 0.25478178191414524,
+    "prix_max": 569.2162704596611
+   },
+   "prix_max": 207.7844696044922,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 277.04595947265625,
+   "decote": 0.6431999940076504
+  },
+  "OTIS": {
+   "ticker": "OTIS",
+   "name": "Otis Worldwide Corporation",
+   "price": 71.97,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Specialty Industrial Machinery",
+   "earn_date": "2027-01-27",
+   "journal": "2026-12-11 | OTIS | NON | 71.97 USD | Échec structurel : Dette nette / EBITDA ≤ 2×, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +9.5 %/an",
+   "date": "2026-12-11T18:43:23+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Dette nette / EBITDA ≤ 2×, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "1.67 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": false,
+     "val": "3.12×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "27.40 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-2.1 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Specialty Industrial Machinery) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "118.0 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "+5.0 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +5.5 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +5.0 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 27.7 % · DCF 36.19 (prix +99 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "+9.5 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +5.0 % + dividende 2.4 % + rachats nets 2.1 % + contraction +0.0 % (P/E 16.1 → 16.1 ; médiane 24.1 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 36.188835217625694,
+    "g": -0.00023073374146198589,
+    "g_source": "FCF",
+    "vt_share": 0.7066541261078826,
+    "value_g_moins5": 24.917458239715867,
+    "mos": -0.49716777521709465,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.042370454161238635,
+     "BPA forward": 0.05000531724991841,
+     "FCF": -0.00023073374146198589,
+     "BPA historique": 0.05534383472310811
+    }
+   },
+   "rendement": {
+    "g": 0.05000531724991841,
+    "dy": 0.024454633875225788,
+    "bb": 0.020507693775535518,
+    "pe_fwd": 16.146149,
+    "pe_med": 24.095139037367815,
+    "pe_med_n": 4.0,
+    "pe_sortie": 16.146149,
+    "contraction": 0.0,
+    "base": 0.09496764490067972,
+    "total": 0.09496764490067972,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 99.5359878540039,
+   "decote": 0.2769449366839739
+  },
+  "PAREX": {
+   "ticker": "PAREX",
+   "name": "T. Rowe Price Real Estate Advisor",
+   "price": 12.47,
+   "currency": "USD",
+   "sector": null,
+   "industry": null,
+   "earn_date": null,
+   "journal": "2026-12-11 | PAREX | À VÉRIFIER | 12.47 USD | Données manquantes : FCF TTM > 0, Dette nette / EBITDA ≤ 2×, Capitalisation ≥ 2 Md$, Dilution < 5 %/an, ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, Rendement espéré ≥ 12 %/an | n/d",
+   "date": "2026-12-11T18:43:25+00:00",
+   "verdict": "À VÉRIFIER",
+   "raison": "Données manquantes : FCF TTM > 0, Dette nette / EBITDA ≤ 2×, Capitalisation ≥ 2 Md$, Dilution < 5 %/an, ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, Rendement espéré ≥ 12 %/an",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": null,
+     "val": "n/d",
+     "barre": "> 0",
+     "note": "",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": null,
+     "val": "n/d",
+     "barre": "< +5 %/an",
+     "note": "source n/d (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (n/d) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 0 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (historique BPA indisponible) · Consensus n/d (consensus indisponible) · retenue : n/d, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": false,
+     "val": "décote 5.0 % · DCF n/d",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ +12 %/an",
+     "note": "P/E forward ou croissance indisponible",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": null,
+   "rendement": null,
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 13.12,
+   "decote": 0.049542682926829174,
+   "diag_lignes": []
+  },
+  "PODD": {
+   "ticker": "PODD",
+   "name": "Insulet Corporation",
+   "price": 135.5,
+   "currency": "USD",
+   "sector": "Healthcare",
+   "industry": "Medical Devices",
+   "earn_date": "2027-02-17",
+   "journal": "2026-12-11 | PODD | NON | 135.50 USD | Échec structurel : ROIC moyen ≥ 15 % | +12.3 %/an",
+   "date": "2026-12-11T18:43:28+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "233 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "0.65×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "9.40 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+0.4 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Medical Devices) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "12.9 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+12.3 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +275.7 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +12.3 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 60.1 % · DCF 64.29 (prix +111 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+12.3 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +12.3 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 17.1 → 17.1 ; médiane 77.2 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 64.28883052035312,
+    "g": 0.11702138218981584,
+    "g_source": "revenus forward",
+    "vt_share": 0.7521022855133954,
+    "value_g_moins5": 51.14287819663734,
+    "mos": -0.525543686196656,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.11702138218981584,
+     "BPA forward": 0.12323652321376177,
+     "FCF": null,
+     "BPA historique": 2.757376767709536
+    }
+   },
+   "rendement": {
+    "g": 0.12323652321376177,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 17.128893,
+    "pe_med": 77.24856871668138,
+    "pe_med_n": 4.0,
+    "pe_sortie": 17.128893,
+    "contraction": 0.0,
+    "base": 0.12323652321376177,
+    "total": 0.12323652321376177,
+    "prix_max": 200.99693090739586
+   },
+   "prix_max": 200.99693090739586,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 339.8800048828125,
+   "decote": 0.601329886861926
+  },
+  "POWI": {
+   "ticker": "POWI",
+   "name": "Power Integrations, Inc.",
+   "price": 39.88,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Semiconductors",
+   "earn_date": "2027-02-04",
+   "journal": "2026-12-11 | POWI | NON | 39.88 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | -45.8 %/an",
+   "date": "2026-12-11T18:43:30+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "91 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "2.23 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-1.0 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "marge TTM 9.8 % = 35 % du max",
+     "barre": "< 90 % du max (10 ans)",
+     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 0 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "-48.9 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique -48.9 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +50.7 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 60.8 % · DCF 7.06 (prix +465 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "-45.8 %",
+     "barre": "≥ +12 %/an",
+     "note": "g -48.9 % + dividende 2.2 % + rachats nets 1.0 % + contraction +0.0 % (P/E 22.2 → 22.2 ; médiane 83.7 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 7.060102784548542,
+    "g": -0.489422803706726,
+    "g_source": "BPA historique",
+    "vt_share": 0.27221430546504694,
+    "value_g_moins5": 6.628082872716653,
+    "mos": -0.8229663293744097,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.09075205392879715,
+     "BPA forward": 0.5069459432738015,
+     "FCF": -0.20914562158088823,
+     "BPA historique": -0.489422803706726
+    }
+   },
+   "rendement": {
+    "g": -0.489422803706726,
+    "dy": 0.02156469408224674,
+    "bb": 0.00958401378018403,
+    "pe_fwd": 22.229654,
+    "pe_med": 83.70483202487067,
+    "pe_med_n": 4.0,
+    "pe_sortie": 22.229654,
+    "contraction": 0.0,
+    "base": -0.4582740958442952,
+    "total": -0.4582740958442952,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": true,
+   "sommet": 101.69428253173828,
+   "decote": 0.607844226763155
+  },
+  "POWL": {
+   "ticker": "POWL",
+   "name": "Powell Industries, Inc.",
+   "price": 148.78,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Electrical Equipment & Parts",
+   "earn_date": "2027-02-02",
+   "journal": "2026-12-11 | POWL | PASSE | 148.78 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +25.2 %/an",
+   "date": "2026-12-11T18:43:32+00:00",
+   "verdict": "PASSE",
+   "raison": "Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat.",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "415 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "5.42 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+0.8 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2023→2026 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Electrical Equipment & Parts) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "72.5 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 3 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+25.0 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +58.2 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +25.1 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 54.6 % · DCF 345.36 (prix -57 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+25.2 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +25.0 % + dividende 0.2 % + rachats nets 0.0 % + contraction +0.0 % (P/E 15.3 → 15.3 ; médiane 19.0 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 345.35716638165206,
+    "g": 0.19077488510999419,
+    "g_source": "revenus forward",
+    "vt_share": 0.7741142406637567,
+    "value_g_moins5": 288.1723647673168,
+    "mos": 1.3212606962068292,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.19077488510999419,
+     "BPA forward": 0.25052571726311323,
+     "FCF": 0.3344534214832042,
+     "BPA historique": 0.5819228976380089
+    }
+   },
+   "rendement": {
+    "g": 0.25,
+    "dy": 0.0024196800645248017,
+    "bb": 0.0,
+    "pe_fwd": 15.331947,
+    "pe_med": 19.02811649462763,
+    "pe_med_n": 4.0,
+    "pe_sortie": 15.331947,
+    "contraction": 0.0,
+    "base": 0.2524196800645248,
+    "total": 0.2524196800645248,
+    "prix_max": 375.6596822065349
+   },
+   "prix_max": 276.28573310532164,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 328.0,
+   "decote": 0.5464024390243902
+  },
+  "PRYMY": {
+   "ticker": "PRYMY",
+   "name": "Prysmian S.p.A.",
+   "price": 54.59,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Electrical Equipment & Parts",
+   "earn_date": null,
+   "journal": "2026-12-11 | PRYMY | NON | 54.59 USD | Échec structurel : ROIC moyen ≥ 15 % | n/d",
+   "date": "2026-12-11T18:43:34+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "1.68 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "1.44×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "32.68 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+2.9 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Electrical Equipment & Parts) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "11.9 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "+25.0 % (une seule mesure, non concluant)",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +32.3 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus n/d (consensus indisponible) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 41.2 % · DCF 78.62 (prix -31 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": null,
+     "val": "n/d",
+     "barre": "≥ +12 %/an",
+     "note": "P/E forward ou croissance indisponible",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [
+    "Croissance retenue sur une seule mesure : l'autre est indisponible."
+   ],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 78.62489496184806,
+    "g": 0.2039667906636795,
+    "g_source": "revenus forward",
+    "vt_share": 0.7776220642292291,
+    "value_g_moins5": 63.89252455844166,
+    "mos": 0.440280178821177,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.2039667906636795,
+     "BPA forward": null,
+     "FCF": 0.32905066135613636,
+     "BPA historique": 0.322929507807735
+    }
+   },
+   "rendement": null,
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 92.89,
+   "decote": 0.41231564215739047
+  },
+  "ROAD": {
+   "ticker": "ROAD",
+   "name": "Construction Partners, Inc.",
+   "price": 76.77,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Engineering & Construction",
+   "earn_date": "2027-02-04",
+   "journal": "2026-12-11 | ROAD | NON | 76.77 USD | Échec structurel : Dette nette / EBITDA ≤ 2×, ROIC moyen ≥ 15 % | +19.6 %/an",
+   "date": "2026-12-11T18:43:36+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Dette nette / EBITDA ≤ 2×, ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "176 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": false,
+     "val": "3.84×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "4.41 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+2.1 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": null,
+     "val": "marge TTM 8.4 % = 98 % du max",
+     "barre": "< 90 % du max (10 ans)",
+     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM. Au max sur cette courte période, mais la règle exige 10 ans : confirme avec l'historique InvestingPro.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "6.4 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+19.6 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +64.8 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +19.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 49.2 % · DCF 25.35 (prix +203 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+19.6 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +19.6 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 20.6 → 20.6 ; médiane 58.9 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 25.349301979206746,
+    "g": 0.07252577802001614,
+    "g_source": "revenus forward",
+    "vt_share": 0.7365577945232954,
+    "value_g_moins5": 13.154456724545943,
+    "mos": -0.6698019802109321,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.07252577802001614,
+     "BPA forward": 0.19577801345871237,
+     "FCF": null,
+     "BPA historique": 0.6475562690026624
+    }
+   },
+   "rendement": {
+    "g": 0.19577801345871237,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 20.570738,
+    "pe_med": 58.90988043820195,
+    "pe_med_n": 4.0,
+    "pe_sortie": 20.570738,
+    "contraction": 0.0,
+    "base": 0.19577801345871237,
+    "total": 0.19577801345871237,
+    "prix_max": 138.35670073818636
+   },
+   "prix_max": 113.25,
+   "financiere": false,
+   "cyclique": true,
+   "sommet": 151.0,
+   "decote": 0.4915894039735099
+  },
+  "ROL": {
+   "ticker": "ROL",
+   "name": "Rollins, Inc.",
+   "price": 37.565,
+   "currency": "USD",
+   "sector": "Consumer Cyclical",
+   "industry": "Personal Services",
+   "earn_date": "2027-02-10",
+   "journal": "2026-12-11 | ROL | NON | 37.56 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +5.3 %/an",
+   "date": "2026-12-11T18:43:39+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "672 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "1.15×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "17.96 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-0.8 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Personal Services) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "24.0 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "+6.3 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +13.5 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +6.3 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 43.2 % · DCF 21.67 (prix +73 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "+5.3 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +6.3 % + dividende 2.1 % + rachats nets 0.8 % + contraction -3.9 % (P/E 30.5 → 25.0 ; médiane 46.7 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 21.671309964116716,
+    "g": 0.06280311380593728,
+    "g_source": "BPA forward",
+    "vt_share": 0.732902167292997,
+    "value_g_moins5": 17.120348633860296,
+    "mos": -0.4230983637929797,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.07313632307169327,
+     "BPA forward": 0.06280311380593728,
+     "FCF": 0.14299827503975937,
+     "BPA historique": 0.13505758451581484
+    }
+   },
+   "rendement": {
+    "g": 0.06280311380593728,
+    "dy": 0.02129641953946493,
+    "bb": 0.007676671834957793,
+    "pe_fwd": 30.510635,
+    "pe_med": 46.69756780780435,
+    "pe_med_n": 4.0,
+    "pe_sortie": 25.0,
+    "contraction": -0.0390567235482524,
+    "base": 0.09177620518036,
+    "total": 0.0527194816321076,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 66.14,
+   "decote": 0.4320381009978833
+  },
+  "SGHX": {
+   "ticker": "SGHX",
+   "erreur": "'currentTradingPeriod'",
+   "date": "2026-12-11T18:44:02+00:00"
+  },
+  "SNDK": {
+   "ticker": "SNDK",
+   "name": "Sandisk Corporation",
+   "price": 86.065,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Computer Hardware",
+   "earn_date": "2027-02-10",
+   "journal": "2026-12-11 | SNDK | À VÉRIFIER | 86.06 USD | Données manquantes : Pas de cyclique au pic, Croissance retenue g ≥ +7 %/an | +25.0 %/an",
+   "date": "2026-12-11T18:44:04+00:00",
+   "verdict": "À VÉRIFIER",
+   "raison": "Données manquantes : Pas de cyclique au pic, Croissance retenue g ≥ +7 %/an",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "17.36 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "97.97 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+0.0 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2025→2026 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": null,
+     "val": "marge TTM 72.7 % = 100 % du max",
+     "barre": "< 90 % du max (10 ans)",
+     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM. Au max sur cette courte période, mais la règle exige 10 ans : confirme avec l'historique InvestingPro.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "29.9 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 3 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "+25.0 % (une seule mesure, non concluant)",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (historique BPA indisponible) · Consensus +47.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 70.8 % · DCF 499.08 (prix -83 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+25.0 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 2.4 → 2.4 ; médiane 3.6 sur 1 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [
+    "Croissance retenue sur une seule mesure : l'autre est indisponible."
+   ],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 499.07511349931593,
+    "g": 0.22695939274440757,
+    "g_source": "revenus forward",
+    "vt_share": 0.783458937027961,
+    "value_g_moins5": 413.0267598553574,
+    "mos": 4.798816168004601,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.22695939274440757,
+     "BPA forward": 0.47489745458211496,
+     "FCF": null,
+     "BPA historique": null
+    }
+   },
+   "rendement": {
+    "g": 0.25,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 2.4257662,
+    "pe_med": 3.6294561483035674,
+    "pe_med_n": 1.0,
+    "pe_sortie": 2.4257662,
+    "contraction": 0.0,
+    "base": 0.25,
+    "total": 0.25,
+    "prix_max": 258.35860037137945
+   },
+   "prix_max": 258.35860037137945,
+   "financiere": false,
+   "cyclique": true,
+   "sommet": 294.29874,
+   "decote": 0.7075590605654649,
+   "diag_lignes": [
+    "Tax Effect Of Unusual Items",
+    "Tax Rate For Calcs",
+    "Normalized EBITDA",
+    "Total Unusual Items",
+    "Total Unusual Items Excluding Goodwill",
+    "Net Income From Continuing Operation Net Minority Interest",
+    "Reconciled Depreciation",
+    "Reconciled Cost Of Revenue",
+    "EBIT",
+    "Net Interest Income",
+    "Interest Expense",
+    "Interest Income",
+    "Normalized Income",
+    "Net Income From Continuing And Discontinued Operation",
+    "Total Expenses",
+    "Total Operating Income As Reported",
+    "Diluted NI Availto Com Stockholders",
+    "Net Income Common Stockholders",
+    "Net Income",
+    "Net Income Including Noncontrolling Interests",
+    "Net Income Continuous Operations",
+    "Tax Provision",
+    "Pretax Income",
+    "Other Income Expense",
+    "Other Non Operating Income Expenses",
+    "Special Income Charges",
+    "Gain On Sale Of Business",
+    "Other Special Charges",
+    "Impairment Of Capital Assets",
+    "Restructuring And Mergern Acquisition",
+    "Gain On Sale Of Security",
+    "Net Non Operating Interest Income Expense",
+    "Interest Expense Non Operating",
+    "Interest Income Non Operating",
+    "Operating Income",
+    "Operating Expense",
+    "Research And Development",
+    "Selling General And Administration",
+    "Gross Profit",
+    "Cost Of Revenue",
+    "Operating Revenue"
+   ]
+  },
+  "TDG": {
+   "ticker": "TDG",
+   "name": "TransDigm Group Incorporated",
+   "price": 1292.225,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Aerospace & Defense",
+   "earn_date": "2027-02-02",
+   "journal": "2026-12-11 | TDG | NON | 1292.22 USD | Échec structurel : Dette nette / EBITDA ≤ 2× | +18.5 %/an",
+   "date": "2026-12-11T18:44:07+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Dette nette / EBITDA ≤ 2×",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "1.91 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": false,
+     "val": "6.08×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "70.54 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-0.4 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2023→2026 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Aerospace & Defense) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "18.1 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+18.1 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +18.1 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +22.1 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": false,
+     "val": "décote 14.1 % · DCF 40.48 (prix +3092 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+18.5 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +18.1 % + dividende 0.0 % + rachats nets 0.4 % + contraction +0.0 % (P/E 23.1 → 23.1 ; médiane 35.7 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 40.47755710228202,
+    "g": 0.08023683734575404,
+    "g_source": "revenus forward",
+    "vt_share": 0.739388465253253,
+    "value_g_moins5": -80.30912437482635,
+    "mos": -0.9686760764555074,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.08023683734575404,
+     "BPA forward": 0.22100309146803587,
+     "FCF": 0.15673044530950575,
+     "BPA historique": 0.18097266996599792
+    }
+   },
+   "rendement": {
+    "g": 0.18097266996599792,
+    "dy": 0.0,
+    "bb": 0.004411308245738876,
+    "pe_fwd": 23.070839,
+    "pe_med": 35.72723882109436,
+    "pe_med_n": 4.0,
+    "pe_sortie": 23.070839,
+    "contraction": 0.0,
+    "base": 0.1853839782117368,
+    "total": 0.1853839782117368,
+    "prix_max": 1963.580228616046
+   },
+   "prix_max": 1128.7321472167969,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 1504.9761962890625,
+   "decote": 0.1413651570128882
+  },
+  "TPL": {
+   "ticker": "TPL",
+   "name": "Texas Pacific Land Corporation",
+   "price": 258.9961,
+   "currency": "USD",
+   "sector": "Energy",
+   "industry": "Oil & Gas E&P",
+   "earn_date": "2027-02-17",
+   "journal": "2026-12-11 | TPL | NON | 259.00 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +3.8 %/an",
+   "date": "2026-12-11T18:44:31+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "118 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "17.86 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-0.2 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "marge TTM 75.7 % = 90 % du max",
+     "barre": "< 90 % du max (10 ans)",
+     "note": "Secteur cyclique ; max sur 4 exercices disponibles + TTM.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "94.6 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "+2.7 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +2.7 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +13.3 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 52.7 % · DCF 6.37 (prix +3964 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "+3.8 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +2.7 % + dividende 0.9 % + rachats nets 0.2 % + contraction +0.0 % (P/E 3.5 → 3.5 ; médiane 39.8 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 6.373665995627637,
+    "g": -0.577562159616098,
+    "g_source": "FCF",
+    "vt_share": 0.16583337310017257,
+    "value_g_moins5": 6.088588932958168,
+    "mos": -0.9753908804201004,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.25883476599808986,
+     "BPA forward": 0.13253464871452048,
+     "FCF": -0.577562159616098,
+     "BPA historique": 0.027090821033817658
+    }
+   },
+   "rendement": {
+    "g": 0.027090821033817658,
+    "dy": 0.009266548801313996,
+    "bb": 0.001556352156222407,
+    "pe_fwd": 3.542069,
+    "pe_med": 39.83548651970295,
+    "pe_med_n": 4.0,
+    "pe_sortie": 3.542069,
+    "contraction": 0.0,
+    "base": 0.03791372199135406,
+    "total": 0.03791372199135406,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": true,
+   "sommet": 547.2,
+   "decote": 0.5266884137426902
+  },
+  "UBER": {
+   "ticker": "UBER",
+   "name": "Uber Technologies, Inc.",
+   "price": 60.31,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Software - Application",
+   "earn_date": "2027-02-03",
+   "journal": "2026-12-11 | UBER | NON | 60.31 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-11T18:44:33+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "10.42 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "0.98×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "123.15 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+1.0 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Software - Application) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "-4.6 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "+25.0 % (une seule mesure, non concluant)",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans) : base négative, non significatif) · Consensus +62.7 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 38.4 % · DCF 123.54 (prix -51 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+25.0 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 13.7 → 13.7 ; médiane 16.8 sur 3 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [
+    "Croissance retenue sur une seule mesure : l'autre est indisponible."
+   ],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 123.53928416128552,
+    "g": 0.15870257356431727,
+    "g_source": "revenus forward",
+    "vt_share": 0.7650666197201585,
+    "value_g_moins5": 100.48773071648768,
+    "mos": 1.0484046453537643,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.15870257356431727,
+     "BPA forward": 0.6270936466410773,
+     "FCF": 1.9253167244957807,
+     "BPA historique": null
+    }
+   },
+   "rendement": {
+    "g": 0.25,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 13.695862,
+    "pe_med": 16.8077703826496,
+    "pe_med_n": 3.0,
+    "pe_sortie": 13.695862,
+    "contraction": 0.0,
+    "base": 0.25,
+    "total": 0.25,
+    "prix_max": 148.49567347527235
+   },
+   "prix_max": 98.83142732902843,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 97.97000122070312,
+   "decote": 0.38440339646280186
   }
  }
 }
