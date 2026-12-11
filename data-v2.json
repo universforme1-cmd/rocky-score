@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T19:05:10+00:00",
+ "updated": "2026-12-11T19:22:02+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -4222,13 +4222,13 @@
   "NOW": {
    "ticker": "NOW",
    "name": "ServiceNow, Inc.",
-   "price": 79.95,
+   "price": 76.61,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Application",
    "earn_date": "2027-01-27",
-   "journal": "2026-12-11 | NOW | NON | 79.95 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
-   "date": "2026-12-11T11:57:53+00:00",
+   "journal": "2026-12-11 | NOW | NON | 76.61 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-11T19:22:02+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -4254,7 +4254,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "82.98 Md$",
+     "val": "79.51 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -4299,7 +4299,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 62.3 % · DCF 123.71 (prix -35 % vs DCF)",
+     "val": "décote 63.9 % · DCF 123.71 (prix -38 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -4310,7 +4310,7 @@
      "ok": true,
      "val": "+25.0 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 16.6 → 16.6 ; médiane 122.7 sur 4 exercices)",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 15.9 → 15.9 ; médiane 122.7 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -4325,7 +4325,7 @@
     "g_source": "revenus forward",
     "vt_share": 0.7730492890524433,
     "value_g_moins5": 101.02197310423738,
-    "mos": 0.5473232497286369,
+    "mos": 0.6147825847252908,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.18685742516870363,
@@ -4338,20 +4338,20 @@
     "g": 0.25,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 16.63826,
+    "pe_fwd": 15.943178,
     "pe_med": 122.69767737167322,
     "pe_med_n": 4.0,
-    "pe_sortie": 16.63826,
+    "pe_sortie": 15.943178,
     "contraction": 0.0,
     "base": 0.25,
     "total": 0.25,
-    "prix_max": 241.0206798216402
+    "prix_max": 241.02068313065712
    },
    "prix_max": 159.01800155639648,
    "financiere": false,
    "cyclique": false,
    "sommet": 212.0240020751953,
-   "decote": 0.6229200504778447
+   "decote": 0.6386729839538172
   },
   "DASH": {
    "ticker": "DASH",
