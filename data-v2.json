@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:05:04+00:00",
+ "updated": "2026-12-11T15:36:55+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO"
@@ -4490,13 +4490,13 @@
   "NU": {
    "ticker": "NU",
    "name": "Nu Holdings Ltd.",
-   "price": 12.23,
+   "price": 12.79,
    "currency": "USD",
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "earn_date": "2027-02-24",
-   "journal": "2026-12-11 | NU | NON | 12.23 USD | Échec structurel : FCF TTM > 0, ROE moyen ≥ 15 % | +14.2 %/an",
-   "date": "2026-12-11T11:57:58+00:00",
+   "journal": "2026-12-11 | NU | NON | 12.79 USD | Échec structurel : FCF TTM > 0, ROE moyen ≥ 15 % | +14.2 %/an",
+   "date": "2026-12-11T15:36:55+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : FCF TTM > 0, ROE moyen ≥ 15 %",
    "checks": [
@@ -4522,7 +4522,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "59.18 Md$",
+     "val": "61.88 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -4567,7 +4567,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 35.6 % vs sommet 18.98",
+     "val": "décote 32.6 % vs sommet 18.98",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Financière : décote seule (DCF non fiable).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -4578,7 +4578,7 @@
      "ok": true,
      "val": "+14.2 %",
      "barre": "≥ +12 %/an",
-     "note": "g +14.2 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 11.7 → 11.7 ; médiane 28.3 sur 3 exercices)",
+     "note": "g +14.2 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 12.3 → 12.3 ; médiane 28.3 sur 3 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -4595,20 +4595,20 @@
     "g": 0.14163260289814783,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 11.729952,
+    "pe_fwd": 12.2670555,
     "pe_med": 28.33288094787273,
     "pe_med_n": 3.0,
-    "pe_sortie": 11.729952,
+    "pe_sortie": 12.2670555,
     "contraction": 0.0,
     "base": 0.14163260289814783,
     "total": 0.14163260289814783,
-    "prix_max": 29.077721394357894
+    "prix_max": 29.07772087395719
    },
    "prix_max": 14.235,
    "financiere": true,
    "cyclique": false,
    "sommet": 18.98,
-   "decote": 0.35563751317175973
+   "decote": 0.3261327713382508
   },
   "DLO": {
    "ticker": "DLO",
