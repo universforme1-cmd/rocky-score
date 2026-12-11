@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T11:41:20+00:00",
+ "updated": "2026-12-11T13:48:50+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -5784,6 +5784,70 @@
    "rendement_estime": 0.1390835837903579,
    "prix_a_payer": 70.11046697270095,
    "date": "2026-12-10T17:07:48+00:00"
+  },
+  "YETI": {
+   "ticker": "YETI",
+   "name": "YETI Holdings, Inc.",
+   "price": 34.79,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Consumer Cyclical",
+   "industry": "Leisure",
+   "cap": 2530322432.0,
+   "eps_ttm": 2.205387595999907,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 1.0377410882669413
+    },
+    {
+     "annee": 2023,
+     "eps": 1.954583615645459
+    },
+    {
+     "annee": 2024,
+     "eps": 2.1182798293121414
+    },
+    {
+     "annee": 2025,
+     "eps": 2.205387595999907
+    }
+   ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 41.310001373291016
+    },
+    {
+     "annee": 2023,
+     "prix": 51.779998779296875
+    },
+    {
+     "annee": 2024,
+     "prix": 38.5099983215332
+    },
+    {
+     "annee": 2025,
+     "prix": 44.16999816894531
+    },
+    {
+     "annee": 2026,
+     "prix": 34.790000915527344
+    }
+   ],
+   "regularite": 0.7308462157362456,
+   "cagr_hist": 0.2856772871378428,
+   "g_defaut": 0.1424964360197365,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 4.292983284492674,
+   "prix_5ans": 72.98071583637547,
+   "rendement_estime": 0.1597135675392709,
+   "prix_a_payer": 36.28431403926136,
+   "date": "2026-12-11T13:48:50+00:00"
   }
  }
 }
