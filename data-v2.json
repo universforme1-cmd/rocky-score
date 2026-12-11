@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T15:36:55+00:00",
+ "updated": "2026-12-11T15:39:47+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO"
@@ -4613,13 +4613,13 @@
   "DLO": {
    "ticker": "DLO",
    "name": "DLocal Limited",
-   "price": 12.01,
+   "price": 12.26,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Infrastructure",
    "earn_date": "2027-03-17",
-   "journal": "2026-12-11 | DLO | PASSE | 12.01 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +23.7 %/an",
-   "date": "2026-12-11T11:57:59+00:00",
+   "journal": "2026-12-11 | DLO | PASSE | 12.26 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +23.7 %/an",
+   "date": "2026-12-11T15:39:47+00:00",
    "verdict": "PASSE",
    "raison": "Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat.",
    "checks": [
@@ -4645,7 +4645,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "3.44 Md$",
+     "val": "3.51 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -4690,7 +4690,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 80.0 % · DCF 89.51 (prix -87 % vs DCF)",
+     "val": "décote 79.6 % · DCF 89.51 (prix -86 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -4701,7 +4701,7 @@
      "ok": true,
      "val": "+23.7 %",
      "barre": "≥ +12 %/an",
-     "note": "g +22.0 % + dividende 1.6 % + rachats nets 0.1 % + contraction +0.0 % (P/E 10.8 → 10.8 ; médiane 28.6 sur 4 exercices)",
+     "note": "g +22.0 % + dividende 1.5 % + rachats nets 0.1 % + contraction +0.0 % (P/E 11.0 → 11.0 ; médiane 28.6 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -4716,7 +4716,7 @@
     "g_source": "BPA historique",
     "vt_share": 0.7818221809287937,
     "value_g_moins5": 74.79825090958141,
-    "mos": 6.4529053051572784,
+    "mos": 6.300929258967285,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.30988695299169455,
@@ -4727,22 +4727,22 @@
    },
    "rendement": {
     "g": 0.22037451239951733,
-    "dy": 0.01582014987510408,
+    "dy": 0.015497553017944535,
     "bb": 0.0012377963932290736,
-    "pe_fwd": 10.783584,
+    "pe_fwd": 11.008055,
     "pe_med": 28.593732537204357,
     "pe_med_n": 4.0,
-    "pe_sortie": 10.783584,
+    "pe_sortie": 11.008055,
     "contraction": 0.0,
-    "base": 0.23743245866785048,
-    "total": 0.23743245866785048,
-    "prix_max": 51.997221178633914
+    "base": 0.23710986181069094,
+    "total": 0.23710986181069094,
+    "prix_max": 51.90229466972434
    },
-   "prix_max": 51.997221178633914,
+   "prix_max": 51.90229466972434,
    "financiere": false,
    "cyclique": false,
    "sommet": 60.00685501098633,
-   "decote": 0.7998561997991537
+   "decote": 0.7956900091205349
   },
   "AXTI": {
    "ticker": "AXTI",
