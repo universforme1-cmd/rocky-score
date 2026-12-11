@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:06:45+00:00",
+ "updated": "2026-12-11T17:04:52+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -5848,6 +5848,70 @@
    "rendement_estime": 0.1597135675392709,
    "prix_a_payer": 36.28431403926136,
    "date": "2026-12-11T13:48:50+00:00"
+  },
+  "SGHC": {
+   "ticker": "SGHC",
+   "name": "Super Group (SGHC) Limited",
+   "price": 11.11,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Consumer Cyclical",
+   "industry": "Gambling",
+   "cap": 5646102016.0,
+   "eps_ttm": 0.4289665824772635,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 0.39080044062362
+    },
+    {
+     "annee": 2023,
+     "eps": -0.0200827874756387
+    },
+    {
+     "annee": 2024,
+     "eps": 0.24433472058575623
+    },
+    {
+     "annee": 2025,
+     "eps": 0.4289665824772635
+    }
+   ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 2.7586960792541504
+    },
+    {
+     "annee": 2023,
+     "prix": 2.915022134780884
+    },
+    {
+     "annee": 2024,
+     "prix": 6.053169250488281
+    },
+    {
+     "annee": 2025,
+     "prix": 11.803827285766602
+    },
+    {
+     "annee": 2026,
+     "prix": 11.109999656677246
+    }
+   ],
+   "regularite": null,
+   "cagr_hist": null,
+   "g_defaut": 0.25,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 1.3091021193764145,
+   "prix_5ans": 22.254736029399048,
+   "rendement_estime": 0.14905727752208509,
+   "prix_a_payer": 11.064537004021846,
+   "date": "2026-12-11T17:04:52+00:00"
   }
  }
 }
