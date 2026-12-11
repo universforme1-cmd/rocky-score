@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:56:16+00:00",
+ "updated": "2026-12-11T15:49:14+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -8139,7 +8139,7 @@
   "DLO": {
    "ticker": "DLO",
    "name": "DLocal Limited",
-   "price": 12.01,
+   "price": 12.3,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Infrastructure",
@@ -8166,9 +8166,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "10.78x",
+     "val": "11.04x",
      "barre": "<= 20x",
-     "margin": "-46 % vs la barre de 20x."
+     "margin": "-45 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -8187,16 +8187,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-25.6 %",
+     "val": "-23.8 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -25.6 % (barre 25 % — passe) · marge sous le DCF +84.2 % (prix 12.01 vs valeur 76.08 USD — barre 20 % — passe)."
+     "margin": "Décote -23.8 % (barre 25 % — échoue) · marge sous le DCF +83.8 % (prix 12.30 vs valeur 76.08 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "3.44 Md$",
+     "val": "3.52 Md$",
      "barre": ">= 2 Md$",
-     "margin": "1.7x le plancher."
+     "margin": "1.8x le plancher."
     }
    ],
    "flags": [
@@ -8206,7 +8206,7 @@
    ],
    "dcf": {
     "value": 76.08416473050539,
-    "mos": 5.335067837677385,
+    "mos": 5.185704449634584,
     "implied": null,
     "implied_note": "< -20 %",
     "note": "Hypothèses : FCF 473 M$ en base, croissance prudente (min. des mesures) 17.5 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
@@ -8259,7 +8259,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-11T11:42:37+00:00",
+   "date": "2026-12-11T15:49:14+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
