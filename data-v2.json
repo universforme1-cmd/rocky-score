@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T16:05:40+00:00",
+ "updated": "2026-12-11T16:54:30+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO"
@@ -5946,6 +5946,140 @@
    "cyclique": true,
    "sommet": 1145.0,
    "decote": 0.5604017467248908
+  },
+  "SGHC": {
+   "ticker": "SGHC",
+   "name": "Super Group (SGHC) Limited",
+   "price": 11.12,
+   "currency": "USD",
+   "sector": "Consumer Cyclical",
+   "industry": "Gambling",
+   "earn_date": "2027-02-23",
+   "journal": "2026-12-11 | SGHC | NON | 11.12 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +8.6 %/an",
+   "date": "2026-12-11T16:54:30+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "113 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "5.65 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+0.5 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Gambling) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "44.6 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "+3.2 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +3.2 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +3.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 29.9 % · DCF 4.36 (prix +155 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "+8.6 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +3.2 % + dividende 5.4 % + rachats nets 0.0 % + contraction +0.0 % (P/E 12.5 → 12.5 ; médiane 24.8 sur 3 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 4.356056911915888,
+    "g": 0.031548072913644365,
+    "g_source": "BPA historique",
+    "vt_share": 0.7204626312085226,
+    "value_g_moins5": 3.713638641049833,
+    "mos": -0.6082682633169165,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.09295294800444709,
+     "BPA forward": 0.03483890836451464,
+     "FCF": 0.1728456463767718,
+     "BPA historique": 0.031548072913644365
+    }
+   },
+   "rendement": {
+    "g": 0.031548072913644365,
+    "dy": 0.053956834532374105,
+    "bb": 0.0,
+    "pe_fwd": 12.510688,
+    "pe_med": 24.774083516004396,
+    "pe_med_n": 3.0,
+    "pe_sortie": 12.510688,
+    "contraction": 0.0,
+    "base": 0.08550490744601846,
+    "total": 0.08550490744601846,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 15.86,
+   "decote": 0.2988650693568726
   }
  }
 }
