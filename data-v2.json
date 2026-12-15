@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T12:13:03+00:00",
+ "updated": "2026-12-15T14:00:03+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -10505,6 +10505,140 @@
    "cyclique": false,
    "sommet": 97.97000122070312,
    "decote": 0.38440339646280186
+  },
+  "COCO": {
+   "ticker": "COCO",
+   "name": "The Vita Coco Company, Inc.",
+   "price": 57.66,
+   "currency": "USD",
+   "sector": "Consumer Defensive",
+   "industry": "Beverages - Non-Alcoholic",
+   "earn_date": "2027-02-17",
+   "journal": "2026-12-15 | COCO | NON | 57.66 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +6.6 %/an",
+   "date": "2026-12-15T14:00:03+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "144 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "trésorerie nette",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "3.29 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+0.6 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Beverages - Non-Alcoholic) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "43.6 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": false,
+     "val": "+7.0 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +107.7 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +7.0 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 32.8 % · DCF 46.31 (prix +25 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "+6.6 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +7.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction -0.4 % (P/E 25.5 → 25.0 ; médiane 40.0 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 46.305068148026834,
+    "g": 0.06955102446746042,
+    "g_source": "BPA forward",
+    "vt_share": 0.7354496760315816,
+    "value_g_moins5": 37.931647749628155,
+    "mos": -0.19692909906301015,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.21350138682637576,
+     "BPA forward": 0.06955102446746042,
+     "FCF": null,
+     "BPA historique": 1.0767826961591171
+    }
+   },
+   "rendement": {
+    "g": 0.06955102446746042,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 25.456953,
+    "pe_med": 40.00184124126854,
+    "pe_med_n": 4.0,
+    "pe_sortie": 25.0,
+    "contraction": -0.0036160628752524016,
+    "base": 0.06955102446746042,
+    "total": 0.06593496159220802,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 85.83,
+   "decote": 0.3282069206571129
   }
  }
 }
