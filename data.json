@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T16:11:37+00:00",
+ "updated": "2026-12-15T20:01:34+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -11664,6 +11664,160 @@
    "ticker": "SGHX",
    "erreur": "'currentTradingPeriod'",
    "date": "2026-12-11T17:55:29+00:00"
+  },
+  "ONON": {
+   "ticker": "ONON",
+   "name": "On Holding AG",
+   "price": 28.185,
+   "currency": "USD",
+   "sector": "Consumer Cyclical",
+   "industry": "Footwear & Accessories",
+   "score": 6,
+   "verdict": "PAS ENCORE",
+   "fails": [
+    "Croissance revenus forward"
+   ],
+   "checks": [
+    {
+     "label": "Croissance BPA forward (parcours)",
+     "ok": true,
+     "val": "0y +88 % · +1y +13 %",
+     "barre": "plancher +10 % · parcours >= +20 %/an",
+     "margin": "Année la plus faible : +13 % (plancher +10 %) ; parcours composé : +45.8 %/an (barre +20 %/an). Moyenne du parcours : +50.5 % — à titre de référence seulement."
+    },
+    {
+     "label": "Croissance revenus forward",
+     "ok": false,
+     "val": "+19.2 %",
+     "barre": ">= +20 %/an",
+     "margin": "-0.8 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
+    },
+    {
+     "label": "P/E forward",
+     "ok": true,
+     "val": "13.66x",
+     "barre": "<= 20x",
+     "margin": "-32 % vs la barre de 20x."
+    },
+    {
+     "label": "FCF TTM",
+     "ok": true,
+     "val": "413 M$",
+     "barre": "> 0",
+     "margin": "Source : 4 derniers trimestres, OCF - capex (Yahoo)."
+    },
+    {
+     "label": "Dette nette / EBITDA",
+     "ok": true,
+     "val": "Cash net 606 M$",
+     "barre": "<= 2x",
+     "margin": "Aucune dette nette."
+    },
+    {
+     "label": "Ancre prix (décote ou DCF)",
+     "ok": true,
+     "val": "-44.8 %",
+     "barre": ">= 25 % ou >= 20 % sous le DCF",
+     "margin": "Décote -44.8 % (barre 25 % — passe) · marge sous le DCF +30.9 % (prix 28.18 vs valeur 40.79 USD — barre 20 % — passe)."
+    },
+    {
+     "label": "Capitalisation",
+     "ok": true,
+     "val": "9.43 Md$",
+     "barre": ">= 2 Md$",
+     "margin": "4.7x le plancher."
+    }
+   ],
+   "flags": [
+    "Qualité du reporting : résultats publiés le 2026-11-10 sans 10-Q/10-K déposé depuis (35 jours) — dépôt périodique en retard.",
+    "Bêta 2.08."
+   ],
+   "dcf": {
+    "value": 40.79386310216663,
+    "mos": 0.4473607628939731,
+    "implied": 0.09270305521458189,
+    "implied_note": null,
+    "note": "Hypothèses : FCF 413 M$ en base, croissance prudente (min. des mesures) 19.2 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
+   },
+   "rdca": {
+    "anchor": 59.880001068115234,
+    "buy": [
+     23.952000427246094,
+     29.341200523376465
+    ],
+    "sm": [
+     20.359200363159182,
+     23.952000427246094
+    ],
+    "add_hi": 44.31120079040527,
+    "zone": "Buy Zone",
+    "mult": "2X DCA"
+   },
+   "qualite": [
+    {
+     "label": "ROE",
+     "val": 0.23679,
+     "seuil": 0.15,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIC",
+     "val": 0.1986429632566746,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIIC",
+     "val": 0.4377625283320032,
+     "seuil": 0.1,
+     "lo": -0.1,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROCE",
+     "val": 0.20010573618821043,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    }
+   ],
+   "date": "2026-12-15T20:01:34+00:00",
+   "compounders": {
+    "verdict": "PAS ENCORE",
+    "rows": [
+     {
+      "label": "Rendement espéré >= 12 %/an",
+      "ok": true,
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 0.0 % = +25.0 %/an (barre 12 % ; croissance brute +45.8 %/an, plancher +7 %)."
+     },
+     {
+      "label": "ROIC soutenu >= 15 %",
+      "ok": true,
+      "det": "ROIC 16.6 % (moyenne sur 4 exercice(s)) — barre 15 %."
+     },
+     {
+      "label": "Intouchables (FCF, levier, cap)",
+      "ok": true,
+      "det": "FCF > 0, levier <= 2x, cap >= 2 Md$ : respectés."
+     },
+     {
+      "label": "Discipline du capital",
+      "ok": false,
+      "det": "Retour 0.0 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF n/d."
+     },
+     {
+      "label": "Ancre prix (comme le filtre principal)",
+      "ok": true,
+      "det": "Reprend le check 6 principal : décote >= 25 % ou >= 20 % sous le DCF."
+     }
+    ]
+   }
   }
  }
 }
