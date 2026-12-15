@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:00:03+00:00",
+ "updated": "2026-12-15T16:28:01+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -926,13 +926,13 @@
   "MLI": {
    "ticker": "MLI",
    "name": "Mueller Industries, Inc.",
-   "price": 51.06,
+   "price": 51.16,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Metal Fabrication",
    "earn_date": "2027-02-02",
-   "journal": "2026-12-12 | MLI | NON | 51.06 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +8.2 %/an",
-   "date": "2026-12-12T12:12:24+00:00",
+   "journal": "2026-12-15 | MLI | NON | 51.16 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +8.2 %/an",
+   "date": "2026-12-15T16:27:13+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
    "checks": [
@@ -958,7 +958,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "11.13 Md$",
+     "val": "11.15 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -1003,7 +1003,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 28.2 % · DCF 47.60 (prix +7 % vs DCF)",
+     "val": "décote 28.1 % · DCF 47.60 (prix +7 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -1029,7 +1029,7 @@
     "g_source": "FCF",
     "vt_share": 0.7068326955901261,
     "value_g_moins5": 39.471442452988505,
-    "mos": -0.06780165648214453,
+    "mos": -0.06962377990575253,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.10869982715575177,
@@ -1040,22 +1040,22 @@
    },
    "rendement": {
     "g": 0.06025169076009851,
-    "dy": 0.013709361535448491,
+    "dy": 0.013682564503518374,
     "bb": 0.008324674883529393,
-    "pe_fwd": 10.980645,
-    "pe_med": 11.597665648263273,
+    "pe_fwd": 11.002151,
+    "pe_med": 11.597666365639995,
     "pe_med_n": 4.0,
-    "pe_sortie": 10.980645,
+    "pe_sortie": 11.002151,
     "contraction": 0.0,
-    "base": 0.0822857271790764,
-    "total": 0.0822857271790764,
+    "base": 0.08225893014714628,
+    "total": 0.08225893014714628,
     "prix_max": null
    },
    "prix_max": null,
    "financiere": false,
    "cyclique": true,
    "sommet": 71.12,
-   "decote": 0.282058492688414
+   "decote": 0.2806524184476942
   },
   "GMED": {
    "ticker": "GMED",
@@ -1170,13 +1170,13 @@
   "CAT": {
    "ticker": "CAT",
    "name": "Caterpillar Inc.",
-   "price": 530.0,
+   "price": 533.82,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Farm & Heavy Construction Machinery",
    "earn_date": "2027-02-02",
-   "journal": "2026-12-12 | CAT | NON | 530.00 USD | Échec structurel : Dette nette / EBITDA ≤ 2× | +17.0 %/an",
-   "date": "2026-12-12T12:12:30+00:00",
+   "journal": "2026-12-15 | CAT | NON | 533.82 USD | Échec structurel : Dette nette / EBITDA ≤ 2× | +16.8 %/an",
+   "date": "2026-12-15T16:27:23+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Dette nette / EBITDA ≤ 2×",
    "checks": [
@@ -1202,7 +1202,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "242.52 Md$",
+     "val": "244.27 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -1247,7 +1247,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 50.6 % · DCF 354.99 (prix +49 % vs DCF)",
+     "val": "décote 50.3 % · DCF 350.90 (prix +52 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -1256,9 +1256,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": true,
-     "val": "+17.0 %",
+     "val": "+16.8 %",
      "barre": "≥ +12 %/an",
-     "note": "g +12.3 % + dividende 1.2 % + rachats nets 3.4 % + contraction +0.0 % (P/E 16.5 → 16.5 ; médiane 16.5 sur 4 exercices)",
+     "note": "g +12.3 % + dividende 1.2 % + rachats nets 3.4 % + contraction -0.1 % (P/E 16.6 → 16.5 ; médiane 16.5 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -1268,49 +1268,49 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 354.99320509800935,
-    "g": 0.11383473177201853,
+    "value": 350.89582983960196,
+    "g": 0.11151575692936366,
     "g_source": "revenus forward",
-    "vt_share": 0.7510503277320301,
-    "value_g_moins5": 273.5054452398006,
-    "mos": -0.33020149981507674,
+    "vt_share": 0.7502790988143864,
+    "value_g_moins5": 270.0598397764792,
+    "mos": -0.3426701325547902,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.11383473177201853,
-     "BPA forward": 0.12321478799408747,
+     "revenus forward": 0.11151575692936366,
+     "BPA forward": 0.12250263536662742,
      "FCF": 0.12987626741358516,
      "BPA historique": 0.137128756490271
     }
    },
    "rendement": {
-    "g": 0.12321478799408747,
-    "dy": 0.012301886792452829,
+    "g": 0.12250263536662742,
+    "dy": 0.012213854857442582,
     "bb": 0.034111607881085915,
-    "pe_fwd": 16.487349,
-    "pe_med": 16.53649649821159,
+    "pe_fwd": 16.62726,
+    "pe_med": 16.536494735614966,
     "pe_med_n": 4.0,
-    "pe_sortie": 16.487349,
-    "contraction": 0.0,
-    "base": 0.16962828266762622,
-    "total": 0.16962828266762622,
-    "prix_max": 685.6477019451407
+    "pe_sortie": 16.536494735614966,
+    "contraction": -0.0010941562782562642,
+    "base": 0.16882809810515592,
+    "total": 0.16773394182689966,
+    "prix_max": 681.9029157043643
    },
-   "prix_max": 685.6477019451407,
+   "prix_max": 681.9029157043643,
    "financiere": false,
    "cyclique": true,
    "sommet": 1073.46,
-   "decote": 0.5062694464628398
+   "decote": 0.5027108602090435
   },
   "CRDO": {
    "ticker": "CRDO",
    "name": "Credo Technology Group Holding Ltd",
-   "price": 88.39,
+   "price": 87.14,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductors",
    "earn_date": "2027-03-03",
-   "journal": "2026-12-12 | CRDO | NON | 88.39 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +25.0 %/an",
-   "date": "2026-12-12T12:12:20+00:00",
+   "journal": "2026-12-15 | CRDO | NON | 87.14 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-15T16:27:07+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 %",
    "checks": [
@@ -1336,7 +1336,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "16.71 Md$",
+     "val": "16.48 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -1381,7 +1381,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 71.4 % · DCF 86.45 (prix +2 % vs DCF)",
+     "val": "décote 71.8 % · DCF 86.45 (prix +1 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -1392,7 +1392,7 @@
      "ok": true,
      "val": "+25.0 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 9.0 → 9.0 ; médiane 104.8 sur 2 exercices)",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 8.9 → 8.9 ; médiane 104.8 sur 2 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -1409,11 +1409,11 @@
     "g_source": "revenus forward",
     "vt_share": 0.7889759589888494,
     "value_g_moins5": 72.38545856232518,
-    "mos": -0.021919800761986963,
+    "mos": -0.00788950182868986,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.5758602060304945,
-     "BPA forward": 0.757166816248755,
+     "revenus forward": 0.5756617737247101,
+     "BPA forward": 0.7571247597662631,
      "FCF": null,
      "BPA historique": null
     }
@@ -1422,31 +1422,31 @@
     "g": 0.25,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 9.002229,
+    "pe_fwd": 8.875345,
     "pe_med": 104.76419128162084,
     "pe_med_n": 2.0,
-    "pe_sortie": 9.002229,
+    "pe_sortie": 8.875345,
     "contraction": 0.0,
     "base": 0.25,
     "total": 0.25,
-    "prix_max": 492.4893269796616
+    "prix_max": 492.46577921945413
    },
    "prix_max": 231.5025,
    "financiere": false,
    "cyclique": true,
    "sommet": 308.67,
-   "decote": 0.7136424012699647
+   "decote": 0.7176920335633525
   },
   "MA": {
    "ticker": "MA",
    "name": "Mastercard Incorporated",
-   "price": 661.33,
+   "price": 647.93,
    "currency": "USD",
    "sector": "Financial Services",
    "industry": "Credit Services",
    "earn_date": "2027-01-28",
-   "journal": "2026-12-12 | MA | PAS ENCORE | 661.33 USD | Seul le prix bloque : Ancre prix, Rendement espéré ≥ 12 %/an | +10.2 %/an",
-   "date": "2026-12-12T12:11:58+00:00",
+   "journal": "2026-12-15 | MA | PAS ENCORE | 647.93 USD | Seul le prix bloque : Ancre prix, Rendement espéré ≥ 12 %/an | +10.8 %/an",
+   "date": "2026-12-15T16:26:36+00:00",
    "verdict": "PAS ENCORE",
    "raison": "Seul le prix bloque : Ancre prix, Rendement espéré ≥ 12 %/an",
    "checks": [
@@ -1472,7 +1472,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "576.13 Md$",
+     "val": "564.46 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -1508,16 +1508,16 @@
      "groupe": "Croissance",
      "label": "Croissance retenue g ≥ +7 %/an",
      "ok": true,
-     "val": "+10.0 %",
+     "val": "+10.2 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +17.2 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +10.0 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique +17.2 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +10.2 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": false,
-     "val": "décote 3.1 % vs sommet 682.16",
+     "val": "décote 5.0 % vs sommet 682.16",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Financière : décote seule (DCF non fiable).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -1526,9 +1526,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": false,
-     "val": "+10.2 %",
+     "val": "+10.8 %",
      "barre": "≥ +12 %/an",
-     "note": "g +10.0 % + dividende 0.6 % + rachats nets 2.2 % + contraction -2.6 % (P/E 28.5 → 25.0 ; médiane 34.4 sur 4 exercices)",
+     "note": "g +10.2 % + dividende 0.6 % + rachats nets 2.2 % + contraction -2.2 % (P/E 28.0 → 25.0 ; médiane 34.4 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -1541,34 +1541,34 @@
    ],
    "dcf": null,
    "rendement": {
-    "g": 0.1000277418610176,
-    "dy": 0.006048417582749913,
+    "g": 0.10153596203990989,
+    "dy": 0.006173506397296005,
     "bb": 0.022089052967942835,
-    "pe_fwd": 28.503601,
-    "pe_med": 34.41658035969451,
+    "pe_fwd": 27.975105,
+    "pe_med": 34.416582182507454,
     "pe_med_n": 4.0,
     "pe_sortie": 25.0,
-    "contraction": -0.025889878907343622,
-    "base": 0.12816521241171036,
-    "total": 0.10227533350436674,
-    "prix_max": 604.3128365912369
+    "contraction": -0.02223686989117679,
+    "base": 0.12979852140514875,
+    "total": 0.10756165151397196,
+    "prix_max": 608.2449610500466
    },
    "prix_max": 511.62,
    "financiere": true,
    "cyclique": false,
    "sommet": 682.16,
-   "decote": 0.03053535827371867
+   "decote": 0.0501788436730386
   },
   "SPGI": {
    "ticker": "SPGI",
    "name": "S&P Global Inc.",
-   "price": 459.89,
+   "price": 442.605,
    "currency": "USD",
    "sector": "Financial Services",
    "industry": "Financial Data & Stock Exchanges",
    "earn_date": "2027-02-09",
-   "journal": "2026-12-12 | SPGI | NON | 459.89 USD | Échec structurel : ROE moyen ≥ 15 % | +13.6 %/an",
-   "date": "2026-12-12T12:12:00+00:00",
+   "journal": "2026-12-15 | SPGI | NON | 442.61 USD | Échec structurel : ROE moyen ≥ 15 % | +13.6 %/an",
+   "date": "2026-12-15T16:26:38+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROE moyen ≥ 15 %",
    "checks": [
@@ -1594,7 +1594,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "133.32 Md$",
+     "val": "128.31 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -1630,16 +1630,16 @@
      "groupe": "Croissance",
      "label": "Croissance retenue g ≥ +7 %/an",
      "ok": true,
-     "val": "+9.6 %",
+     "val": "+9.5 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +14.9 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +9.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique +14.9 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +9.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": false,
-     "val": "décote 12.0 % vs sommet 522.47",
+     "val": "décote 15.3 % vs sommet 522.47",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Financière : décote seule (DCF non fiable).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -1650,7 +1650,7 @@
      "ok": true,
      "val": "+13.6 %",
      "barre": "≥ +12 %/an",
-     "note": "g +9.6 % + dividende 0.8 % + rachats nets 3.2 % + contraction +0.0 % (P/E 22.8 → 22.8 ; médiane 34.9 sur 4 exercices)",
+     "note": "g +9.5 % + dividende 0.9 % + rachats nets 3.2 % + contraction +0.0 % (P/E 21.9 → 21.9 ; médiane 34.9 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -1663,34 +1663,34 @@
    ],
    "dcf": null,
    "rendement": {
-    "g": 0.09582622958570797,
-    "dy": 0.008436800104372784,
+    "g": 0.09532622811544633,
+    "dy": 0.008766281447340178,
     "bb": 0.03158487210258909,
-    "pe_fwd": 22.795248,
-    "pe_med": 34.89132526624731,
+    "pe_fwd": 21.938486,
+    "pe_med": 34.89132424649195,
     "pe_med_n": 4.0,
-    "pe_sortie": 22.795248,
+    "pe_sortie": 21.938486,
     "contraction": 0.0,
-    "base": 0.13584790179266984,
-    "total": 0.13584790179266984,
-    "prix_max": 546.3092322000282
+    "base": 0.1356773816653756,
+    "total": 0.1356773816653756,
+    "prix_max": 545.8362163775142
    },
    "prix_max": 391.85193000000004,
    "financiere": true,
    "cyclique": false,
    "sommet": 522.46924,
-   "decote": 0.11977593168929912
+   "decote": 0.15285921904225408
   },
   "BKNG": {
    "ticker": "BKNG",
    "name": "Booking Holdings Inc.",
-   "price": 155.47,
+   "price": 147.6,
    "currency": "USD",
    "sector": "Consumer Cyclical",
    "industry": "Travel Services",
    "earn_date": "2027-02-24",
-   "journal": "2026-12-12 | BKNG | PASSE | 155.47 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +21.9 %/an",
-   "date": "2026-12-12T12:12:01+00:00",
+   "journal": "2026-12-15 | BKNG | PASSE | 147.60 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +22.0 %/an",
+   "date": "2026-12-15T16:26:40+00:00",
    "verdict": "PASSE",
    "raison": "Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat.",
    "checks": [
@@ -1716,7 +1716,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "115.62 Md$",
+     "val": "109.77 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -1761,7 +1761,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 31.9 % · DCF 245.39 (prix -37 % vs DCF)",
+     "val": "décote 35.4 % · DCF 245.39 (prix -40 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -1770,9 +1770,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": true,
-     "val": "+21.9 %",
+     "val": "+22.0 %",
      "barre": "≥ +12 %/an",
-     "note": "g +15.3 % + dividende 1.1 % + rachats nets 5.6 % + contraction +0.0 % (P/E 12.7 → 12.7 ; médiane 27.5 sur 4 exercices)",
+     "note": "g +15.3 % + dividende 1.1 % + rachats nets 5.6 % + contraction +0.0 % (P/E 12.0 → 12.0 ; médiane 27.5 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -1787,7 +1787,7 @@
     "g_source": "revenus forward",
     "vt_share": 0.7488166663472217,
     "value_g_moins5": 198.33478149926358,
-    "mos": 0.578406016628561,
+    "mos": 0.6625662832333494,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.10715792018344605,
@@ -1798,33 +1798,33 @@
    },
    "rendement": {
     "g": 0.15274359135874405,
-    "dy": 0.010805943268797838,
+    "dy": 0.011382113821138212,
     "bb": 0.055579774623149336,
-    "pe_fwd": 12.689668,
-    "pe_med": 27.531446955299764,
+    "pe_fwd": 12.047308,
+    "pe_med": 27.53144649397577,
     "pe_med_n": 4.0,
-    "pe_sortie": 12.689668,
+    "pe_sortie": 12.047308,
     "contraction": 0.0,
-    "base": 0.2191293092506912,
-    "total": 0.2191293092506912,
-    "prix_max": 516.2072016945913
+    "base": 0.2197054798030316,
+    "total": 0.2197054798030316,
+    "prix_max": 517.8611350068591
    },
    "prix_max": 196.31582672419393,
    "financiere": false,
    "cyclique": false,
    "sommet": 228.43978881835938,
-   "decote": 0.3194267916101965
+   "decote": 0.35387788281768195
   },
   "MSFT": {
    "ticker": "MSFT",
    "name": "Microsoft Corporation",
-   "price": 439.91,
+   "price": 428.52,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Infrastructure",
    "earn_date": "2027-01-27",
-   "journal": "2026-12-12 | MSFT | PAS ENCORE | 439.91 USD | Seul le prix bloque : Ancre prix | +13.4 %/an",
-   "date": "2026-12-12T12:12:03+00:00",
+   "journal": "2026-12-15 | MSFT | PAS ENCORE | 428.52 USD | Seul le prix bloque : Ancre prix | +13.5 %/an",
+   "date": "2026-12-15T16:26:42+00:00",
    "verdict": "PAS ENCORE",
    "raison": "Seul le prix bloque : Ancre prix",
    "checks": [
@@ -1850,7 +1850,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "3 266.86 Md$",
+     "val": "3 182.27 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -1888,14 +1888,14 @@
      "ok": true,
      "val": "+12.5 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +22.7 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +12.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique +22.8 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +12.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": false,
-     "val": "décote 21.3 % · DCF 114.86 (prix +283 % vs DCF)",
+     "val": "décote 23.4 % · DCF 114.86 (prix +273 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -1904,9 +1904,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": true,
-     "val": "+13.4 %",
+     "val": "+13.5 %",
      "barre": "≥ +12 %/an",
-     "note": "g +12.5 % + dividende 0.9 % + rachats nets 0.0 % + contraction +0.0 % (P/E 18.2 → 18.2 ; médiane 35.0 sur 4 exercices)",
+     "note": "g +12.5 % + dividende 0.9 % + rachats nets 0.0 % + contraction +0.0 % (P/E 17.7 → 17.7 ; médiane 35.0 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -1921,44 +1921,44 @@
     "g_source": "FCF",
     "vt_share": 0.7241136442364258,
     "value_g_moins5": 90.75245685894794,
-    "mos": -0.738910510737976,
+    "mos": -0.7319707896451577,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.2077955823626123,
-     "BPA forward": 0.12532922577719852,
+     "revenus forward": 0.20779560697227017,
+     "BPA forward": 0.12532713870336232,
      "FCF": 0.040443958087982956,
-     "BPA historique": 0.2274339312702487
+     "BPA historique": 0.22751296232763485
     }
    },
    "rendement": {
-    "g": 0.12532922577719852,
-    "dy": 0.00891091359596281,
-    "bb": 0.0001599330045435332,
-    "pe_fwd": 18.175276,
-    "pe_med": 34.96287727222867,
+    "g": 0.12532713870336232,
+    "dy": 0.009147764398394475,
+    "bb": 0.0002243057811551763,
+    "pe_fwd": 17.687113,
+    "pe_med": 34.96287525180679,
     "pe_med_n": 4.0,
-    "pe_sortie": 18.175276,
+    "pe_sortie": 17.687113,
     "contraction": 0.0,
-    "base": 0.13440007237770485,
-    "total": 0.13440007237770485,
-    "prix_max": 650.6081719489246
+    "base": 0.13469920888291198,
+    "total": 0.13469920888291198,
+    "prix_max": 652.2438562320559
    },
    "prix_max": 419.36249999999995,
    "financiere": false,
    "cyclique": false,
    "sommet": 559.15,
-   "decote": 0.2132522578914423
+   "decote": 0.2336224626665474
   },
   "HLNE": {
    "ticker": "HLNE",
    "name": "Hamilton Lane Incorporated",
-   "price": 77.48,
+   "price": 74.86,
    "currency": "USD",
    "sector": "Financial Services",
    "industry": "Asset Management",
    "earn_date": "2027-02-02",
-   "journal": "2026-12-12 | HLNE | NON | 77.48 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +9.0 %/an",
-   "date": "2026-12-12T12:12:04+00:00",
+   "journal": "2026-12-15 | HLNE | NON | 74.86 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +9.1 %/an",
+   "date": "2026-12-15T16:26:44+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
    "checks": [
@@ -1984,7 +1984,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "5.24 Md$",
+     "val": "5.06 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -2029,7 +2029,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 58.2 % vs sommet 185.29",
+     "val": "décote 59.6 % vs sommet 185.29",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Financière : décote seule (DCF non fiable).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -2038,9 +2038,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": false,
-     "val": "+9.0 %",
+     "val": "+9.1 %",
      "barre": "≥ +12 %/an",
-     "note": "g +5.9 % + dividende 3.1 % + rachats nets 0.0 % + contraction +0.0 % (P/E 10.3 → 10.3 ; médiane 26.3 sur 4 exercices)",
+     "note": "g +5.9 % + dividende 3.2 % + rachats nets 0.0 % + contraction +0.0 % (P/E 9.9 → 9.9 ; médiane 26.3 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -2054,33 +2054,33 @@
    "dcf": null,
    "rendement": {
     "g": 0.058763065320398766,
-    "dy": 0.03097573567372225,
+    "dy": 0.03205984504408228,
     "bb": 0.0,
-    "pe_fwd": 10.254917,
-    "pe_med": 26.278673278972207,
+    "pe_fwd": 9.908145,
+    "pe_med": 26.27867219673322,
     "pe_med_n": 4.0,
-    "pe_sortie": 10.254917,
+    "pe_sortie": 9.908145,
     "contraction": 0.0,
-    "base": 0.08973880099412102,
-    "total": 0.08973880099412102,
+    "base": 0.09082291036448105,
+    "total": 0.09082291036448105,
     "prix_max": null
    },
    "prix_max": null,
    "financiere": true,
    "cyclique": false,
    "sommet": 185.2942657470703,
-   "decote": 0.5818543024652394
+   "decote": 0.5959939737035084
   },
   "TSM": {
    "ticker": "TSM",
    "name": "Taiwan Semiconductor Manufacturing Company Limited",
-   "price": 330.97,
+   "price": 321.26,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductors",
    "earn_date": "2027-01-14",
-   "journal": "2026-12-12 | TSM | À VÉRIFIER | 330.97 USD | Données manquantes : Pas de cyclique au pic | -2.8 %/an",
-   "date": "2026-12-12T12:12:05+00:00",
+   "journal": "2026-12-15 | TSM | À VÉRIFIER | 321.26 USD | Données manquantes : Pas de cyclique au pic | -2.3 %/an",
+   "date": "2026-12-15T16:26:46+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -2106,7 +2106,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "1 716.57 Md$",
+     "val": "1 665.90 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -2151,7 +2151,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 32.1 % · DCF 8661.62 (prix -96 % vs DCF)",
+     "val": "décote 34.1 % · DCF 8661.62 (prix -96 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -2160,9 +2160,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": false,
-     "val": "-2.8 %",
+     "val": "-2.3 %",
      "barre": "≥ +12 %/an",
-     "note": "g +19.6 % + dividende 1.2 % + rachats nets 0.0 % + contraction -23.6 % (P/E 14.1 → 3.7 ; médiane 3.7 sur 4 exercices)",
+     "note": "g +19.6 % + dividende 1.3 % + rachats nets 0.0 % + contraction -23.1 % (P/E 13.7 → 3.7 ; médiane 3.7 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -2177,10 +2177,10 @@
     "g_source": "BPA historique",
     "vt_share": 0.7754422924191934,
     "value_g_moins5": 7227.658761391375,
-    "mos": 25.170396859530396,
+    "mos": 25.961390302554864,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.3808918978279676,
+     "revenus forward": 0.38088586877412256,
      "BPA forward": 0.23187547030359745,
      "FCF": 0.23961669846341938,
      "BPA historique": 0.19571656345201882
@@ -2188,33 +2188,33 @@
    },
    "rendement": {
     "g": 0.19571656345201882,
-    "dy": 0.01217633018098317,
+    "dy": 0.01254435659590363,
     "bb": 0.0,
-    "pe_fwd": 14.134781,
-    "pe_med": 3.6810605752031424,
+    "pe_fwd": 13.717532,
+    "pe_med": 3.6810604044033886,
     "pe_med_n": 4.0,
-    "pe_sortie": 3.6810605752031424,
-    "contraction": -0.235923617275833,
-    "base": 0.20789289363300198,
-    "total": -0.028030723642831018,
-    "prix_max": 136.53478574202418
+    "pe_sortie": 3.6810604044033886,
+    "contraction": -0.23133095424260042,
+    "base": 0.20826092004792246,
+    "total": -0.023070034194677957,
+    "prix_max": 136.8361243702526
    },
-   "prix_max": 136.53478574202418,
+   "prix_max": 136.8361243702526,
    "financiere": false,
    "cyclique": true,
    "sommet": 487.47,
-   "decote": 0.32104539766549733
+   "decote": 0.34096457217880083
   },
   "FIX": {
    "ticker": "FIX",
    "name": "Comfort Systems USA, Inc.",
-   "price": 1098.47,
+   "price": 1112.37,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Engineering & Construction",
    "earn_date": "2027-02-18",
-   "journal": "2026-12-12 | FIX | À VÉRIFIER | 1098.47 USD | Données manquantes : Pas de cyclique au pic | +21.4 %/an",
-   "date": "2026-12-12T12:12:06+00:00",
+   "journal": "2026-12-15 | FIX | À VÉRIFIER | 1112.37 USD | Données manquantes : Pas de cyclique au pic | +21.4 %/an",
+   "date": "2026-12-15T16:26:48+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -2240,7 +2240,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "38.43 Md$",
+     "val": "38.92 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -2285,7 +2285,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 47.0 % · DCF 2135.02 (prix -49 % vs DCF)",
+     "val": "décote 46.4 % · DCF 2131.92 (prix -48 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -2296,7 +2296,7 @@
      "ok": true,
      "val": "+21.4 %",
      "barre": "≥ +12 %/an",
-     "note": "g +20.5 % + dividende 0.4 % + rachats nets 0.5 % + contraction +0.0 % (P/E 16.4 → 16.4 ; médiane 25.6 sur 4 exercices)",
+     "note": "g +20.5 % + dividende 0.4 % + rachats nets 0.5 % + contraction +0.0 % (P/E 16.6 → 16.6 ; médiane 25.6 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -2306,49 +2306,49 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 2135.0234739021266,
-    "g": 0.20498693616041663,
+    "value": 2131.924493297851,
+    "g": 0.2045964883661322,
     "g_source": "BPA forward",
-    "vt_share": 0.7778883895169549,
-    "value_g_moins5": 1768.1218373448557,
-    "mos": 0.9436338488098233,
+    "vt_share": 0.7777865394234824,
+    "value_g_moins5": 1765.4846648014484,
+    "mos": 0.9165605808299855,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.2679967306134776,
-     "BPA forward": 0.20498693616041663,
+     "BPA forward": 0.2045964883661322,
      "FCF": 0.5971458976318065,
      "BPA historique": 0.6168339672104521
     }
    },
    "rendement": {
-    "g": 0.20498693616041663,
-    "dy": 0.0036414285324132658,
+    "g": 0.2045964883661322,
+    "dy": 0.0035959258160504154,
     "bb": 0.005472684315095178,
-    "pe_fwd": 16.350235,
-    "pe_med": 25.591495901744736,
+    "pe_fwd": 16.55713,
+    "pe_med": 25.59149466632868,
     "pe_med_n": 4.0,
-    "pe_sortie": 16.350235,
+    "pe_sortie": 16.55713,
     "contraction": 0.0,
-    "base": 0.21410104900792506,
-    "total": 0.21410104900792506,
-    "prix_max": 2752.995023363409
+    "base": 0.2136650984972778,
+    "total": 0.2136650984972778,
+    "prix_max": 2746.380432433329
    },
-   "prix_max": 1708.0187791217013,
+   "prix_max": 1705.5395946382807,
    "financiere": false,
    "cyclique": true,
    "sommet": 2073.99,
-   "decote": 0.4703590663407248
+   "decote": 0.46365700895375583
   },
   "FLEX": {
    "ticker": "FLEX",
    "name": "Flex Ltd.",
-   "price": 70.91,
+   "price": 74.92,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Electronic Components",
    "earn_date": "2027-01-27",
-   "journal": "2026-12-12 | FLEX | NON | 70.91 USD | Échec structurel : ROIC moyen ≥ 15 % | +17.6 %/an",
-   "date": "2026-12-12T12:12:08+00:00",
+   "journal": "2026-12-15 | FLEX | NON | 74.92 USD | Échec structurel : ROIC moyen ≥ 15 % | +17.6 %/an",
+   "date": "2026-12-15T16:26:50+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -2374,7 +2374,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "26.20 Md$",
+     "val": "27.68 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -2412,14 +2412,14 @@
      "ok": true,
      "val": "+11.0 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +11.0 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +68.9 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "note": "Historique +11.0 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +69.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 57.5 % · DCF 50.18 (prix +41 % vs DCF)",
+     "val": "décote 55.1 % · DCF 50.18 (prix +49 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -2430,7 +2430,7 @@
      "ok": true,
      "val": "+17.6 %",
      "barre": "≥ +12 %/an",
-     "note": "g +11.0 % + dividende 0.0 % + rachats nets 6.7 % + contraction +0.0 % (P/E 9.0 → 9.0 ; médiane 13.3 sur 4 exercices)",
+     "note": "g +11.0 % + dividende 0.0 % + rachats nets 6.7 % + contraction +0.0 % (P/E 9.4 → 9.4 ; médiane 13.3 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -2445,11 +2445,11 @@
     "g_source": "BPA historique",
     "vt_share": 0.7496176436441708,
     "value_g_moins5": 39.35894149764318,
-    "mos": -0.2924107681126673,
+    "mos": -0.33028360340188534,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.3187985255540853,
-     "BPA forward": 0.6890212719628068,
+     "BPA forward": 0.6950859998131629,
      "FCF": 0.4947494260835692,
      "BPA historique": 0.10953835689778191
     }
@@ -2458,31 +2458,31 @@
     "g": 0.10953835689778191,
     "dy": 0.0,
     "bb": 0.06690146444463607,
-    "pe_fwd": 9.04085,
+    "pe_fwd": 9.379279,
     "pe_med": 13.260238233160525,
     "pe_med_n": 4.0,
-    "pe_sortie": 9.04085,
+    "pe_sortie": 9.379279,
     "contraction": 0.0,
     "base": 0.17643982134241798,
     "total": 0.17643982134241798,
-    "prix_max": 139.0597769817768
+    "prix_max": 141.62229271761518
    },
    "prix_max": 125.14500000000001,
    "financiere": false,
    "cyclique": false,
    "sommet": 166.86,
-   "decote": 0.5750329617643535
+   "decote": 0.551000839026729
   },
   "NFLX": {
    "ticker": "NFLX",
    "name": "Netflix, Inc.",
-   "price": 61.89,
+   "price": 58.455,
    "currency": "USD",
    "sector": "Communication Services",
    "industry": "Entertainment",
-   "earn_date": "2027-01-19",
-   "journal": "2026-12-12 | NFLX | NON | 61.89 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +6.0 %/an",
-   "date": "2026-12-12T12:12:09+00:00",
+   "earn_date": "2027-01-21",
+   "journal": "2026-12-15 | NFLX | NON | 58.45 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +6.0 %/an",
+   "date": "2026-12-15T16:26:52+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
    "checks": [
@@ -2508,7 +2508,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "254.14 Md$",
+     "val": "240.04 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -2553,7 +2553,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 53.8 % · DCF 40.65 (prix +52 % vs DCF)",
+     "val": "décote 56.3 % · DCF 40.62 (prix +44 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -2564,7 +2564,7 @@
      "ok": false,
      "val": "+6.0 %",
      "barre": "≥ +12 %/an",
-     "note": "g +4.2 % + dividende 0.0 % + rachats nets 1.8 % + contraction +0.0 % (P/E 16.5 → 16.5 ; médiane 37.5 sur 4 exercices)",
+     "note": "g +4.2 % + dividende 0.0 % + rachats nets 1.8 % + contraction +0.0 % (P/E 15.6 → 15.6 ; médiane 37.5 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -2574,49 +2574,49 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 40.65151776477101,
-    "g": 0.042113237609042065,
+    "value": 40.62426252981353,
+    "g": 0.04196346446105115,
     "g_source": "BPA forward",
-    "vt_share": 0.7247887403180895,
-    "value_g_moins5": 32.33073167981996,
-    "mos": -0.34316500622441415,
+    "vt_share": 0.7247282962117962,
+    "value_g_moins5": 32.30804302377371,
+    "mos": -0.3050335723237785,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.10568031094601382,
-     "BPA forward": 0.042113237609042065,
+     "BPA forward": 0.04196346446105115,
      "FCF": 0.8013844914210326,
      "BPA historique": 0.37128254707821573
     }
    },
    "rendement": {
-    "g": 0.042113237609042065,
+    "g": 0.04196346446105115,
     "dy": 0.0,
     "bb": 0.017621463629889145,
-    "pe_fwd": 16.466106,
+    "pe_fwd": 15.557012,
     "pe_med": 37.50551132944511,
     "pe_med_n": 4.0,
-    "pe_sortie": 16.466106,
+    "pe_sortie": 15.557012,
     "contraction": 0.0,
-    "base": 0.05973470123893121,
-    "total": 0.05973470123893121,
+    "base": 0.05958492809094029,
+    "total": 0.05958492809094029,
     "prix_max": null
    },
    "prix_max": null,
    "financiere": false,
    "cyclique": false,
    "sommet": 133.91299438476562,
-   "decote": 0.5378342461510904
+   "decote": 0.5634852295809014
   },
   "SE": {
    "ticker": "SE",
    "name": "Sea Limited",
-   "price": 73.3,
+   "price": 73.44,
    "currency": "USD",
    "sector": "Consumer Cyclical",
    "industry": "Internet Retail",
    "earn_date": "2027-03-02",
-   "journal": "2026-12-12 | SE | NON | 73.30 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
-   "date": "2026-12-12T12:12:11+00:00",
+   "journal": "2026-12-15 | SE | NON | 73.44 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-15T16:26:53+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -2642,7 +2642,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "44.90 Md$",
+     "val": "44.98 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -2687,7 +2687,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 78.7 % · DCF 292.49 (prix -75 % vs DCF)",
+     "val": "décote 78.6 % · DCF 291.75 (prix -75 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -2710,15 +2710,15 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 292.48998134728447,
-    "g": 0.22448307837614756,
+    "value": 291.74605493945637,
+    "g": 0.2237875152579365,
     "g_source": "revenus forward",
-    "vt_share": 0.7828466314555161,
-    "value_g_moins5": 242.97027706938286,
-    "mos": 2.99031352451957,
+    "vt_share": 0.7826739486572651,
+    "value_g_moins5": 242.33574154557212,
+    "mos": 2.9725770008095913,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.22448307837614756,
+     "revenus forward": 0.2237875152579365,
      "BPA forward": 0.3038473781894533,
      "FCF": null,
      "BPA historique": null
@@ -2728,31 +2728,31 @@
     "g": 0.25,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 15.509782,
+    "pe_fwd": 15.539405,
     "pe_med": 140.67483404495042,
     "pe_med_n": 3.0,
-    "pe_sortie": 15.509782,
+    "pe_sortie": 15.539405,
     "contraction": 0.0,
     "base": 0.25,
     "total": 0.25,
-    "prix_max": 237.0511282276161
+    "prix_max": 237.05112897266827
    },
-   "prix_max": 237.0511282276161,
+   "prix_max": 237.05112897266827,
    "financiere": false,
    "cyclique": false,
    "sommet": 343.57000732421875,
-   "decote": 0.7866519240987513
+   "decote": 0.7862444380056248
   },
   "VRT": {
    "ticker": "VRT",
    "name": "Vertiv Holdings Co",
-   "price": 172.29,
+   "price": 172.435,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Electrical Equipment & Parts",
    "earn_date": "2027-02-10",
-   "journal": "2026-12-12 | VRT | NON | 172.29 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.2 %/an",
-   "date": "2026-12-12T12:12:12+00:00",
+   "journal": "2026-12-15 | VRT | NON | 172.44 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.2 %/an",
+   "date": "2026-12-15T16:26:56+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -2778,7 +2778,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "66.34 Md$",
+     "val": "66.40 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -2823,7 +2823,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 54.7 % · DCF 286.73 (prix -40 % vs DCF)",
+     "val": "décote 54.6 % · DCF 286.73 (prix -40 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -2834,7 +2834,7 @@
      "ok": true,
      "val": "+25.2 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.2 % + rachats nets 0.0 % + contraction +0.0 % (P/E 17.4 → 17.4 ; médiane 56.7 sur 4 exercices)",
+     "note": "g +25.0 % + dividende 0.2 % + rachats nets 0.0 % + contraction +0.0 % (P/E 17.5 → 17.5 ; médiane 56.7 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -2849,7 +2849,7 @@
     "g_source": "revenus forward",
     "vt_share": 0.7889759589888495,
     "value_g_moins5": 237.68424240860023,
-    "mos": 0.6642457268147839,
+    "mos": 0.6628462682919309,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.3311564976406154,
@@ -2860,33 +2860,33 @@
    },
    "rendement": {
     "g": 0.25,
-    "dy": 0.0016832085437344013,
+    "dy": 0.0016817931394438482,
     "bb": 0.0,
-    "pe_fwd": 17.449085,
-    "pe_med": 56.72241212290852,
+    "pe_fwd": 17.46377,
+    "pe_med": 56.72240742464524,
     "pe_med_n": 4.0,
-    "pe_sortie": 17.449085,
+    "pe_sortie": 17.46377,
     "contraction": 0.0,
-    "base": 0.2516832085437344,
-    "total": 0.2516832085437344,
-    "prix_max": 500.07647444755435
+    "base": 0.25168179313944383,
+    "total": 0.25168179313944383,
+    "prix_max": 500.0724051340693
    },
    "prix_max": 284.95125,
    "financiere": false,
    "cyclique": false,
    "sommet": 379.935,
-   "decote": 0.5465276955268665
+   "decote": 0.5461460512982483
   },
   "SYK": {
    "ticker": "SYK",
    "name": "Stryker Corporation",
-   "price": 300.61,
+   "price": 292.73,
    "currency": "USD",
    "sector": "Healthcare",
    "industry": "Medical Devices",
    "earn_date": "2027-01-28",
-   "journal": "2026-12-12 | SYK | NON | 300.61 USD | Échec structurel : ROIC moyen ≥ 15 % | +12.1 %/an",
-   "date": "2026-12-12T12:12:14+00:00",
+   "journal": "2026-12-15 | SYK | NON | 292.73 USD | Échec structurel : ROIC moyen ≥ 15 % | +12.1 %/an",
+   "date": "2026-12-15T16:26:58+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -2912,7 +2912,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "114.44 Md$",
+     "val": "111.44 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -2950,14 +2950,14 @@
      "ok": true,
      "val": "+10.9 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +10.9 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +31.7 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "note": "Historique +10.9 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +33.4 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
-     "ok": false,
-     "val": "décote 23.0 % · DCF 178.29 (prix +69 % vs DCF)",
+     "ok": true,
+     "val": "décote 25.0 % · DCF 178.01 (prix +64 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -2968,7 +2968,7 @@
      "ok": true,
      "val": "+12.1 %",
      "barre": "≥ +12 %/an",
-     "note": "g +10.9 % + dividende 1.2 % + rachats nets 0.0 % + contraction +0.0 % (P/E 18.5 → 18.5 ; médiane 39.4 sur 4 exercices)",
+     "note": "g +10.9 % + dividende 1.3 % + rachats nets 0.0 % + contraction +0.0 % (P/E 18.0 → 18.0 ; médiane 39.4 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -2978,49 +2978,49 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 178.2949289055663,
-    "g": 0.07113289748140539,
+    "value": 178.0107697261968,
+    "g": 0.07080796840931813,
     "g_source": "revenus forward",
-    "vt_share": 0.736040063129874,
-    "value_g_moins5": 138.21354310196176,
-    "mos": -0.4068895615396484,
+    "vt_share": 0.7359190023383245,
+    "value_g_moins5": 137.9759838625434,
+    "mos": -0.39189434042907534,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.07113289748140539,
-     "BPA forward": 0.31662912282516076,
+     "revenus forward": 0.07080796840931813,
+     "BPA forward": 0.3337030908062819,
      "FCF": 0.28131752716983227,
      "BPA historique": 0.10872249768404418
     }
    },
    "rendement": {
     "g": 0.10872249768404418,
-    "dy": 0.01224177505738332,
+    "dy": 0.012571311447408876,
     "bb": 0.0,
-    "pe_fwd": 18.455805,
+    "pe_fwd": 17.983522,
     "pe_med": 39.440452799749565,
     "pe_med_n": 4.0,
-    "pe_sortie": 18.455805,
+    "pe_sortie": 17.983522,
     "contraction": 0.0,
-    "base": 0.1209642727414275,
-    "total": 0.1209642727414275,
-    "prix_max": 409.17146705629983
+    "base": 0.12129380913145306,
+    "total": 0.12129380913145306,
+    "prix_max": 409.5847523334797
    },
    "prix_max": 292.8046646118164,
    "financiere": false,
    "cyclique": false,
    "sommet": 390.4062194824219,
-   "decote": 0.2300071438448612
+   "decote": 0.2501912485203627
   },
   "VEEV": {
    "ticker": "VEEV",
    "name": "Veeva Systems Inc.",
-   "price": 264.62,
+   "price": 268.14,
    "currency": "USD",
    "sector": "Healthcare",
    "industry": "Health Information Services",
    "earn_date": "2027-03-10",
-   "journal": "2026-12-12 | VEEV | NON | 264.62 USD | Échec structurel : ROIC moyen ≥ 15 % | +21.1 %/an",
-   "date": "2026-12-12T12:12:15+00:00",
+   "journal": "2026-12-15 | VEEV | NON | 268.14 USD | Échec structurel : ROIC moyen ≥ 15 % | +20.8 %/an",
+   "date": "2026-12-15T16:27:00+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -3046,7 +3046,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "43.34 Md$",
+     "val": "43.91 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -3091,7 +3091,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": false,
-     "val": "décote 20.5 % · DCF 266.03 (prix -1 % vs DCF)",
+     "val": "décote 19.4 % · DCF 266.03 (prix +1 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -3100,9 +3100,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": true,
-     "val": "+21.1 %",
+     "val": "+20.8 %",
      "barre": "≥ +12 %/an",
-     "note": "g +21.7 % + dividende 0.0 % + rachats nets 0.0 % + contraction -0.6 % (P/E 25.8 → 25.0 ; médiane 54.2 sur 4 exercices)",
+     "note": "g +21.7 % + dividende 0.0 % + rachats nets 0.0 % + contraction -0.9 % (P/E 26.1 → 25.0 ; médiane 54.2 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -3117,7 +3117,7 @@
     "g_source": "revenus forward",
     "vt_share": 0.7539321458013643,
     "value_g_moins5": 225.38139763325023,
-    "mos": 0.00533036165169487,
+    "mos": -0.007867083239085804,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.12263047944483252,
@@ -3130,31 +3130,31 @@
     "g": 0.2165907291391267,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 25.755953,
+    "pe_fwd": 26.098562,
     "pe_med": 54.22143882315776,
     "pe_med_n": 4.0,
     "pe_sortie": 25.0,
-    "contraction": -0.005940278360084816,
+    "contraction": -0.008563996690738929,
     "base": 0.2165907291391267,
-    "total": 0.21065045077904188,
-    "prix_max": 426.8372712238029
+    "total": 0.20802673244838776,
+    "prix_max": 426.83725645118943
    },
    "prix_max": 249.5324935913086,
    "financiere": false,
    "cyclique": false,
    "sommet": 332.7099914550781,
-   "decote": 0.2046526801232884
+   "decote": 0.19407289565512265
   },
   "STRL": {
    "ticker": "STRL",
    "name": "Sterling Infrastructure, Inc.",
-   "price": 286.42,
+   "price": 293.2,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Engineering & Construction",
    "earn_date": "2027-02-24",
-   "journal": "2026-12-12 | STRL | À VÉRIFIER | 286.42 USD | Données manquantes : Pas de cyclique au pic | +25.0 %/an",
-   "date": "2026-12-12T12:12:16+00:00",
+   "journal": "2026-12-15 | STRL | À VÉRIFIER | 293.20 USD | Données manquantes : Pas de cyclique au pic | +25.0 %/an",
+   "date": "2026-12-15T16:27:02+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -3180,7 +3180,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "8.74 Md$",
+     "val": "8.94 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -3225,7 +3225,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 71.5 % · DCF 507.51 (prix -44 % vs DCF)",
+     "val": "décote 70.8 % · DCF 507.51 (prix -42 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -3236,7 +3236,7 @@
      "ok": true,
      "val": "+25.0 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 10.3 → 10.3 ; médiane 19.8 sur 4 exercices)",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 10.5 → 10.5 ; médiane 19.8 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -3251,7 +3251,7 @@
     "g_source": "revenus forward",
     "vt_share": 0.784081452698221,
     "value_g_moins5": 419.64994770670404,
-    "mos": 0.7718993410061077,
+    "mos": 0.7309256795735655,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.2294930628246621,
@@ -3264,31 +3264,31 @@
     "g": 0.25,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 10.265004,
+    "pe_fwd": 10.507993,
     "pe_med": 19.83903910473775,
     "pe_med_n": 4.0,
-    "pe_sortie": 10.265004,
+    "pe_sortie": 10.507993,
     "contraction": 0.0,
     "base": 0.25,
     "total": 0.25,
-    "prix_max": 1110.627922200023
+    "prix_max": 1110.627854943124
    },
    "prix_max": 754.26,
    "financiere": false,
    "cyclique": true,
    "sommet": 1005.68,
-   "decote": 0.7151976771935407
+   "decote": 0.7084559700898894
   },
   "RDDT": {
    "ticker": "RDDT",
    "name": "Reddit, Inc.",
-   "price": 94.78,
+   "price": 94.2801,
    "currency": "USD",
    "sector": "Communication Services",
    "industry": "Internet Content & Information",
    "earn_date": "2027-02-04",
-   "journal": "2026-12-12 | RDDT | NON | 94.78 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +17.2 %/an",
-   "date": "2026-12-12T12:12:17+00:00",
+   "journal": "2026-12-15 | RDDT | NON | 94.28 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +17.1 %/an",
+   "date": "2026-12-15T16:27:04+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 %",
    "checks": [
@@ -3314,7 +3314,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "18.30 Md$",
+     "val": "18.20 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -3350,16 +3350,16 @@
      "groupe": "Croissance",
      "label": "Croissance retenue g ≥ +7 %/an",
      "ok": null,
-     "val": "+17.2 % (une seule mesure, non concluant)",
+     "val": "+17.1 % (une seule mesure, non concluant)",
      "barre": "≥ +7 %/an",
-     "note": "Historique n/d (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans) : base négative, non significatif) · Consensus +17.2 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique n/d (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans) : base négative, non significatif) · Consensus +17.1 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 64.0 % · DCF 234.58 (prix -60 % vs DCF)",
+     "val": "décote 64.2 % · DCF 233.91 (prix -60 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -3368,9 +3368,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": true,
-     "val": "+17.2 %",
+     "val": "+17.1 %",
      "barre": "≥ +12 %/an",
-     "note": "g +17.2 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 10.4 → 10.4 ; médiane 82.8 sur 1 exercices)",
+     "note": "g +17.1 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 10.4 → 10.4 ; médiane 82.8 sur 1 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -3382,49 +3382,49 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 234.58288982150268,
-    "g": 0.17190147249011067,
+    "value": 233.90917988453845,
+    "g": 0.17109315755556742,
     "g_source": "BPA forward",
-    "vt_share": 0.7688821912632148,
-    "value_g_moins5": 196.10326672990712,
-    "mos": 1.4750252144070761,
+    "vt_share": 0.7686523034723532,
+    "value_g_moins5": 195.53231485418516,
+    "mos": 1.4810026706010966,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.27632391880166796,
-     "BPA forward": 0.17190147249011067,
+     "revenus forward": 0.27470748973361037,
+     "BPA forward": 0.17109315755556742,
      "FCF": null,
      "BPA historique": null
     }
    },
    "rendement": {
-    "g": 0.17190147249011067,
+    "g": 0.17109315755556742,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 10.414938,
+    "pe_fwd": 10.360005,
     "pe_med": 82.83675356247842,
     "pe_med_n": 1.0,
-    "pe_sortie": 10.414938,
+    "pe_sortie": 10.360005,
     "contraction": 0.0,
-    "base": 0.17190147249011067,
-    "total": 0.17190147249011067,
-    "prix_max": 296.9837342419907
+    "base": 0.17109315755556742,
+    "total": 0.17109315755556742,
+    "prix_max": 295.7210140225261
    },
    "prix_max": 197.625,
    "financiere": false,
    "cyclique": false,
    "sommet": 263.5,
-   "decote": 0.640303605313093
+   "decote": 0.6422007590132828
   },
   "DELL": {
    "ticker": "DELL",
    "name": "Dell Technologies Inc.",
-   "price": 300.8,
+   "price": 301.795,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Computer Hardware",
    "earn_date": "2027-02-25",
-   "journal": "2026-12-12 | DELL | À VÉRIFIER | 300.80 USD | Données manquantes : Pas de cyclique au pic | +16.0 %/an",
-   "date": "2026-12-12T12:12:18+00:00",
+   "journal": "2026-12-15 | DELL | À VÉRIFIER | 301.80 USD | Données manquantes : Pas de cyclique au pic | +17.3 %/an",
+   "date": "2026-12-15T16:27:06+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -3450,7 +3450,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "187.56 Md$",
+     "val": "188.18 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -3486,16 +3486,16 @@
      "groupe": "Croissance",
      "label": "Croissance retenue g ≥ +7 %/an",
      "ok": true,
-     "val": "+12.1 %",
+     "val": "+13.4 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +38.7 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +12.1 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique +38.7 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +13.4 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 49.5 % · DCF 518.57 (prix -42 % vs DCF)",
+     "val": "décote 49.3 % · DCF 551.10 (prix -45 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -3504,9 +3504,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": true,
-     "val": "+16.0 %",
+     "val": "+17.3 %",
      "barre": "≥ +12 %/an",
-     "note": "g +12.1 % + dividende 0.8 % + rachats nets 3.1 % + contraction +0.0 % (P/E 8.6 → 8.6 ; médiane 13.9 sur 4 exercices)",
+     "note": "g +13.4 % + dividende 0.8 % + rachats nets 3.1 % + contraction +0.0 % (P/E 8.7 → 8.7 ; médiane 13.9 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -3516,49 +3516,49 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 518.5661110755317,
-    "g": 0.12060214897026267,
+    "value": 551.097819592641,
+    "g": 0.13375300152433112,
     "g_source": "BPA forward",
-    "vt_share": 0.7532736255629946,
-    "value_g_moins5": 407.3738799180862,
-    "mos": 0.7239564862883368,
+    "vt_share": 0.7574802008227174,
+    "value_g_moins5": 434.78478517426515,
+    "mos": 0.8260667658266074,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.22013092630464937,
-     "BPA forward": 0.12060214897026267,
+     "revenus forward": 0.2210477658268888,
+     "BPA forward": 0.13375300152433112,
      "FCF": 1.4780522476860227,
      "BPA historique": 0.38735806583804067
     }
    },
    "rendement": {
-    "g": 0.12060214897026267,
-    "dy": 0.008377659574468085,
+    "g": 0.13375300152433112,
+    "dy": 0.008350038933713283,
     "bb": 0.03084290206067375,
-    "pe_fwd": 8.603838,
+    "pe_fwd": 8.676883,
     "pe_med": 13.906878894512282,
     "pe_med_n": 4.0,
-    "pe_sortie": 8.603838,
+    "pe_sortie": 8.676883,
     "contraction": 0.0,
-    "base": 0.1598227106054045,
-    "total": 0.1598227106054045,
-    "prix_max": 595.7418806561561
+    "base": 0.17294594251871814,
+    "total": 0.17294594251871814,
+    "prix_max": 634.8982444637927
    },
    "prix_max": 446.6325,
    "financiere": false,
    "cyclique": true,
    "sommet": 595.51,
-   "decote": 0.49488673573911435
+   "decote": 0.4932158989773471
   },
   "TTMI": {
    "ticker": "TTMI",
    "name": "TTM Technologies, Inc.",
-   "price": 61.28,
+   "price": 61.535,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Electronic Components",
    "earn_date": "2027-02-03",
-   "journal": "2026-12-12 | TTMI | NON | 61.28 USD | Échec structurel : ROIC moyen ≥ 15 % | +22.9 %/an",
-   "date": "2026-12-12T12:12:21+00:00",
+   "journal": "2026-12-15 | TTMI | NON | 61.53 USD | Échec structurel : ROIC moyen ≥ 15 % | +22.9 %/an",
+   "date": "2026-12-15T16:27:09+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -3584,7 +3584,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "6.46 Md$",
+     "val": "6.48 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -3622,14 +3622,14 @@
      "ok": true,
      "val": "+22.9 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +22.9 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +78.4 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "note": "Historique +22.9 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +82.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 72.6 % · DCF n/d",
+     "val": "décote 72.5 % · DCF n/d",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -3655,11 +3655,11 @@
     "g_source": "BPA historique",
     "vt_share": 0.7839004485441577,
     "value_g_moins5": -4.8035286525764676,
-    "mos": -1.0653952446261892,
+    "mos": -1.0651242478377,
     "significatif": false,
     "mesures": {
      "revenus forward": 0.4722508924911035,
-     "BPA forward": 0.7837262652416646,
+     "BPA forward": 0.8260339536821324,
      "FCF": null,
      "BPA historique": 0.22875468609159322
     }
@@ -3668,31 +3668,31 @@
     "g": 0.22875468609159322,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 7.351247,
+    "pe_fwd": 7.3818374,
     "pe_med": 40.19854267165592,
     "pe_med_n": 3.0,
-    "pe_sortie": 7.351247,
+    "pe_sortie": 7.3818374,
     "contraction": 0.0,
     "base": 0.22875468609159322,
     "total": 0.22875468609159322,
-    "prix_max": 370.60515268120935
+    "prix_max": 370.60514307360415
    },
    "prix_max": 167.8725,
    "financiere": false,
    "cyclique": false,
    "sommet": 223.83,
-   "decote": 0.7262207925657865
+   "decote": 0.7250815350935979
   },
   "NVDA": {
    "ticker": "NVDA",
    "name": "NVIDIA Corporation",
-   "price": 127.53,
+   "price": 121.69,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductors",
    "earn_date": "2027-02-24",
-   "journal": "2026-12-12 | NVDA | À VÉRIFIER | 127.53 USD | Données manquantes : Pas de cyclique au pic | +26.3 %/an",
-   "date": "2026-12-12T12:12:22+00:00",
+   "journal": "2026-12-15 | NVDA | À VÉRIFIER | 121.69 USD | Données manquantes : Pas de cyclique au pic | +26.3 %/an",
+   "date": "2026-12-15T16:27:11+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -3718,7 +3718,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "3 060.72 Md$",
+     "val": "2 920.44 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -3756,14 +3756,14 @@
      "ok": true,
      "val": "+25.0 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +203.3 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +33.7 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique +203.3 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +33.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 47.6 % · DCF 189.47 (prix -33 % vs DCF)",
+     "val": "décote 50.0 % · DCF 188.60 (prix -35 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -3774,7 +3774,7 @@
      "ok": true,
      "val": "+26.3 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.8 % + rachats nets 0.5 % + contraction +0.0 % (P/E 7.7 → 7.7 ; médiane 45.4 sur 4 exercices)",
+     "note": "g +25.0 % + dividende 0.8 % + rachats nets 0.5 % + contraction +0.0 % (P/E 7.3 → 7.3 ; médiane 45.4 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -3784,49 +3784,49 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 189.47348444558747,
+    "value": 188.59848429625416,
     "g": 0.25,
     "g_source": "BPA forward",
     "vt_share": 0.7889759589888494,
-    "value_g_moins5": 157.37958627892976,
-    "mos": 0.4857169642091075,
+    "value_g_moins5": 156.50458612959645,
+    "mos": 0.5498273013086874,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.7166715402784982,
-     "BPA forward": 0.3373796461505243,
+     "revenus forward": 0.7149988844157089,
+     "BPA forward": 0.33620291814277814,
      "FCF": 1.9390518269164572,
      "BPA historique": 2.032681479023197
     }
    },
    "rendement": {
     "g": 0.25,
-    "dy": 0.007841292244961969,
+    "dy": 0.008217602103706138,
     "bb": 0.0048538260437490655,
-    "pe_fwd": 7.658668,
-    "pe_med": 45.43501724315182,
+    "pe_fwd": 7.3205295,
+    "pe_med": 45.43501280356729,
     "pe_med_n": 4.0,
-    "pe_sortie": 7.658668,
+    "pe_sortie": 7.3205295,
     "contraction": 0.0,
-    "base": 0.26269511828871106,
-    "total": 0.26269511828871106,
-    "prix_max": 898.9233080367148
+    "base": 0.2630714281474552,
+    "total": 0.2630714281474552,
+    "prix_max": 899.3511363823287
    },
    "prix_max": 182.5275,
    "financiere": false,
    "cyclique": true,
    "sommet": 243.37,
-   "decote": 0.4759830710440892
+   "decote": 0.4999794551505937
   },
   "INTU": {
    "ticker": "INTU",
    "name": "Intuit Inc.",
-   "price": 277.49,
+   "price": 275.6,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Application",
    "earn_date": "2027-02-25",
-   "journal": "2026-12-12 | INTU | PASSE | 277.49 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +24.9 %/an",
-   "date": "2026-12-12T12:12:25+00:00",
+   "journal": "2026-12-15 | INTU | PASSE | 275.60 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +24.9 %/an",
+   "date": "2026-12-15T16:27:15+00:00",
    "verdict": "PASSE",
    "raison": "Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat.",
    "checks": [
@@ -3852,7 +3852,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "73.11 Md$",
+     "val": "72.61 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -3897,7 +3897,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 64.2 % · DCF 610.87 (prix -55 % vs DCF)",
+     "val": "décote 64.4 % · DCF 610.87 (prix -55 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -3908,7 +3908,7 @@
      "ok": true,
      "val": "+24.9 %",
      "barre": "≥ +12 %/an",
-     "note": "g +21.4 % + dividende 2.0 % + rachats nets 1.5 % + contraction +0.0 % (P/E 10.7 → 10.7 ; médiane 57.1 sur 4 exercices)",
+     "note": "g +21.4 % + dividende 2.0 % + rachats nets 1.5 % + contraction +0.0 % (P/E 10.6 → 10.6 ; médiane 57.1 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -3923,7 +3923,7 @@
     "g_source": "revenus forward",
     "vt_share": 0.7392065958035658,
     "value_g_moins5": 493.27540983664755,
-    "mos": 1.201422192657208,
+    "mos": 1.2165190284486522,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.07973647696352293,
@@ -3934,33 +3934,33 @@
    },
    "rendement": {
     "g": 0.21415855238284953,
-    "dy": 0.01989260874265739,
+    "dy": 0.020029027576197383,
     "bb": 0.014518000780183504,
-    "pe_fwd": 10.736491,
-    "pe_med": 57.13229494838102,
+    "pe_fwd": 10.640368,
+    "pe_med": 57.13229454152466,
     "pe_med_n": 4.0,
-    "pe_sortie": 10.736491,
+    "pe_sortie": 10.640368,
     "contraction": 0.0,
-    "base": 0.24856916190569042,
-    "total": 0.24856916190569042,
-    "prix_max": 1285.7613242796474
+    "base": 0.2487055807392304,
+    "total": 0.2487055807392304,
+    "prix_max": 1289.5491864548844
    },
-   "prix_max": 580.6621856689453,
+   "prix_max": 580.6621398925781,
    "financiere": false,
    "cyclique": false,
-   "sommet": 774.2162475585938,
-   "decote": 0.6415859252824591
+   "sommet": 774.2161865234375,
+   "decote": 0.6440270756446438
   },
   "ADBE": {
    "ticker": "ADBE",
    "name": "Adobe Inc.",
-   "price": 207.89,
+   "price": 198.605,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Application",
    "earn_date": "2027-03-11",
-   "journal": "2026-12-12 | ADBE | PASSE | 207.89 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +22.5 %/an",
-   "date": "2026-12-12T12:12:26+00:00",
+   "journal": "2026-12-15 | ADBE | PASSE | 198.60 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +22.5 %/an",
+   "date": "2026-12-15T16:27:17+00:00",
    "verdict": "PASSE",
    "raison": "Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat.",
    "checks": [
@@ -3986,7 +3986,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "80.91 Md$",
+     "val": "77.30 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -4024,14 +4024,14 @@
      "ok": true,
      "val": "+18.8 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +18.8 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +30.0 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "note": "Historique +18.8 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +29.9 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 69.0 % · DCF 535.64 (prix -61 % vs DCF)",
+     "val": "décote 70.4 % · DCF 535.64 (prix -63 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -4042,7 +4042,7 @@
      "ok": true,
      "val": "+22.5 %",
      "barre": "≥ +12 %/an",
-     "note": "g +18.8 % + dividende 0.0 % + rachats nets 3.7 % + contraction +0.0 % (P/E 6.7 → 6.7 ; médiane 37.2 sur 4 exercices)",
+     "note": "g +18.8 % + dividende 0.0 % + rachats nets 3.7 % + contraction +0.0 % (P/E 6.4 → 6.4 ; médiane 37.2 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -4057,11 +4057,11 @@
     "g_source": "FCF",
     "vt_share": 0.7464783277050527,
     "value_g_moins5": 434.9589951643275,
-    "mos": 1.5765352228173297,
+    "mos": 1.6969910499307401,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.10639153072039975,
-     "BPA forward": 0.30008483576499634,
+     "revenus forward": 0.10619482211495157,
+     "BPA forward": 0.29851395001357517,
      "FCF": 0.10029506958590018,
      "BPA historique": 0.18808232764771327
     }
@@ -4070,31 +4070,31 @@
     "g": 0.18808232764771327,
     "dy": 0.0,
     "bb": 0.036682702337018314,
-    "pe_fwd": 6.732117,
+    "pe_fwd": 6.4470105,
     "pe_med": 37.21422076665647,
     "pe_med_n": 4.0,
-    "pe_sortie": 6.732117,
+    "pe_sortie": 6.4470105,
     "contraction": 0.0,
     "base": 0.22476502998473158,
     "total": 0.22476502998473158,
-    "prix_max": 1342.5694499355798
+    "prix_max": 1339.3269780344076
    },
    "prix_max": 502.3874816894531,
    "financiere": false,
    "cyclique": false,
    "sommet": 669.8499755859375,
-   "decote": 0.6896469245697106
+   "decote": 0.7035082373089969
   },
   "JD": {
    "ticker": "JD",
    "name": "JD.com, Inc.",
-   "price": 27.25,
+   "price": 26.81,
    "currency": "USD",
    "sector": "Consumer Cyclical",
    "industry": "Internet Retail",
    "earn_date": "2027-03-04",
-   "journal": "2026-12-12 | JD | NON | 27.25 USD | Échec structurel : ROIC moyen ≥ 15 % | +21.5 %/an",
-   "date": "2026-12-12T12:12:27+00:00",
+   "journal": "2026-12-15 | JD | NON | 26.81 USD | Échec structurel : ROIC moyen ≥ 15 % | +22.6 %/an",
+   "date": "2026-12-15T16:27:19+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -4120,7 +4120,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "36.80 Md$",
+     "val": "36.21 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -4165,7 +4165,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 66.9 % · DCF n/d",
+     "val": "décote 67.4 % · DCF n/d",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -4174,9 +4174,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": true,
-     "val": "+21.5 %",
+     "val": "+22.6 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 3.7 % + rachats nets 4.4 % + contraction -11.6 % (P/E 6.7 → 3.6 ; médiane 3.6 sur 4 exercices)",
+     "note": "g +25.0 % + dividende 3.7 % + rachats nets 4.4 % + contraction -10.5 % (P/E 6.4 → 3.6 ; médiane 3.6 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -4191,7 +4191,7 @@
     "g_source": "FCF",
     "vt_share": 0.2795565652456469,
     "value_g_moins5": 87.61281558679859,
-    "mos": 2.4096216594182387,
+    "mos": 2.4655796426388292,
     "significatif": false,
     "mesures": {
      "revenus forward": 0.1463021157109119,
@@ -4202,33 +4202,33 @@
    },
    "rendement": {
     "g": 0.25,
-    "dy": 0.03669724770642202,
+    "dy": 0.03729951510630362,
     "bb": 0.04375199612563152,
-    "pe_fwd": 6.7430673,
+    "pe_fwd": 6.3591847,
     "pe_med": 3.6452529885186076,
     "pe_med_n": 4.0,
     "pe_sortie": 3.6452529885186076,
-    "contraction": -0.11575210201672248,
-    "base": 0.33044924383205354,
-    "total": 0.21469714181533106,
-    "prix_max": 48.01052090868681
+    "contraction": -0.10532511300240388,
+    "base": 0.33105151123193516,
+    "total": 0.22572639822953128,
+    "prix_max": 50.27820987623007
    },
-   "prix_max": 48.01052090868681,
+   "prix_max": 50.27820987623007,
    "financiere": false,
    "cyclique": false,
    "sommet": 82.2459716796875,
-   "decote": 0.6686767820541173
+   "decote": 0.6740265881420509
   },
   "NOW": {
    "ticker": "NOW",
    "name": "ServiceNow, Inc.",
-   "price": 75.55,
+   "price": 77.865,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Application",
    "earn_date": "2027-01-27",
-   "journal": "2026-12-12 | NOW | NON | 75.55 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
-   "date": "2026-12-12T12:12:29+00:00",
+   "journal": "2026-12-15 | NOW | NON | 77.86 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-15T16:27:21+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -4254,7 +4254,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "78.41 Md$",
+     "val": "80.82 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -4299,7 +4299,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 64.4 % · DCF 123.71 (prix -39 % vs DCF)",
+     "val": "décote 63.3 % · DCF 123.61 (prix -37 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -4310,7 +4310,7 @@
      "ok": true,
      "val": "+25.0 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 15.7 → 15.7 ; médiane 122.7 sur 4 exercices)",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 16.2 → 16.2 ; médiane 122.7 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -4320,16 +4320,16 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 123.70849381580453,
-    "g": 0.18685742516870363,
+    "value": 123.61170744100386,
+    "g": 0.18666048058489415,
     "g_source": "revenus forward",
-    "vt_share": 0.7730492890524433,
-    "value_g_moins5": 101.02197310423738,
-    "mos": 0.6374387004077371,
+    "vt_share": 0.7729954636921484,
+    "value_g_moins5": 100.93979190298924,
+    "mos": 0.5875130988377817,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.18685742516870363,
-     "BPA forward": 0.8558075284721238,
+     "revenus forward": 0.18666048058489415,
+     "BPA forward": 0.855635011246562,
      "FCF": 0.2777385491478457,
      "BPA historique": 0.7335506541731003
     }
@@ -4338,31 +4338,31 @@
     "g": 0.25,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 15.722584,
+    "pe_fwd": 16.204353,
     "pe_med": 122.69767737167322,
     "pe_med_n": 4.0,
-    "pe_sortie": 15.722584,
+    "pe_sortie": 16.204353,
     "contraction": 0.0,
     "base": 0.25,
     "total": 0.25,
-    "prix_max": 241.0206706564852
+    "prix_max": 241.02069703955542
    },
    "prix_max": 159.01800155639648,
    "financiere": false,
    "cyclique": false,
    "sommet": 212.0240020751953,
-   "decote": 0.6436724179312217
+   "decote": 0.6327538427824563
   },
   "DASH": {
    "ticker": "DASH",
    "name": "DoorDash, Inc.",
-   "price": 172.37,
+   "price": 169.19,
    "currency": "USD",
    "sector": "Consumer Cyclical",
    "industry": "Internet Retail",
    "earn_date": "2027-02-17",
-   "journal": "2026-12-12 | DASH | NON | 172.37 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
-   "date": "2026-12-12T12:12:31+00:00",
+   "journal": "2026-12-15 | DASH | NON | 169.19 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-15T16:27:25+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -4388,7 +4388,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "75.15 Md$",
+     "val": "73.76 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -4433,7 +4433,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 36.6 % · DCF 170.14 (prix +1 % vs DCF)",
+     "val": "décote 37.8 % · DCF 170.14 (prix -1 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -4444,7 +4444,7 @@
      "ok": true,
      "val": "+25.0 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 22.6 → 22.6 ; médiane 338.8 sur 2 exercices)",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 22.2 → 22.2 ; médiane 338.8 sur 2 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -4461,7 +4461,7 @@
     "g_source": "revenus forward",
     "vt_share": 0.7796041721978179,
     "value_g_moins5": 141.422551569029,
-    "mos": -0.012917559540078005,
+    "mos": 0.00563508636489618,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.21162403330281077,
@@ -4474,31 +4474,31 @@
     "g": 0.25,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 22.601425,
+    "pe_fwd": 22.18446,
     "pe_med": 338.77483362431065,
     "pe_med_n": 2.0,
-    "pe_sortie": 22.601425,
+    "pe_sortie": 22.18446,
     "contraction": 0.0,
     "base": 0.25,
     "total": 0.25,
-    "prix_max": 382.53361559526553
+    "prix_max": 382.53358814021175
    },
    "prix_max": 203.99249267578125,
    "financiere": false,
    "cyclique": false,
    "sommet": 271.989990234375,
-   "decote": 0.3662634428146859
+   "decote": 0.377955049543521
   },
   "NU": {
    "ticker": "NU",
    "name": "Nu Holdings Ltd.",
-   "price": 12.62,
+   "price": 12.705,
    "currency": "USD",
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "earn_date": "2027-02-24",
-   "journal": "2026-12-12 | NU | NON | 12.62 USD | Échec structurel : FCF TTM > 0, ROE moyen ≥ 15 % | +14.3 %/an",
-   "date": "2026-12-12T12:12:33+00:00",
+   "journal": "2026-12-15 | NU | NON | 12.71 USD | Échec structurel : FCF TTM > 0, ROE moyen ≥ 15 % | +14.3 %/an",
+   "date": "2026-12-15T16:27:27+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : FCF TTM > 0, ROE moyen ≥ 15 %",
    "checks": [
@@ -4524,7 +4524,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "61.06 Md$",
+     "val": "61.47 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -4569,7 +4569,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 33.5 % vs sommet 18.98",
+     "val": "décote 33.1 % vs sommet 18.98",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Financière : décote seule (DCF non fiable).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -4580,7 +4580,7 @@
      "ok": true,
      "val": "+14.3 %",
      "barre": "≥ +12 %/an",
-     "note": "g +14.3 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 12.0 → 12.0 ; médiane 28.3 sur 3 exercices)",
+     "note": "g +14.3 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 12.1 → 12.1 ; médiane 28.3 sur 3 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -4597,31 +4597,31 @@
     "g": 0.14324100696222408,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 12.037965,
+    "pe_fwd": 12.119044,
     "pe_med": 28.33288094787273,
     "pe_med_n": 3.0,
-    "pe_sortie": 12.037965,
+    "pe_sortie": 12.119044,
     "contraction": 0.0,
     "base": 0.14324100696222408,
     "total": 0.14324100696222408,
-    "prix_max": 29.47875888660059
+    "prix_max": 29.478760822716797
    },
    "prix_max": 14.235,
    "financiere": true,
    "cyclique": false,
    "sommet": 18.98,
-   "decote": 0.3350895679662803
+   "decote": 0.33061116965226556
   },
   "DLO": {
    "ticker": "DLO",
    "name": "DLocal Limited",
-   "price": 12.46,
+   "price": 12.34,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Infrastructure",
    "earn_date": "2027-03-17",
-   "journal": "2026-12-12 | DLO | PASSE | 12.46 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +23.7 %/an",
-   "date": "2026-12-12T12:12:34+00:00",
+   "journal": "2026-12-15 | DLO | PASSE | 12.34 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +23.7 %/an",
+   "date": "2026-12-15T16:27:29+00:00",
    "verdict": "PASSE",
    "raison": "Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat.",
    "checks": [
@@ -4647,7 +4647,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "3.57 Md$",
+     "val": "3.54 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -4692,7 +4692,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 79.2 % · DCF 89.51 (prix -86 % vs DCF)",
+     "val": "décote 79.4 % · DCF 89.51 (prix -86 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -4703,7 +4703,7 @@
      "ok": true,
      "val": "+23.7 %",
      "barre": "≥ +12 %/an",
-     "note": "g +22.0 % + dividende 1.5 % + rachats nets 0.1 % + contraction +0.0 % (P/E 11.2 → 11.2 ; médiane 28.6 sur 4 exercices)",
+     "note": "g +22.0 % + dividende 1.5 % + rachats nets 0.1 % + contraction +0.0 % (P/E 11.1 → 11.1 ; médiane 28.6 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -4718,7 +4718,7 @@
     "g_source": "BPA historique",
     "vt_share": 0.7818221809287937,
     "value_g_moins5": 74.79825090958141,
-    "mos": 6.183739383221421,
+    "mos": 6.253597464743834,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.30988695299169455,
@@ -4729,33 +4729,33 @@
    },
    "rendement": {
     "g": 0.22037451239951733,
-    "dy": 0.015248796147672551,
+    "dy": 0.015397082658022691,
     "bb": 0.0012377963932290736,
-    "pe_fwd": 11.187632,
+    "pe_fwd": 11.0798855,
     "pe_med": 28.593732537204357,
     "pe_med_n": 4.0,
-    "pe_sortie": 11.187632,
+    "pe_sortie": 11.0798855,
     "contraction": 0.0,
-    "base": 0.23686110494041895,
-    "total": 0.23686110494041895,
-    "prix_max": 51.8292371775098
+    "base": 0.2370093914507691,
+    "total": 0.2370093914507691,
+    "prix_max": 51.872774032396826
    },
-   "prix_max": 51.8292371775098,
+   "prix_max": 51.872774032396826,
    "financiere": false,
    "cyclique": false,
    "sommet": 60.00685501098633,
-   "decote": 0.7923570565776399
+   "decote": 0.7943568281033769
   },
   "AXTI": {
    "ticker": "AXTI",
    "name": "AXT, Inc.",
-   "price": 33.66,
+   "price": 32.2,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
    "earn_date": "2027-02-18",
-   "journal": "2026-12-12 | AXTI | NON | 33.66 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +23.4 %/an",
-   "date": "2026-12-12T12:12:35+00:00",
+   "journal": "2026-12-15 | AXTI | NON | 32.20 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +24.3 %/an",
+   "date": "2026-12-15T16:27:31+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 %",
    "checks": [
@@ -4781,7 +4781,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "2.21 Md$",
+     "val": "2.12 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -4826,7 +4826,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 76.5 % · DCF 49.15 (prix -32 % vs DCF)",
+     "val": "décote 77.5 % · DCF 49.15 (prix -34 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -4835,9 +4835,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": true,
-     "val": "+23.4 %",
+     "val": "+24.3 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction -1.6 % (P/E 13.2 → 12.2 ; médiane 12.2 sur 1 exercices)",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction -0.7 % (P/E 12.6 → 12.2 ; médiane 12.2 sur 1 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -4854,7 +4854,7 @@
     "g_source": "revenus forward",
     "vt_share": 0.7889759589888494,
     "value_g_moins5": 41.82083832842126,
-    "mos": 0.46025284179895043,
+    "mos": 0.5264630638184056,
     "significatif": true,
     "mesures": {
      "revenus forward": 1.114991945493884,
@@ -4867,31 +4867,31 @@
     "g": 0.25,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 13.20865,
+    "pe_fwd": 12.635726,
     "pe_med": 12.20202923016245,
     "pe_med_n": 1.0,
     "pe_sortie": 12.20202923016245,
-    "contraction": -0.015728917919703433,
+    "contraction": -0.006960846368869622,
     "base": 0.25,
-    "total": 0.23427108208029657,
-    "prix_max": 62.38662289270167
+    "total": 0.24303915363113038,
+    "prix_max": 62.38662184245774
    },
-   "prix_max": 62.38662289270167,
+   "prix_max": 62.38662184245774,
    "financiere": false,
    "cyclique": true,
    "sommet": 143.16,
-   "decote": 0.7648784576697402
+   "decote": 0.7750768371053367
   },
   "COHR": {
    "ticker": "COHR",
    "name": "Coherent Corp.",
-   "price": 255.83,
+   "price": 250.34,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Scientific & Technical Instruments",
    "earn_date": "2027-02-03",
-   "journal": "2026-12-12 | COHR | NON | 255.83 USD | Échec structurel : FCF TTM > 0, Dilution < 5 %/an, ROIC moyen ≥ 15 % | +25.0 %/an",
-   "date": "2026-12-12T12:12:37+00:00",
+   "journal": "2026-12-15 | COHR | NON | 250.34 USD | Échec structurel : FCF TTM > 0, Dilution < 5 %/an, ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-15T16:27:33+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : FCF TTM > 0, Dilution < 5 %/an, ROIC moyen ≥ 15 %",
    "checks": [
@@ -4917,7 +4917,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "50.39 Md$",
+     "val": "49.31 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -4955,14 +4955,14 @@
      "ok": null,
      "val": "+25.0 % (une seule mesure, non concluant)",
      "barre": "≥ +7 %/an",
-     "note": "Historique n/d (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans) : base négative, non significatif) · Consensus +80.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique n/d (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans) : base négative, non significatif) · Consensus +80.8 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 41.9 % · DCF n/d",
+     "val": "décote 43.1 % · DCF n/d",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -4973,7 +4973,7 @@
      "ok": true,
      "val": "+25.0 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 16.2 → 16.2 ; médiane 100.3 sur 1 exercices)",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 15.9 → 15.9 ; médiane 100.3 sur 1 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -4989,31 +4989,31 @@
     "g": 0.25,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 16.241741,
+    "pe_fwd": 15.856216,
     "pe_med": 100.29744809584157,
     "pe_med_n": 1.0,
-    "pe_sortie": 16.241741,
+    "pe_sortie": 15.856216,
     "contraction": 0.0,
     "base": 0.25,
     "total": 0.25,
-    "prix_max": 790.06465944232
+    "prix_max": 791.9074709156396
    },
    "prix_max": 330.0,
    "financiere": false,
    "cyclique": false,
    "sommet": 440.0,
-   "decote": 0.4185681818181818
+   "decote": 0.4310454545454545
   },
   "LRCX": {
    "ticker": "LRCX",
    "name": "Lam Research Corporation",
-   "price": 182.15,
+   "price": 174.595,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
    "earn_date": "2027-01-27",
-   "journal": "2026-12-12 | LRCX | À VÉRIFIER | 182.15 USD | Données manquantes : Pas de cyclique au pic | +22.5 %/an",
-   "date": "2026-12-12T12:12:38+00:00",
+   "journal": "2026-12-15 | LRCX | À VÉRIFIER | 174.59 USD | Données manquantes : Pas de cyclique au pic | +22.6 %/an",
+   "date": "2026-12-15T16:27:34+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -5039,7 +5039,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "227.54 Md$",
+     "val": "218.10 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -5084,7 +5084,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 58.5 % · DCF 75.17 (prix +142 % vs DCF)",
+     "val": "décote 60.2 % · DCF 75.17 (prix +132 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -5093,9 +5093,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": true,
-     "val": "+22.5 %",
+     "val": "+22.6 %",
      "barre": "≥ +12 %/an",
-     "note": "g +19.7 % + dividende 0.7 % + rachats nets 2.1 % + contraction +0.0 % (P/E 14.8 → 14.8 ; médiane 29.2 sur 4 exercices)",
+     "note": "g +19.7 % + dividende 0.8 % + rachats nets 2.1 % + contraction +0.0 % (P/E 14.3 → 14.3 ; médiane 29.2 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -5110,7 +5110,7 @@
     "g_source": "FCF",
     "vt_share": 0.7134322867750424,
     "value_g_moins5": 60.95087293349288,
-    "mos": -0.5873259586948386,
+    "mos": -0.5694689044718626,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.20002846703995258,
@@ -5121,33 +5121,33 @@
    },
    "rendement": {
     "g": 0.19716283006856772,
-    "dy": 0.0072467746362887735,
+    "dy": 0.007560353962026404,
     "bb": 0.020860710027649443,
-    "pe_fwd": 14.842247,
-    "pe_med": 29.210139165864064,
+    "pe_fwd": 14.251374,
+    "pe_med": 29.210137866547424,
     "pe_med_n": 4.0,
-    "pe_sortie": 14.842247,
+    "pe_sortie": 14.251374,
     "contraction": 0.0,
-    "base": 0.22527031473250594,
-    "total": 0.22527031473250594,
-    "prix_max": 535.0696240049716
+    "base": 0.22558389405824356,
+    "total": 0.22558389405824356,
+    "prix_max": 535.0779054127624
    },
    "prix_max": 328.875,
    "financiere": false,
    "cyclique": true,
    "sommet": 438.5,
-   "decote": 0.5846066134549601
+   "decote": 0.601835803876853
   },
   "AMAT": {
    "ticker": "AMAT",
    "name": "Applied Materials, Inc.",
-   "price": 309.87,
+   "price": 294.435,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
    "earn_date": "2027-02-11",
-   "journal": "2026-12-12 | AMAT | NON | 309.87 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +7.2 %/an",
-   "date": "2026-12-12T12:12:40+00:00",
+   "journal": "2026-12-15 | AMAT | NON | 294.44 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +7.3 %/an",
+   "date": "2026-12-15T16:27:36+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
    "checks": [
@@ -5173,7 +5173,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "245.91 Md$",
+     "val": "231.76 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -5211,14 +5211,14 @@
      "ok": false,
      "val": "+4.5 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +4.5 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +40.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "note": "Historique +4.5 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +40.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 58.1 % · DCF 114.71 (prix +170 % vs DCF)",
+     "val": "décote 60.2 % · DCF 114.67 (prix +157 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -5227,9 +5227,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": false,
-     "val": "+7.2 %",
+     "val": "+7.3 %",
      "barre": "≥ +12 %/an",
-     "note": "g +4.5 % + dividende 0.7 % + rachats nets 2.1 % + contraction +0.0 % (P/E 12.4 → 12.4 ; médiane 18.0 sur 4 exercices)",
+     "note": "g +4.5 % + dividende 0.7 % + rachats nets 2.1 % + contraction +0.0 % (P/E 11.8 → 11.8 ; médiane 18.0 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -5239,49 +5239,49 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 114.70686064992736,
+    "value": 114.66511219734632,
     "g": 0.045091287331250784,
     "g_source": "BPA historique",
     "vt_share": 0.7259853935779056,
-    "value_g_moins5": 93.1906259119823,
-    "mos": -0.6298226332012542,
+    "value_g_moins5": 92.97202266507661,
+    "mos": -0.6105588255562473,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.21068268460414674,
-     "BPA forward": 0.40569026983429546,
+     "revenus forward": 0.2095425692798647,
+     "BPA forward": 0.404524892740056,
      "FCF": 0.07302798517894282,
      "BPA historique": 0.045091287331250784
     }
    },
    "rendement": {
     "g": 0.045091287331250784,
-    "dy": 0.006841578726562753,
+    "dy": 0.007200230950804082,
     "bb": 0.020562081409544963,
-    "pe_fwd": 12.426273,
-    "pe_med": 18.011711763280495,
+    "pe_fwd": 11.826907,
+    "pe_med": 18.011712747652705,
     "pe_med_n": 4.0,
-    "pe_sortie": 12.426273,
+    "pe_sortie": 11.826907,
     "contraction": 0.0,
-    "base": 0.0724949474673585,
-    "total": 0.0724949474673585,
+    "base": 0.07285359969159982,
+    "total": 0.07285359969159982,
     "prix_max": null
    },
    "prix_max": null,
    "financiere": false,
    "cyclique": true,
    "sommet": 739.67,
-   "decote": 0.5810699365933456
+   "decote": 0.6019373504400611
   },
   "CLS": {
    "ticker": "CLS",
    "name": "Celestica Inc.",
-   "price": 202.33,
+   "price": 203.99,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Electronic Components",
    "earn_date": "2027-01-27",
-   "journal": "2026-12-12 | CLS | PASSE | 202.33 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +26.9 %/an",
-   "date": "2026-12-12T12:12:41+00:00",
+   "journal": "2026-12-15 | CLS | PASSE | 203.99 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +26.9 %/an",
+   "date": "2026-12-15T16:27:38+00:00",
    "verdict": "PASSE",
    "raison": "Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat.",
    "checks": [
@@ -5307,7 +5307,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "25.52 Md$",
+     "val": "25.73 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -5352,7 +5352,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 57.3 % · DCF 176.08 (prix +15 % vs DCF)",
+     "val": "décote 57.0 % · DCF 176.08 (prix +16 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -5378,7 +5378,7 @@
     "g_source": "BPA forward",
     "vt_share": 0.7889759589888493,
     "value_g_moins5": 149.8554998083124,
-    "mos": -0.12972014990513525,
+    "mos": -0.13680218604003136,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.9137817486414921,
@@ -5391,31 +5391,31 @@
     "g": 0.25,
     "dy": 0.0,
     "bb": 0.018807252105403016,
-    "pe_fwd": 9.071247,
+    "pe_fwd": 9.145672,
     "pe_med": 19.644176591975548,
     "pe_med_n": 4.0,
-    "pe_sortie": 9.071247,
+    "pe_sortie": 9.145672,
     "contraction": 0.0,
     "base": 0.268807252105403,
     "total": 0.268807252105403,
-    "prix_max": 980.590190997526
+    "prix_max": 980.5901166866167
    },
    "prix_max": 355.5225,
    "financiere": false,
    "cyclique": false,
    "sommet": 474.03,
-   "decote": 0.5731704744425458
+   "decote": 0.5696685863763896
   },
   "CSU.TO": {
    "ticker": "CSU.TO",
    "name": "Constellation Software Inc.",
-   "price": 2947.3,
+   "price": 2940.42,
    "currency": "CAD",
    "sector": "Technology",
    "industry": "Software - Application",
    "earn_date": "2027-03-08",
-   "journal": "2026-12-12 | CSU.TO | NON | 2947.30 CAD | Échec structurel : ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +0.2 %/an",
-   "date": "2026-12-12T12:12:43+00:00",
+   "journal": "2026-12-15 | CSU.TO | NON | 2940.42 CAD | Échec structurel : ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +0.2 %/an",
+   "date": "2026-12-15T16:27:40+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
    "checks": [
@@ -5441,7 +5441,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "62.46 Md$",
+     "val": "62.31 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -5479,14 +5479,14 @@
      "ok": false,
      "val": "+0.0 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +0.0 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +45.2 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "note": "Historique +0.0 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +47.4 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 40.8 % · DCF 1564.36 (prix +88 % vs DCF)",
+     "val": "décote 41.0 % · DCF 1564.36 (prix +88 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -5512,38 +5512,38 @@
     "g_source": "BPA historique",
     "vt_share": 0.7067588792588226,
     "value_g_moins5": 1225.2866847038558,
-    "mos": -0.46922183952823604,
+    "mos": -0.467979923834544,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.16243549516355116,
-     "BPA forward": 0.4523100021930484,
+     "BPA forward": 0.4735661216161593,
      "FCF": 0.2848374704540435,
      "BPA historique": 0.0
     }
    },
    "rendement": {
     "g": 0.0,
-    "dy": 0.001954331082685848,
+    "dy": 0.0019555029553601187,
     "bb": 0.0,
-    "pe_fwd": 15.322238,
+    "pe_fwd": 15.286469,
     "pe_med": 125.58887565037088,
     "pe_med_n": 4.0,
-    "pe_sortie": 15.322238,
+    "pe_sortie": 15.286469,
     "contraction": 0.0,
-    "base": 0.001954331082685848,
-    "total": 0.001954331082685848,
+    "base": 0.0019555029553601187,
+    "total": 0.0019555029553601187,
     "prix_max": null
    },
    "prix_max": null,
    "financiere": false,
    "cyclique": false,
    "sommet": 4981.60888671875,
-   "decote": 0.40836383043685587
+   "decote": 0.40974491035630567
   },
   "TOI.TO": {
    "ticker": "TOI.TO",
    "erreur": "'currentTradingPeriod'",
-   "date": "2026-12-12T12:13:03+00:00"
+   "date": "2026-12-15T16:28:01+00:00"
   },
   "BSX": {
    "ticker": "BSX",
