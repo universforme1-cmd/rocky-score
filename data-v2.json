@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T19:58:23+00:00",
+ "updated": "2026-12-15T20:29:58+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -5816,13 +5816,13 @@
   "STX": {
    "ticker": "STX",
    "name": "Seagate Technology Holdings plc",
-   "price": 503.34,
+   "price": 514.55,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Computer Hardware",
    "earn_date": "2027-01-26",
-   "journal": "2026-12-11 | STX | À VÉRIFIER | 503.34 USD | Données manquantes : Pas de cyclique au pic, Croissance retenue g ≥ +7 %/an | +25.6 %/an",
-   "date": "2026-12-11T15:05:04+00:00",
+   "journal": "2026-12-15 | STX | À VÉRIFIER | 514.55 USD | Données manquantes : Pas de cyclique au pic, Croissance retenue g ≥ +7 %/an | +25.6 %/an",
+   "date": "2026-12-15T20:29:58+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic, Croissance retenue g ≥ +7 %/an",
    "checks": [
@@ -5848,7 +5848,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "115.55 Md$",
+     "val": "118.12 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -5893,7 +5893,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 56.0 % · DCF 633.79 (prix -21 % vs DCF)",
+     "val": "décote 55.1 % · DCF 633.79 (prix -19 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -5904,7 +5904,7 @@
      "ok": true,
      "val": "+25.6 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.6 % + rachats nets 0.0 % + contraction +0.0 % (P/E 7.7 → 7.7 ; médiane 62.5 sur 3 exercices)",
+     "note": "g +25.0 % + dividende 0.6 % + rachats nets 0.0 % + contraction +0.0 % (P/E 8.0 → 8.0 ; médiane 62.5 sur 3 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -5921,7 +5921,7 @@
     "g_source": "revenus forward",
     "vt_share": 0.7889759589888493,
     "value_g_moins5": 523.9645976505527,
-    "mos": 0.2591629153431463,
+    "mos": 0.23173075854400782,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.38414720035286165,
@@ -5932,22 +5932,22 @@
    },
    "rendement": {
     "g": 0.25,
-    "dy": 0.006039655103905909,
+    "dy": 0.00590807501700515,
     "bb": 0.0,
-    "pe_fwd": 7.7032127,
-    "pe_med": 62.46511503929776,
+    "pe_fwd": 8.015732,
+    "pe_med": 62.46511025254118,
     "pe_med_n": 3.0,
-    "pe_sortie": 7.7032127,
+    "pe_sortie": 8.015732,
     "contraction": 0.0,
-    "base": 0.2560396551039059,
-    "total": 0.2560396551039059,
-    "prix_max": 3393.5989590062823
+    "base": 0.25590807501700513,
+    "total": 0.25590807501700513,
+    "prix_max": 3331.3838006543297
    },
    "prix_max": 858.75,
    "financiere": false,
    "cyclique": true,
    "sommet": 1145.0,
-   "decote": 0.5604017467248908
+   "decote": 0.5506113537117905
   },
   "SGHC": {
    "ticker": "SGHC",
