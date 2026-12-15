@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T20:29:58+00:00",
+ "updated": "2026-12-15T20:46:02+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -9926,13 +9926,13 @@
   "SNDK": {
    "ticker": "SNDK",
    "name": "Sandisk Corporation",
-   "price": 86.065,
+   "price": 82.975,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Computer Hardware",
    "earn_date": "2027-02-10",
-   "journal": "2026-12-11 | SNDK | À VÉRIFIER | 86.06 USD | Données manquantes : Pas de cyclique au pic, Croissance retenue g ≥ +7 %/an | +25.0 %/an",
-   "date": "2026-12-11T18:44:04+00:00",
+   "journal": "2026-12-15 | SNDK | À VÉRIFIER | 82.97 USD | Données manquantes : Pas de cyclique au pic, Croissance retenue g ≥ +7 %/an | +25.0 %/an",
+   "date": "2026-12-15T20:46:02+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic, Croissance retenue g ≥ +7 %/an",
    "checks": [
@@ -9958,7 +9958,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "97.97 Md$",
+     "val": "94.43 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -9996,14 +9996,14 @@
      "ok": null,
      "val": "+25.0 % (une seule mesure, non concluant)",
      "barre": "≥ +7 %/an",
-     "note": "Historique n/d (historique BPA indisponible) · Consensus +47.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique n/d (historique BPA indisponible) · Consensus +50.0 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 70.8 % · DCF 499.08 (prix -83 % vs DCF)",
+     "val": "décote 71.8 % · DCF 489.11 (prix -83 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -10014,7 +10014,7 @@
      "ok": true,
      "val": "+25.0 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 2.4 → 2.4 ; médiane 3.6 sur 1 exercices)",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 2.3 → 2.3 ; médiane 3.6 sur 1 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -10026,16 +10026,16 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 499.07511349931593,
-    "g": 0.22695939274440757,
+    "value": 489.10529892096827,
+    "g": 0.22155464453799922,
     "g_source": "revenus forward",
-    "vt_share": 0.783458937027961,
-    "value_g_moins5": 413.0267598553574,
-    "mos": 4.798816168004601,
+    "vt_share": 0.7821175389106589,
+    "value_g_moins5": 404.522831192648,
+    "mos": 4.894610411822456,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.22695939274440757,
-     "BPA forward": 0.47489745458211496,
+     "revenus forward": 0.22155464453799922,
+     "BPA forward": 0.5003731419941477,
      "FCF": null,
      "BPA historique": null
     }
@@ -10044,20 +10044,20 @@
     "g": 0.25,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 2.4257662,
+    "pe_fwd": 2.33811,
     "pe_med": 3.6294561483035674,
     "pe_med_n": 1.0,
-    "pe_sortie": 2.4257662,
+    "pe_sortie": 2.33811,
     "contraction": 0.0,
     "base": 0.25,
     "total": 0.25,
-    "prix_max": 258.35860037137945
+    "prix_max": 258.4208866212102
    },
-   "prix_max": 258.35860037137945,
+   "prix_max": 258.4208866212102,
    "financiere": false,
    "cyclique": true,
    "sommet": 294.29874,
-   "decote": 0.7075590605654649,
+   "decote": 0.7180585958336078,
    "diag_lignes": [
     "Tax Effect Of Unusual Items",
     "Tax Rate For Calcs",
