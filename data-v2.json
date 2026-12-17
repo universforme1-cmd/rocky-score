@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T03:04:53+00:00",
+ "updated": "2026-12-17T14:15:15+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -282,13 +282,13 @@
   "EME": {
    "ticker": "EME",
    "name": "EMCOR Group, Inc.",
-   "price": 667.05,
+   "price": 653.24,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Engineering & Construction",
    "earn_date": "2027-02-25",
-   "journal": "2026-12-10 | EME | NON | 667.05 USD | Échec structurel : rendement < 12 % même sans contraction du multiple | +11.7 %/an",
-   "date": "2026-12-10T14:21:20+00:00",
+   "journal": "2026-12-17 | EME | NON | 653.24 USD | Échec structurel : rendement < 12 % même sans contraction du multiple | +11.7 %/an",
+   "date": "2026-12-17T14:15:15+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : rendement < 12 % même sans contraction du multiple",
    "checks": [
@@ -314,7 +314,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "29.20 Md$",
+     "val": "28.60 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -359,7 +359,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 29.9 % · DCF 650.83 (prix +2 % vs DCF)",
+     "val": "décote 31.4 % · DCF 650.83 (prix +0 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -370,7 +370,7 @@
      "ok": false,
      "val": "+11.7 %",
      "barre": "≥ +12 %/an",
-     "note": "g +9.2 % + dividende 0.2 % + rachats nets 2.3 % + contraction +0.0 % (P/E 16.2 → 16.2 ; médiane 18.9 sur 4 exercices)",
+     "note": "g +9.2 % + dividende 0.2 % + rachats nets 2.3 % + contraction +0.0 % (P/E 15.9 → 15.9 ; médiane 18.9 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -385,7 +385,7 @@
     "g_source": "BPA forward",
     "vt_share": 0.7436218785995005,
     "value_g_moins5": 529.1563636206569,
-    "mos": -0.024318025758847006,
+    "mos": -0.0036913524622481653,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.13989463136621483,
@@ -396,22 +396,22 @@
    },
    "rendement": {
     "g": 0.09208144480143132,
-    "dy": 0.002398620793044,
+    "dy": 0.0024493294960504564,
     "bb": 0.022505159276995812,
-    "pe_fwd": 16.244686,
-    "pe_med": 18.878748919211993,
+    "pe_fwd": 15.90837,
+    "pe_med": 18.878751605608578,
     "pe_med_n": 4.0,
-    "pe_sortie": 16.244686,
+    "pe_sortie": 15.90837,
     "contraction": 0.0,
-    "base": 0.11698522487147113,
-    "total": 0.11698522487147113,
+    "base": 0.11703593357447759,
+    "total": 0.11703593357447759,
     "prix_max": null
    },
    "prix_max": null,
    "financiere": false,
    "cyclique": true,
    "sommet": 951.96,
-   "decote": 0.2992877852010589
+   "decote": 0.31379469725618725
   },
   "CIEN": {
    "ticker": "CIEN",
