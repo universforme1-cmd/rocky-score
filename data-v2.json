@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:15:15+00:00",
+ "updated": "2026-12-17T14:19:51+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -10907,6 +10907,140 @@
    "cyclique": true,
    "sommet": 9811.7998046875,
    "decote": 0.49612302549853526
+  },
+  "SANM": {
+   "ticker": "SANM",
+   "name": "Sanmina Corporation",
+   "price": 172.57,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Electronic Components",
+   "earn_date": "2027-02-01",
+   "journal": "2026-12-17 | SANM | NON | 172.57 USD | Échec structurel : rendement < 12 % même sans contraction du multiple | +11.9 %/an",
+   "date": "2026-12-17T14:19:51+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : rendement < 12 % même sans contraction du multiple",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "540 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "0.61×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "9.11 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-2.4 %",
+     "barre": "< +5 %/an",
+     "note": "actions au bilan 2023→2026 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Electronic Components) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "16.4 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+9.5 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +9.5 % (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans)) · Consensus +69.3 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 51.3 % · DCF 185.28 (prix -7 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "+11.9 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +9.5 % + dividende 0.0 % + rachats nets 2.4 % + contraction +0.0 % (P/E 8.8 → 8.8 ; médiane 20.8 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 185.2829851123471,
+    "g": 0.09506460934902417,
+    "g_source": "BPA historique",
+    "vt_share": 0.7446667174319982,
+    "value_g_moins5": 148.09611340547593,
+    "mos": 0.07366856992725901,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.1721131862898193,
+     "BPA forward": 0.6925271564091613,
+     "FCF": 1.3107039528966666,
+     "BPA historique": 0.09506460934902417
+    }
+   },
+   "rendement": {
+    "g": 0.09506460934902417,
+    "dy": 0.0,
+    "bb": 0.024353829466173926,
+    "pe_fwd": 8.794344,
+    "pe_med": 20.792817472800017,
+    "pe_med_n": 4.0,
+    "pe_sortie": 8.794344,
+    "contraction": 0.0,
+    "base": 0.11941843881519809,
+    "total": 0.11941843881519809,
+    "prix_max": null
+   },
+   "prix_max": null,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 354.0,
+   "decote": 0.5125141242937854
   }
  }
 }
