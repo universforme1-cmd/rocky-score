@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:56:49+00:00",
+ "updated": "2026-12-17T19:41:05+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -11970,6 +11970,161 @@
      {
       "label": "Ancre prix (comme le filtre principal)",
       "ok": true,
+      "det": "Reprend le check 6 principal : décote >= 25 % ou >= 20 % sous le DCF."
+     }
+    ]
+   }
+  },
+  "NXPI": {
+   "ticker": "NXPI",
+   "name": "NXP Semiconductors N.V.",
+   "price": 270.04,
+   "currency": "USD",
+   "sector": "Technology",
+   "industry": "Semiconductors",
+   "score": 5,
+   "verdict": "NON",
+   "fails": [
+    "Croissance revenus forward",
+    "Ancre prix (décote ou DCF)"
+   ],
+   "checks": [
+    {
+     "label": "Croissance BPA forward (parcours)",
+     "ok": true,
+     "val": "0y +29 % · +1y +21 %",
+     "barre": "plancher +10 % · parcours >= +20 %/an",
+     "margin": "Année la plus faible : +21 % (plancher +10 %) ; parcours composé : +24.6 %/an (barre +20 %/an). Moyenne du parcours : +24.6 % — à titre de référence seulement."
+    },
+    {
+     "label": "Croissance revenus forward",
+     "ok": false,
+     "val": "+12.1 %",
+     "barre": ">= +20 %/an",
+     "margin": "-7.9 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
+    },
+    {
+     "label": "P/E forward",
+     "ok": true,
+     "val": "14.71x",
+     "barre": "<= 20x",
+     "margin": "-26 % vs la barre de 20x."
+    },
+    {
+     "label": "FCF TTM",
+     "ok": true,
+     "val": "3.33 Md$",
+     "barre": "> 0",
+     "margin": "Source : 4 derniers trimestres, OCF - capex (Yahoo)."
+    },
+    {
+     "label": "Dette nette / EBITDA",
+     "ok": true,
+     "val": "1.31x",
+     "barre": "<= 2x",
+     "margin": "Dette nette 7.03 Md$ / EBITDA 5.39 Md$."
+    },
+    {
+     "label": "Ancre prix (décote ou DCF)",
+     "ok": false,
+     "val": "-20.6 %",
+     "barre": ">= 25 % ou >= 20 % sous le DCF",
+     "margin": "Décote -20.6 % (barre 25 % — échoue) · marge sous le DCF -5.7 % (prix 270.04 vs valeur 255.49 USD — barre 20 % — échoue)."
+    },
+    {
+     "label": "Capitalisation",
+     "ok": true,
+     "val": "68.06 Md$",
+     "barre": ">= 2 Md$",
+     "margin": "34.0x le plancher."
+    }
+   ],
+   "flags": [
+    "Qualité du reporting : prospectus 424B5 déposé le 2026-11-19 — émission récente ; vérifier les titres annoncés non encore livrés (forward sale, ATM).",
+    "Bêta 1.84."
+   ],
+   "dcf": {
+    "value": 255.48731349141187,
+    "mos": -0.053890855090313106,
+    "implied": 0.13306407394591135,
+    "implied_note": null,
+    "note": "Hypothèses : FCF 3.33 Md$ en base, croissance prudente (min. des mesures) 12.1 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
+   },
+   "rdca": {
+    "anchor": 339.95,
+    "buy": [
+     135.98,
+     166.5755
+    ],
+    "sm": [
+     115.583,
+     135.98
+    ],
+    "add_hi": 251.563,
+    "zone": "Au-dessus des zones d'achat",
+    "mult": "—"
+   },
+   "qualite": [
+    {
+     "label": "ROE",
+     "val": 0.28674,
+     "seuil": 0.15,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIC",
+     "val": 0.12970199256659096,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIIC",
+     "val": -0.15593761425959782,
+     "seuil": 0.1,
+     "lo": -0.1,
+     "hi": 0.4,
+     "ok": false
+    },
+    {
+     "label": "ROCE",
+     "val": 0.16152178401817055,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    }
+   ],
+   "date": "2026-12-17T19:41:05+00:00",
+   "compounders": {
+    "verdict": "NON",
+    "rows": [
+     {
+      "label": "Rendement espéré >= 12 %/an",
+      "ok": true,
+      "det": "Croissance +24.6 % (plafonnée à 25 %) + dividende 1.6 % + rachats nets 0.0 % - contraction 0.0 % = +26.2 %/an (barre 12 % ; croissance brute +24.6 %/an, plancher +7 %)."
+     },
+     {
+      "label": "ROIC soutenu >= 15 %",
+      "ok": true,
+      "det": "ROIC 17.8 % (moyenne sur 4 exercice(s)) — barre 15 %."
+     },
+     {
+      "label": "Intouchables (FCF, levier, cap)",
+      "ok": true,
+      "det": "FCF > 0, levier <= 2x, cap >= 2 Md$ : respectés."
+     },
+     {
+      "label": "Discipline du capital",
+      "ok": false,
+      "det": "Retour 1.6 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF -5.1 %/an."
+     },
+     {
+      "label": "Ancre prix (comme le filtre principal)",
+      "ok": false,
       "det": "Reprend le check 6 principal : décote >= 25 % ou >= 20 % sous le DCF."
      }
     ]
