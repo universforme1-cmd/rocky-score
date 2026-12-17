@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:37:35+00:00",
+ "updated": "2026-12-17T19:38:32+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -2682,27 +2682,27 @@
    "ticker": "DLO",
    "nom": "DLocal Limited",
    "secteur": "Technology",
-   "prix": 12.61,
-   "capi": 3612386048.0,
+   "prix": 13.055,
+   "capi": 3739865344.0,
    "actions": 177506876.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-17T02:43:24+00:00",
-   "valeur": 55.1489698100297,
-   "valeur_ponderee": 52.60424703061928,
-   "ecart": 337.3431388582847,
-   "ecart_pondere": 317.16294235225433,
+   "date": "2026-12-17T19:38:32+00:00",
+   "valeur": 54.25064934504436,
+   "valeur_ponderee": 51.76167693610909,
+   "ecart": 315.5545717736067,
+   "ecart_pondere": 296.48929096981306,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 19.35273098666221,
+     "valeur": 19.113375627633626,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 55.1489698100297,
+     "valeur": 54.25064934504436,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 80.76631751575552,
+     "valeur": 79.43203342671403,
      "proba": 25
     }
    },
@@ -2711,16 +2711,16 @@
     "marge_actuelle": 18.35924608753725,
     "croissance_1_5": 30.0,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 4.894999980926514,
+    "taux_sans_risque": 4.9770002365112305,
     "prime_risque": 4.5,
     "beta_sectoriel": 1.02,
-    "beta": 1.0591058102987465,
-    "cout_fonds_propres": 9.660976127270873,
-    "cout_dette_apres_impot": 4.54974973529243,
-    "wacc": 9.434778308553994,
+    "beta": 1.0577728261648682,
+    "cout_fonds_propres": 9.736977954253137,
+    "cout_dette_apres_impot": 4.617644301704707,
+    "wacc": 9.517813281289406,
     "taux_impot": 17.202006349683455,
     "roc_actuel": 28.789324693440392,
-    "roc_stable": 19.112051500997197,
+    "roc_stable": 19.1535689873649,
     "ventes_sur_capital": 1.893899029543805,
     "dette_nette": 167269000.0,
     "capital_investi": 743980000.0,
@@ -2730,13 +2730,13 @@
     "revenu_an10": 9738557640.080181,
     "multiple_revenu_10ans": 6.911567547215468,
     "roc_an10": 28.789324693440406,
-    "part_valeur_terminale": 77.53758620350456
+    "part_valeur_terminale": 77.30406866648791
    },
    "sensibilite": {
     "wacc": [
-     8.43,
-     9.43,
-     10.43
+     8.52,
+     9.52,
+     10.52
     ],
     "g": [
      2.0,
@@ -2745,19 +2745,19 @@
     ],
     "valeurs": [
      [
-      64.6,
-      68.28,
-      72.6
+      63.48,
+      67.03,
+      71.19
      ],
      [
-      52.74,
-      55.15,
-      57.9
+      51.92,
+      54.25,
+      56.91
      ],
      [
-      43.89,
-      45.52,
-      47.34
+      43.26,
+      44.85,
+      46.62
      ]
     ]
    },
