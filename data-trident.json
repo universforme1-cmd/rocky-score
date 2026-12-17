@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T18:48:32+00:00",
+ "updated": "2026-12-17T19:36:43+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -5977,6 +5977,70 @@
    "rendement_estime": -0.019349551067162296,
    "prix_a_payer": 654.4253253444973,
    "date": "2026-12-17T18:48:32+00:00"
+  },
+  "NXPI": {
+   "ticker": "NXPI",
+   "name": "NXP Semiconductors N.V.",
+   "price": 270.115,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Technology",
+   "industry": "Semiconductors",
+   "cap": 68083290112.0,
+   "eps_ttm": 7.992732458716686,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 10.741399116606061
+    },
+    {
+     "annee": 2023,
+     "eps": 10.87522618924924
+    },
+    {
+     "annee": 2024,
+     "eps": 9.869276245905985
+    },
+    {
+     "annee": 2025,
+     "eps": 7.992732458716686
+    }
+   ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 146.86495971679688
+    },
+    {
+     "annee": 2023,
+     "prix": 217.9362030029297
+    },
+    {
+     "annee": 2024,
+     "prix": 200.57058715820312
+    },
+    {
+     "annee": 2025,
+     "prix": 213.39356994628906
+    },
+    {
+     "annee": 2026,
+     "prix": 270.114990234375
+    }
+   ],
+   "regularite": 0.7951855334163505,
+   "cagr_hist": -0.09382625699969882,
+   "g_defaut": 0.24584513082485504,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 23.989189321908334,
+   "prix_5ans": 407.8162184724417,
+   "rendement_estime": 0.08588331040030184,
+   "prix_a_payer": 202.7567361018227,
+   "date": "2026-12-17T19:36:43+00:00"
   }
  }
 }
