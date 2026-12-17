@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T02:43:31+00:00",
+ "updated": "2026-12-17T18:50:13+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -4335,6 +4335,90 @@
    "devise_fin": "CHF",
    "date": "2026-12-15T20:04:54+00:00",
    "nd": "Devises différentes : cours en USD, états financiers en CHF — non converti, valeur non calculée."
+  },
+  "MELI": {
+   "ticker": "MELI",
+   "nom": "MercadoLibre, Inc.",
+   "secteur": "Consumer Cyclical",
+   "prix": 1450.25,
+   "capi": 73523036160.0,
+   "actions": 50696802.0,
+   "devise": "USD",
+   "devise_fin": "USD",
+   "date": "2026-12-17T18:50:13+00:00",
+   "valeur": 988.6017071780179,
+   "valeur_ponderee": 1101.0520175054987,
+   "ecart": -31.832324966177005,
+   "ecart_pondere": -24.078468022375542,
+   "scenarios": {
+    "Pessimiste": {
+     "valeur": 105.87696597496519,
+     "proba": 25
+    },
+    "Centrale": {
+     "valeur": 988.6017071780179,
+     "proba": 50
+    },
+    "Optimiste": {
+     "valeur": 2321.127689690994,
+     "proba": 25
+    }
+   },
+   "hypotheses": {
+    "revenus": 38523000000.0,
+    "marge_actuelle": 7.421540378475197,
+    "croissance_1_5": 28.49,
+    "croissance_terminale": 2.5,
+    "taux_sans_risque": 4.979000091552734,
+    "prime_risque": 4.5,
+    "beta_sectoriel": 0.94,
+    "beta": 1.0918844034945845,
+    "cout_fonds_propres": 9.892479907278364,
+    "cout_dette_apres_impot": 4.102844425305319,
+    "wacc": 8.849562170691645,
+    "taux_impot": 26.459143968871597,
+    "roc_actuel": 12.2368354902221,
+    "roc_stable": 10.543198830456873,
+    "ventes_sur_capital": 2.242055639622861,
+    "dette_nette": 8982000000.0,
+    "capital_investi": 17182000000.0,
+    "cash_exploitation": 7172000000.0
+   },
+   "controles": {
+    "revenu_an10": 244815852062.31726,
+    "multiple_revenu_10ans": 6.355056772897159,
+    "roc_an10": 12.236835490222099,
+    "part_valeur_terminale": 119.24425761766987
+   },
+   "sensibilite": {
+    "wacc": [
+     7.85,
+     8.85,
+     9.85
+    ],
+    "g": [
+     2.0,
+     2.5,
+     3.0
+    ],
+    "valeurs": [
+     [
+      1334.4,
+      1407.46,
+      1493.71
+     ],
+     [
+      952.3,
+      988.6,
+      1029.69
+     ],
+     [
+      678.98,
+      695.56,
+      713.46
+     ]
+    ]
+   }
   }
  },
  "aliases": {
