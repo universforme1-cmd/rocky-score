@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:19:51+00:00",
+ "updated": "2026-12-17T14:26:19+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -9127,13 +9127,13 @@
   "PODD": {
    "ticker": "PODD",
    "name": "Insulet Corporation",
-   "price": 135.5,
+   "price": 138.91,
    "currency": "USD",
    "sector": "Healthcare",
    "industry": "Medical Devices",
    "earn_date": "2027-02-17",
-   "journal": "2026-12-11 | PODD | NON | 135.50 USD | Échec structurel : ROIC moyen ≥ 15 % | +12.3 %/an",
-   "date": "2026-12-11T18:43:28+00:00",
+   "journal": "2026-12-17 | PODD | NON | 138.91 USD | Échec structurel : ROIC moyen ≥ 15 % | +12.4 %/an",
+   "date": "2026-12-17T14:26:19+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -9159,7 +9159,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "9.40 Md$",
+     "val": "9.64 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -9195,16 +9195,16 @@
      "groupe": "Croissance",
      "label": "Croissance retenue g ≥ +7 %/an",
      "ok": true,
-     "val": "+12.3 %",
+     "val": "+12.4 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +275.7 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +12.3 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique +275.7 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus +12.4 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 60.1 % · DCF 64.29 (prix +111 % vs DCF)",
+     "val": "décote 59.1 % · DCF 64.42 (prix +116 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -9213,9 +9213,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": true,
-     "val": "+12.3 %",
+     "val": "+12.4 %",
      "barre": "≥ +12 %/an",
-     "note": "g +12.3 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 17.1 → 17.1 ; médiane 77.2 sur 4 exercices)",
+     "note": "g +12.4 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 17.6 → 17.6 ; médiane 77.2 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -9225,38 +9225,38 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 64.28883052035312,
-    "g": 0.11702138218981584,
+    "value": 64.4220995864919,
+    "g": 0.11748681758365098,
     "g_source": "revenus forward",
-    "vt_share": 0.7521022855133954,
-    "value_g_moins5": 51.14287819663734,
-    "mos": -0.525543686196656,
+    "vt_share": 0.7522551777279044,
+    "value_g_moins5": 51.25501821579713,
+    "mos": -0.5362313758081355,
     "significatif": true,
     "mesures": {
-     "revenus forward": 0.11702138218981584,
-     "BPA forward": 0.12323652321376177,
+     "revenus forward": 0.11748681758365098,
+     "BPA forward": 0.12397250614832767,
      "FCF": null,
      "BPA historique": 2.757376767709536
     }
    },
    "rendement": {
-    "g": 0.12323652321376177,
+    "g": 0.12397250614832767,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 17.128893,
+    "pe_fwd": 17.559961,
     "pe_med": 77.24856871668138,
     "pe_med_n": 4.0,
-    "pe_sortie": 17.128893,
+    "pe_sortie": 17.559961,
     "contraction": 0.0,
-    "base": 0.12323652321376177,
-    "total": 0.12323652321376177,
-    "prix_max": 200.99693090739586
+    "base": 0.12397250614832767,
+    "total": 0.12397250614832767,
+    "prix_max": 201.7406146930201
    },
-   "prix_max": 200.99693090739586,
+   "prix_max": 201.7406146930201,
    "financiere": false,
    "cyclique": false,
    "sommet": 339.8800048828125,
-   "decote": 0.601329886861926
+   "decote": 0.5912969341991893
   },
   "POWI": {
    "ticker": "POWI",
