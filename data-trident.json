@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T14:27:03+00:00",
+ "updated": "2026-12-17T18:48:32+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -5913,6 +5913,70 @@
    "rendement_estime": 0.1468975734607747,
    "prix_a_payer": 11.064537004021846,
    "date": "2026-12-11T17:57:14+00:00"
+  },
+  "MELI": {
+   "ticker": "MELI",
+   "name": "MercadoLibre, Inc.",
+   "price": 1451.37,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Consumer Cyclical",
+   "industry": "Internet Retail",
+   "cap": 73579814912.0,
+   "eps_ttm": 39.390749568684114,
+   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2022,
+     "eps": 9.590560468971244
+    },
+    {
+     "annee": 2023,
+     "eps": 19.46843787503125
+    },
+    {
+     "annee": 2024,
+     "eps": 37.694259318159965
+    },
+    {
+     "annee": 2025,
+     "eps": 39.390749568684114
+    }
+   ],
+   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "prix_hist": [
+    {
+     "annee": 2022,
+     "prix": 846.239990234375
+    },
+    {
+     "annee": 2023,
+     "prix": 1571.5400390625
+    },
+    {
+     "annee": 2024,
+     "prix": 1700.43994140625
+    },
+    {
+     "annee": 2025,
+     "prix": 2014.260009765625
+    },
+    {
+     "annee": 2026,
+     "prix": 1451.3699951171875
+    }
+   ],
+   "regularite": 0.9046825843384612,
+   "cagr_hist": 0.601462421652253,
+   "g_defaut": 0.14472515540893038,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 77.4284165772753,
+   "prix_5ans": 1316.2830818136802,
+   "rendement_estime": -0.019349551067162296,
+   "prix_a_payer": 654.4253253444973,
+   "date": "2026-12-17T18:48:32+00:00"
   }
  }
 }
