@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:38:53+00:00",
+ "updated": "2026-12-18T16:00:28+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -5842,13 +5842,13 @@
   "STX": {
    "ticker": "STX",
    "name": "Seagate Technology Holdings plc",
-   "price": 514.55,
+   "price": 601.43,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Computer Hardware",
    "earn_date": "2027-01-26",
-   "journal": "2026-12-15 | STX | À VÉRIFIER | 514.55 USD | Données manquantes : Pas de cyclique au pic, Croissance retenue g ≥ +7 %/an | +25.6 %/an",
-   "date": "2026-12-15T20:29:58+00:00",
+   "journal": "2026-12-18 | STX | À VÉRIFIER | 601.43 USD | Données manquantes : Pas de cyclique au pic, Croissance retenue g ≥ +7 %/an | +25.5 %/an",
+   "date": "2026-12-18T16:00:28+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic, Croissance retenue g ≥ +7 %/an",
    "checks": [
@@ -5874,7 +5874,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "118.12 Md$",
+     "val": "138.06 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -5883,9 +5883,9 @@
      "groupe": "Intouchables",
      "label": "Dilution < 5 %/an",
      "ok": true,
-     "val": "+3.1 %",
+     "val": "+3.4 %",
      "barre": "< +5 %/an",
-     "note": "actions au bilan 2023→2026 (Yahoo). Émissions annoncées : à vérifier.",
+     "note": "actions diluées moyennes 2023→2026 (Yahoo). Émissions annoncées : à vérifier.",
      "pourquoi": "Chaque action émise réduit ta part du gâteau."
     },
     {
@@ -5912,14 +5912,14 @@
      "ok": null,
      "val": "+25.0 % (une seule mesure, non concluant)",
      "barre": "≥ +7 %/an",
-     "note": "Historique n/d (bénéfice net / actions au bilan (fin d'exercice) 2023→2026 (3 ans) : base négative, non significatif) · Consensus +83.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique n/d (BPA dilué publié 2023→2026 (3 ans) : base négative, non significatif) · Consensus +83.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 55.1 % · DCF 633.79 (prix -19 % vs DCF)",
+     "val": "décote 47.5 % · DCF 633.79 (prix -5 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -5928,9 +5928,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": true,
-     "val": "+25.6 %",
+     "val": "+25.5 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.6 % + rachats nets 0.0 % + contraction +0.0 % (P/E 8.0 → 8.0 ; médiane 62.5 sur 3 exercices)",
+     "note": "g +25.0 % + dividende 0.5 % + rachats nets 0.0 % + contraction +0.0 % (P/E 9.2 → 9.2 ; médiane 63.0 sur 3 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -5947,7 +5947,7 @@
     "g_source": "revenus forward",
     "vt_share": 0.7889759589888493,
     "value_g_moins5": 523.9645976505527,
-    "mos": 0.23173075854400782,
+    "mos": 0.05380021250822087,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.38414720035286165,
@@ -5958,22 +5958,22 @@
    },
    "rendement": {
     "g": 0.25,
-    "dy": 0.00590807501700515,
+    "dy": 0.005054619822755766,
     "bb": 0.0,
-    "pe_fwd": 8.015732,
-    "pe_med": 62.46511025254118,
+    "pe_fwd": 9.204401,
+    "pe_med": 63.010626201327085,
     "pe_med_n": 3.0,
-    "pe_sortie": 8.015732,
+    "pe_sortie": 9.204401,
     "contraction": 0.0,
-    "base": 0.25590807501700513,
-    "total": 0.25590807501700513,
-    "prix_max": 3331.3838006543297
+    "base": 0.2550546198227558,
+    "total": 0.2550546198227558,
+    "prix_max": 3374.319084746007
    },
    "prix_max": 858.75,
    "financiere": false,
    "cyclique": true,
    "sommet": 1145.0,
-   "decote": 0.5506113537117905
+   "decote": 0.47473362445414846
   },
   "SGHC": {
    "ticker": "SGHC",
