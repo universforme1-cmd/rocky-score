@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:34:31+00:00",
+ "updated": "2026-12-18T15:38:53+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -11335,6 +11335,140 @@
    "cyclique": true,
    "sommet": 339.95,
    "decote": 0.20564788939549927
+  },
+  "NVO": {
+   "ticker": "NVO",
+   "name": "Novo Nordisk A/S",
+   "price": 38.513,
+   "currency": "USD",
+   "sector": "Healthcare",
+   "industry": "Drug Manufacturers - General",
+   "earn_date": "2027-02-03",
+   "journal": "2026-12-18 | NVO | PAS ENCORE | 38.51 USD | Seul le prix bloque : Rendement espéré ≥ 12 %/an | +11.7 %/an",
+   "date": "2026-12-18T15:38:53+00:00",
+   "verdict": "PAS ENCORE",
+   "raison": "Seul le prix bloque : Rendement espéré ≥ 12 %/an",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "44.97 Md$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "0.49×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "169.57 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "-0.7 %",
+     "barre": "< +5 %/an",
+     "note": "actions diluées moyennes 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Drug Manufacturers - General) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": true,
+     "val": "52.0 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 4 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": true,
+     "val": "+23.5 %",
+     "barre": "≥ +7 %/an",
+     "note": "Historique +23.5 % (BPA dilué publié 2022→2025 (3 ans)) · Consensus +142.4 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 70.8 % · DCF 32.41 (prix +19 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": false,
+     "val": "+11.7 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +23.5 % + dividende 4.7 % + rachats nets 0.7 % + contraction -17.2 % (P/E 11.0 → 4.3 ; médiane 4.3 sur 4 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 32.41286798456169,
+    "g": -0.2325531598835351,
+    "g_source": "FCF",
+    "vt_share": 0.5580503947767881,
+    "value_g_moins5": 19.335880238715223,
+    "mos": -0.15839150456828355,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.015229801623561467,
+     "BPA forward": 1.4239835400702798,
+     "FCF": -0.2325531598835351,
+     "BPA historique": 0.23521031776092927
+    }
+   },
+   "rendement": {
+    "g": 0.23521031776092927,
+    "dy": 0.04673746527146678,
+    "bb": 0.007158457416957864,
+    "pe_fwd": 10.96474,
+    "pe_med": 4.267958926357981,
+    "pe_med_n": 4.0,
+    "pe_sortie": 4.267958926357981,
+    "contraction": -0.17197322817908678,
+    "base": 0.2891062404493539,
+    "total": 0.11713301227026712,
+    "prix_max": 37.85312656888336
+   },
+   "prix_max": 37.85312656888336,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 131.81271362304688,
+   "decote": 0.7078202933433413
   }
  }
 }
