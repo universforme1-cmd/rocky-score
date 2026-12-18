@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T19:36:43+00:00",
+ "updated": "2026-12-18T01:38:27+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -26,34 +26,34 @@
   "NFLX": {
    "ticker": "NFLX",
    "name": "Netflix, Inc.",
-   "price": 59.6,
+   "price": 60.48,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Communication Services",
    "industry": "Entertainment",
-   "cap": 244737032192.0,
-   "eps_ttm": 2.6008477670617176,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 248350588928.0,
+   "eps_ttm": 3.46,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 1.0086351225769288
+     "eps": 0.995
     },
     {
      "annee": 2023,
-     "eps": 1.2496522780648573
+     "eps": 1.2
     },
     {
      "annee": 2024,
-     "eps": 2.0365836125221533
+     "eps": 1.98
     },
     {
      "annee": 2025,
-     "eps": 2.6008477670617176
+     "eps": 2.53
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -73,51 +73,51 @@
     },
     {
      "annee": 2026,
-     "prix": 59.599998474121094
+     "prix": 60.47999954223633
     }
    ],
-   "regularite": 0.9759828233400292,
-   "cagr_hist": 0.37128254707821573,
+   "regularite": 0.9696835156709279,
+   "cagr_hist": 0.36489469824866827,
    "g_defaut": 0.21852632306405262,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 6.98698015714085,
-   "prix_5ans": 118.77866267139444,
-   "rendement_estime": 0.14788514148026177,
-   "prix_a_payer": 59.05398773006074,
-   "date": "2026-12-17T02:39:05+00:00"
+   "eps_5ans": 9.29502743292767,
+   "prix_5ans": 158.0154663597704,
+   "rendement_estime": 0.2117626521904361,
+   "prix_a_payer": 78.5616136913874,
+   "date": "2026-12-18T01:37:52+00:00"
   },
   "TTMI": {
    "ticker": "TTMI",
    "name": "TTM Technologies, Inc.",
-   "price": 66.17,
+   "price": 74.09,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Electronic Components",
-   "cap": 6972698112.0,
-   "eps_ttm": 1.7164801361978739,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 7807271936.0,
+   "eps_ttm": 2.51,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 0.9252161834331103
+     "eps": 0.91
     },
     {
      "annee": 2023,
-     "eps": -0.1833157049398676
+     "eps": -0.18
     },
     {
      "annee": 2024,
-     "eps": 0.5519672147220016
+     "eps": 0.54
     },
     {
      "annee": 2025,
-     "eps": 1.7164801361978739
+     "eps": 1.68
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -137,7 +137,7 @@
     },
     {
      "annee": 2026,
-     "prix": 66.16999816894531
+     "prix": 74.08999633789062
     }
    ],
    "regularite": null,
@@ -145,11 +145,11 @@
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 5.238281665642925,
-   "prix_5ans": 89.05078831592974,
-   "rendement_estime": 0.0611953217683332,
-   "prix_a_payer": 44.27398021065304,
-   "date": "2026-12-17T02:39:16+00:00"
+   "eps_5ans": 7.659912109374999,
+   "prix_5ans": 130.21850585937497,
+   "rendement_estime": 0.11939309242035567,
+   "prix_a_payer": 64.74161161858528,
+   "date": "2026-12-18T01:37:57+00:00"
   },
   "ADYEN.AS": {
    "ticker": "ADYEN.AS",
@@ -281,42 +281,42 @@
   "MLI": {
    "ticker": "MLI",
    "name": "Mueller Industries, Inc.",
-   "price": 50.84,
+   "price": 51.92,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Industrials",
    "industry": "Metal Fabrication",
-   "cap": 11081818112.0,
-   "eps_ttm": 3.44123367789548,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 11317229568.0,
+   "eps_ttm": 3.9,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 2.887268969931151
+     "eps": 2.91
     },
     {
      "annee": 2023,
-     "eps": 2.640627170513043
+     "eps": 2.65
     },
     {
      "annee": 2024,
-     "eps": 2.6587824488103755
+     "eps": 2.655
     },
     {
      "annee": 2025,
-     "eps": 3.44123367789548
+     "eps": 3.43
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
-     "prix": 14.00432300567627
+     "prix": 14.004321098327637
     },
     {
      "annee": 2023,
-     "prix": 22.740314483642578
+     "prix": 22.74031639099121
     },
     {
      "annee": 2024,
@@ -324,55 +324,55 @@
     },
     {
      "annee": 2025,
-     "prix": 56.72385787963867
+     "prix": 56.72386169433594
     },
     {
      "annee": 2026,
-     "prix": 50.84000015258789
+     "prix": 51.91999816894531
     }
    ],
-   "regularite": 0.3121592878701769,
-   "cagr_hist": 0.06025169076009851,
+   "regularite": 0.2779840980206504,
+   "cagr_hist": 0.05633185583122402,
    "g_defaut": 0.21104188614597463,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 8.964167974710305,
-   "prix_5ans": 152.3908555700752,
-   "rendement_estime": 0.2455199066641256,
-   "prix_a_payer": 75.7651880616432,
-   "date": "2026-12-17T02:39:19+00:00"
+   "eps_5ans": 10.159221480928453,
+   "prix_5ans": 172.70676517578372,
+   "rendement_estime": 0.27173004929304834,
+   "prix_a_payer": 85.86578567402454,
+   "date": "2026-12-18T01:37:58+00:00"
   },
   "FLEX": {
    "ticker": "FLEX",
    "name": "Flex Ltd.",
-   "price": 81.51,
+   "price": 87.2,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Electronic Components",
-   "cap": 30114750464.0,
-   "eps_ttm": 2.4064078857373876,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 32216981504.0,
+   "eps_ttm": 2.77,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2023,
-     "eps": 1.7617418891686134
+     "eps": 1.72
     },
     {
      "annee": 2024,
-     "eps": 2.465071384203644
+     "eps": 2.28
     },
     {
      "annee": 2025,
-     "eps": 2.2180024710506148
+     "eps": 2.11
     },
     {
      "annee": 2026,
-     "eps": 2.4064078857373876
+     "eps": 2.33
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2023,
@@ -388,19 +388,19 @@
     },
     {
      "annee": 2026,
-     "prix": 81.51000213623047
+     "prix": 87.19999694824219
     }
    ],
-   "regularite": 0.4893089023535785,
-   "cagr_hist": 0.10953835689778191,
+   "regularite": 0.6044973552056621,
+   "cagr_hist": 0.10647725620936432,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 7.34377406536068,
-   "prix_5ans": 124.84415911113156,
-   "rendement_estime": 0.0890089952904245,
-   "prix_a_payer": 62.069611447932644,
-   "date": "2026-12-17T02:39:04+00:00"
+   "eps_5ans": 8.453369140625,
+   "prix_5ans": 143.707275390625,
+   "rendement_estime": 0.10507678139639287,
+   "prix_a_payer": 71.44791401732321,
+   "date": "2026-12-18T01:37:51+00:00"
   },
   "SYM": {
    "ticker": "SYM",
@@ -590,34 +590,34 @@
   "CLS": {
    "ticker": "CLS",
    "name": "Celestica Inc.",
-   "price": 230.11,
+   "price": 239.36,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Electronic Components",
-   "cap": 29019588608.0,
-   "eps_ttm": 7.245000901513085,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 30186123264.0,
+   "eps_ttm": 10.57,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 1.48057667548995
+     "eps": 1.46
     },
     {
      "annee": 2023,
-     "eps": 2.054607257535285
+     "eps": 2.03
     },
     {
      "annee": 2024,
-     "eps": 3.686477174849268
+     "eps": 3.61
     },
     {
      "annee": 2025,
-     "eps": 7.245000901513085
+     "eps": 7.16
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -637,19 +637,19 @@
     },
     {
      "annee": 2026,
-     "prix": 230.11000061035156
+     "prix": 239.36000061035156
     }
    ],
-   "regularite": 0.9783492701664214,
-   "cagr_hist": 0.6977321780673784,
+   "regularite": 0.97777491280564,
+   "cagr_hist": 0.6989739585975061,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 22.1099881027621,
-   "prix_5ans": 375.86979774695567,
-   "rendement_estime": 0.10311397755775764,
-   "prix_a_payer": 186.87371894105993,
-   "date": "2026-12-17T02:39:34+00:00"
+   "eps_5ans": 32.257080078125,
+   "prix_5ans": 548.370361328125,
+   "rendement_estime": 0.18033281007162016,
+   "prix_a_payer": 272.6369859794608,
+   "date": "2026-12-18T01:38:06+00:00"
   },
   "NOK": {
    "ticker": "NOK",
@@ -1154,34 +1154,34 @@
   "NOW": {
    "ticker": "NOW",
    "name": "ServiceNow, Inc.",
-   "price": 75.91,
+   "price": 79.14,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Software - Application",
-   "cap": 78788280320.0,
-   "eps_ttm": 1.6690888188236552,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 82140749824.0,
+   "eps_ttm": 1.3900000000000001,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 0.3203832769787364
+     "eps": 0.32
     },
     {
      "annee": 2023,
-     "eps": 1.6910572282683027
+     "eps": 1.68
     },
     {
      "annee": 2024,
-     "eps": 1.380232169579683
+     "eps": 1.37
     },
     {
      "annee": 2025,
-     "eps": 1.6690888188236552
+     "eps": 1.67
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -1201,19 +1201,19 @@
     },
     {
      "annee": 2026,
-     "prix": 75.91000366210938
+     "prix": 79.13999938964844
     }
    ],
-   "regularite": 0.585480350055861,
-   "cagr_hist": 0.7335506541731003,
+   "regularite": 0.5886114064967505,
+   "cagr_hist": 0.7345580184539504,
    "g_defaut": 0.16777506877823,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 3.624728173421766,
-   "prix_5ans": 61.62037894817002,
-   "rendement_estime": -0.04085321662321595,
-   "prix_a_payer": 30.63621883329464,
-   "date": "2026-12-17T02:39:24+00:00"
+   "eps_5ans": 3.0186363387223527,
+   "prix_5ans": 51.316817758279996,
+   "rendement_estime": -0.0829928239575729,
+   "prix_a_payer": 25.513527918958957,
+   "date": "2026-12-18T01:38:00+00:00"
   },
   "VMC": {
    "ticker": "VMC",
@@ -1722,34 +1722,34 @@
   "NVDA": {
    "ticker": "NVDA",
    "name": "NVIDIA Corporation",
-   "price": 123.28,
+   "price": 137.77,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Semiconductors",
-   "cap": 2958719975424.0,
-   "eps_ttm": 4.94021560236998,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 3306480205824.0,
+   "eps_ttm": 4.9,
+   "eps_base_note": "dernier BPA annuel (Yahoo) — trimestriel écarté (incohérent)",
    "eps_hist": [
     {
      "annee": 2023,
-     "eps": 0.1771191445596874
+     "eps": 0.17
     },
     {
      "annee": 2024,
-     "eps": 1.2077922077922079
+     "eps": 1.19
     },
     {
      "annee": 2025,
-     "eps": 2.977489071373126
+     "eps": 2.94
     },
     {
      "annee": 2026,
-     "eps": 4.94021560236998
+     "eps": 4.9
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2023,
@@ -1757,7 +1757,7 @@
     },
     {
      "annee": 2024,
-     "prix": 133.72613525390625
+     "prix": 133.7261505126953
     },
     {
      "annee": 2025,
@@ -1765,179 +1765,179 @@
     },
     {
      "annee": 2026,
-     "prix": 123.27999877929688
+     "prix": 137.77000427246094
     }
    ],
-   "regularite": 0.9195186405268125,
-   "cagr_hist": 2.032681479023197,
+   "regularite": 0.918473203081952,
+   "cagr_hist": 2.0660722620765335,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 15.07634155996698,
-   "prix_5ans": 256.29780651943867,
-   "rendement_estime": 0.15763181183880803,
-   "prix_a_payer": 127.42530670944727,
-   "date": "2026-12-17T02:39:18+00:00"
+   "eps_5ans": 14.953613281250002,
+   "prix_5ans": 254.21142578125003,
+   "rendement_estime": 0.1303373585276666,
+   "prix_a_payer": 126.38800674544541,
+   "date": "2026-12-18T01:37:57+00:00"
   },
   "MA": {
    "ticker": "MA",
    "name": "Mastercard Incorporated",
-   "price": 642.64,
+   "price": 645.77,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Financial Services",
    "industry": "Credit Services",
-   "cap": 559852617728.0,
-   "eps_ttm": 16.74202395041153,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 562579439616.0,
+   "eps_ttm": 19.119999999999997,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 10.387029288702928
+     "eps": 10.22
     },
     {
      "annee": 2023,
-     "eps": 11.986081370449678
+     "eps": 11.83
     },
     {
      "annee": 2024,
-     "eps": 14.094591635647033
+     "eps": 13.89
     },
     {
      "annee": 2025,
-     "eps": 16.74202395041153
+     "eps": 16.52
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
-     "prix": 339.488037109375
+     "prix": 339.4880676269531
     },
     {
      "annee": 2023,
-     "prix": 418.94146728515625
+     "prix": 418.9414367675781
     },
     {
      "annee": 2024,
-     "prix": 520.2177124023438
+     "prix": 520.2177734375
     },
     {
      "annee": 2025,
-     "prix": 567.2337036132812
+     "prix": 567.233642578125
     },
     {
      "annee": 2026,
-     "prix": 642.6400146484375
+     "prix": 645.77001953125
     }
    ],
-   "regularite": 0.9983244055610244,
-   "cagr_hist": 0.17248024541456375,
+   "regularite": 0.9985679790115463,
+   "cagr_hist": 0.17359895932136804,
    "g_defaut": 0.16759483564591005,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 36.33028342046736,
-   "prix_5ans": 617.6148181479451,
-   "rendement_estime": -0.007912470359929924,
-   "prix_a_payer": 307.06371895864237,
-   "date": "2026-12-17T02:38:56+00:00"
+   "eps_5ans": 41.49050443702544,
+   "prix_5ans": 705.3385754294326,
+   "rendement_estime": 0.017803533251643078,
+   "prix_a_payer": 350.6779302119519,
+   "date": "2026-12-18T01:37:47+00:00"
   },
   "SPGI": {
    "ticker": "SPGI",
    "name": "S&P Global Inc.",
-   "price": 448.22,
+   "price": 453.98,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Financial Services",
    "industry": "Financial Data & Stock Exchanges",
-   "cap": 129938980864.0,
-   "eps_ttm": 14.96318607764391,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 131608805376.0,
+   "eps_ttm": 16.810000000000002,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 9.872340425531915
+     "eps": 10.2
     },
     {
      "annee": 2023,
-     "eps": 8.341804320203304
+     "eps": 8.23
     },
     {
      "annee": 2024,
-     "eps": 12.514619883040936
+     "eps": 12.35
     },
     {
      "annee": 2025,
-     "eps": 14.96318607764391
+     "eps": 14.66
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
-     "prix": 306.35333251953125
+     "prix": 306.3533020019531
     },
     {
      "annee": 2023,
-     "prix": 406.82171630859375
+     "prix": 406.8217468261719
     },
     {
      "annee": 2024,
-     "prix": 463.5136413574219
+     "prix": 463.51361083984375
     },
     {
      "annee": 2025,
-     "prix": 489.9677734375
+     "prix": 489.9677429199219
     },
     {
      "annee": 2026,
-     "prix": 448.2200012207031
+     "prix": 453.9800109863281
     }
    ],
-   "regularite": 0.6871733508186232,
-   "cagr_hist": 0.14868597367424874,
-   "g_defaut": 0.06128535276804792,
+   "regularite": 0.6019606732452731,
+   "cagr_hist": 0.12852521260492766,
+   "g_defaut": 0.061221665803426806,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 20.14581904581824,
-   "prix_5ans": 342.4789237789101,
-   "rendement_estime": -0.05239242493549223,
-   "prix_a_payer": 170.27255323287037,
-   "date": "2026-12-17T02:38:57+00:00"
+   "eps_5ans": 22.625503520941475,
+   "prix_5ans": 384.6335598560051,
+   "rendement_estime": -0.032608892837313386,
+   "prix_a_payer": 191.230857575368,
+   "date": "2026-12-18T01:37:47+00:00"
   },
   "BKNG": {
    "ticker": "BKNG",
    "name": "Booking Holdings Inc.",
-   "price": 146.09,
+   "price": 148.21,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Consumer Cyclical",
    "industry": "Travel Services",
-   "cap": 108647309312.0,
-   "eps_ttm": 6.7774265043027375,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 110223966208.0,
+   "eps_ttm": 9.2628,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 3.2305970714922787
+     "eps": 3.054
     },
     {
      "annee": 2023,
-     "eps": 4.987550166582606
+     "eps": 4.696
     },
     {
      "annee": 2024,
-     "eps": 7.141195376252035
+     "eps": 6.9076
     },
     {
      "annee": 2025,
-     "eps": 6.7774265043027375
+     "eps": 6.6228
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -1945,67 +1945,67 @@
     },
     {
      "annee": 2023,
-     "prix": 138.21868896484375
+     "prix": 138.2186737060547
     },
     {
      "annee": 2024,
-     "prix": 195.31280517578125
+     "prix": 195.31277465820312
     },
     {
      "annee": 2025,
-     "prix": 212.08677673339844
+     "prix": 212.08676147460938
     },
     {
      "annee": 2026,
-     "prix": 146.08999633789062
+     "prix": 148.2100067138672
     }
    ],
-   "regularite": 0.837158272584221,
-   "cagr_hist": 0.28014944977304745,
+   "regularite": 0.8531022730267728,
+   "cagr_hist": 0.29436730925723564,
    "g_defaut": 0.1589231122037389,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 14.168958776783578,
-   "prix_5ans": 240.87229920532081,
-   "rendement_estime": 0.10518065336905069,
-   "prix_a_payer": 119.75610334269427,
-   "date": "2026-12-17T02:38:58+00:00"
+   "eps_5ans": 19.364906616732593,
+   "prix_5ans": 329.2034124844541,
+   "rendement_estime": 0.17305226990739864,
+   "prix_a_payer": 163.67227786807717,
+   "date": "2026-12-18T01:37:48+00:00"
   },
   "MSFT": {
    "ticker": "MSFT",
    "name": "Microsoft Corporation",
-   "price": 422.29,
+   "price": 439.2,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Software - Infrastructure",
-   "cap": 3136007700480.0,
-   "eps_ttm": 18.005004463185223,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 3261584637952.0,
+   "eps_ttm": 19.16,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2023,
-     "eps": 9.736410118406889
+     "eps": 9.68
     },
     {
      "annee": 2024,
-     "eps": 11.855576237091645
+     "eps": 11.8
     },
     {
      "annee": 2025,
-     "eps": 13.697851327333558
+     "eps": 13.64
     },
     {
      "annee": 2026,
-     "eps": 18.005004463185223
+     "eps": 17.95
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2023,
-     "prix": 367.4700012207031
+     "prix": 367.47003173828125
     },
     {
      "annee": 2024,
@@ -2017,59 +2017,59 @@
     },
     {
      "annee": 2026,
-     "prix": 422.2900085449219
+     "prix": 439.20001220703125
     }
    ],
-   "regularite": 0.9845233572985451,
-   "cagr_hist": 0.2274339312702487,
+   "regularite": 0.9845251677760316,
+   "cagr_hist": 0.22855998285745227,
    "g_defaut": 0.18497873664298292,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 42.06743383808675,
-   "prix_5ans": 715.1463752474748,
-   "rendement_estime": 0.11110941828289622,
-   "prix_a_payer": 355.55414010594524,
-   "date": "2026-12-17T02:38:59+00:00"
+   "eps_5ans": 44.76600014100482,
+   "prix_5ans": 761.0220023970819,
+   "rendement_estime": 0.11621274325200814,
+   "prix_a_payer": 378.36243464194854,
+   "date": "2026-12-18T01:37:48+00:00"
   },
   "HLNE": {
    "ticker": "HLNE",
    "name": "Hamilton Lane Incorporated",
-   "price": 73.28,
+   "price": 75.23,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Financial Services",
    "industry": "Asset Management",
-   "cap": 4953125376.0,
-   "eps_ttm": 5.7023878079570895,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 5084929536.0,
+   "eps_ttm": 6.74,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2023,
-     "eps": 2.826070364438504
+     "eps": 3.01
     },
     {
      "annee": 2024,
-     "eps": 3.4738747640254566
+     "eps": 3.69
     },
     {
      "annee": 2025,
-     "eps": 4.998374850549013
+     "eps": 5.41
     },
     {
      "annee": 2026,
-     "eps": 5.7023878079570895
+     "eps": 5.92
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2023,
-     "prix": 108.00118255615234
+     "prix": 108.0011978149414
     },
     {
      "annee": 2024,
-     "prix": 142.99623107910156
+     "prix": 142.9962158203125
     },
     {
      "annee": 2025,
@@ -2077,51 +2077,51 @@
     },
     {
      "annee": 2026,
-     "prix": 73.27999877929688
+     "prix": 75.2300033569336
     }
    ],
-   "regularite": 0.971404973654594,
-   "cagr_hist": 0.2636435730722535,
-   "g_defaut": 0.13161420987896744,
+   "regularite": 0.9530101933488093,
+   "cagr_hist": 0.2529057538842201,
+   "g_defaut": 0.1287581757843439,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 10.581535934626714,
-   "prix_5ans": 179.88611088865414,
-   "rendement_estime": 0.19674723946872397,
-   "prix_a_payer": 89.43518933712723,
-   "date": "2026-12-17T02:39:00+00:00"
+   "eps_5ans": 12.349928451264462,
+   "prix_5ans": 209.94878367149587,
+   "rendement_estime": 0.22784758457261867,
+   "prix_a_payer": 104.38165084564123,
+   "date": "2026-12-18T01:37:49+00:00"
   },
   "TSM": {
    "ticker": "TSM",
    "name": "Taiwan Semiconductor Manufacturing Company Limited",
-   "price": 333.4,
+   "price": 357.07,
    "currency": "USD",
    "devise_fin": "TWD",
    "devise_mix": true,
    "sector": "Technology",
    "industry": "Semiconductors",
-   "cap": 1729170112512.0,
-   "eps_ttm": 65.46235013198545,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 1851933982720.0,
+   "eps_ttm": 487.4,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 38.29189477602381
+     "eps": 191.45
     },
     {
      "annee": 2023,
-     "eps": 32.845043508586734
+     "eps": 164.25
     },
     {
      "annee": 2024,
-     "eps": 44.66865058882095
+     "eps": 223.35
     },
     {
      "annee": 2025,
-     "eps": 65.46235013198545
+     "eps": 327.35
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -2129,72 +2129,72 @@
     },
     {
      "annee": 2023,
-     "prix": 100.08381652832031
+     "prix": 100.08383178710938
     },
     {
      "annee": 2024,
-     "prix": 192.743896484375
+     "prix": 192.74386596679688
     },
     {
      "annee": 2025,
-     "prix": 300.5831298828125
+     "prix": 300.5831604003906
     },
     {
      "annee": 2026,
-     "prix": 333.3999938964844
+     "prix": 357.07000732421875
     }
    ],
-   "regularite": 0.6986576220926708,
-   "cagr_hist": 0.19571656345201882,
+   "regularite": 0.6988759421144546,
+   "cagr_hist": 0.19578286214432916,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 199.77523843989698,
-   "prix_5ans": 3396.1790534782485,
-   "rendement_estime": 0.5907612259266433,
-   "prix_a_payer": 1688.5012142967519,
-   "date": "2026-12-17T02:39:02+00:00",
+   "eps_5ans": 1487.4267578125,
+   "prix_5ans": 25286.2548828125,
+   "rendement_estime": 1.344370401071338,
+   "prix_a_payer": 12571.737650557161,
+   "date": "2026-12-18T01:37:49+00:00",
    "devise_note": "Devises différentes : cours en USD, états financiers en TWD. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
   },
   "FIX": {
    "ticker": "FIX",
    "name": "Comfort Systems USA, Inc.",
-   "price": 1152.99,
+   "price": 1209.93,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Industrials",
    "industry": "Engineering & Construction",
-   "cap": 40338395136.0,
-   "eps_ttm": 29.068755291066207,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 42330497024.0,
+   "eps_ttm": 28.88,
+   "eps_base_note": "dernier BPA annuel (Yahoo) — trimestriel écarté (incohérent)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 6.87749308669989
+     "eps": 6.82
     },
     {
      "annee": 2023,
-     "eps": 9.062641341929352
+     "eps": 9.01
     },
     {
      "annee": 2024,
-     "eps": 14.691214893476298
+     "eps": 14.6
     },
     {
      "annee": 2025,
-     "eps": 29.068755291066207
+     "eps": 28.88
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
-     "prix": 113.45365142822266
+     "prix": 113.45365905761719
     },
     {
      "annee": 2023,
-     "prix": 203.78057861328125
+     "prix": 203.78054809570312
     },
     {
      "annee": 2024,
@@ -2202,55 +2202,55 @@
     },
     {
      "annee": 2025,
-     "prix": 931.1550903320312
+     "prix": 931.155029296875
     },
     {
      "annee": 2026,
-     "prix": 1152.989990234375
+     "prix": 1209.9300537109375
     }
    ],
-   "regularite": 0.9654794636904095,
-   "cagr_hist": 0.6168339672104521,
+   "regularite": 0.9660194027504324,
+   "cagr_hist": 0.6178475841689988,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 88.71080105916201,
-   "prix_5ans": 1508.083618005754,
-   "rendement_estime": 0.055164026170748004,
-   "prix_a_payer": 749.7840897569341,
-   "date": "2026-12-17T02:39:03+00:00"
+   "eps_5ans": 88.134765625,
+   "prix_5ans": 1498.291015625,
+   "rendement_estime": 0.04367957911441134,
+   "prix_a_payer": 744.9154356751966,
+   "date": "2026-12-18T01:37:50+00:00"
   },
   "SE": {
    "ticker": "SE",
    "name": "Sea Limited",
-   "price": 71.19,
+   "price": 71.93,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Consumer Cyclical",
    "industry": "Internet Retail",
-   "cap": 43602776064.0,
-   "eps_ttm": 2.582750822536654,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 44056014848.0,
+   "eps_ttm": 2.7800000000000002,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": -2.924117122543431
+     "eps": -2.96
     },
     {
      "annee": 2023,
-     "eps": 0.2633504528017382
+     "eps": 0.25
     },
     {
      "annee": 2024,
-     "eps": 0.7542216004336534
+     "eps": 0.74
     },
     {
      "annee": 2025,
-     "eps": 2.582750822536654
+     "eps": 2.52
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -2270,7 +2270,7 @@
     },
     {
      "annee": 2026,
-     "prix": 71.19000244140625
+     "prix": 71.93000030517578
     }
    ],
    "regularite": null,
@@ -2278,51 +2278,51 @@
    "g_defaut": 0.2205557381783103,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 6.996334939272943,
-   "prix_5ans": 118.93769396764003,
-   "rendement_estime": 0.10810293247423375,
-   "prix_a_payer": 59.13305439073838,
-   "date": "2026-12-17T02:39:06+00:00"
+   "eps_5ans": 7.530657220767473,
+   "prix_5ans": 128.02117275304704,
+   "rendement_estime": 0.12221055250487045,
+   "prix_a_payer": 63.64914871841831,
+   "date": "2026-12-18T01:37:52+00:00"
   },
   "VRT": {
    "ticker": "VRT",
    "name": "Vertiv Holdings Co",
-   "price": 181.13,
+   "price": 190.33,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Industrials",
    "industry": "Electrical Equipment & Parts",
-   "cap": 69745991680.0,
-   "eps_ttm": 3.4839555065840693,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 73288548352.0,
+   "eps_ttm": 3.41,
+   "eps_base_note": "dernier BPA annuel (Yahoo) — trimestriel écarté (incohérent)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 0.20298443456262394
+     "eps": -0.04
     },
     {
      "annee": 2023,
-     "eps": 1.2053782310828773
+     "eps": 1.19
     },
     {
      "annee": 2024,
-     "eps": 1.3023242042648076
+     "eps": 1.28
     },
     {
      "annee": 2025,
-     "eps": 3.4839555065840693
+     "eps": 3.41
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
-     "prix": 13.599985122680664
+     "prix": 13.59998607635498
     },
     {
      "annee": 2023,
-     "prix": 47.84547424316406
+     "prix": 47.84547805786133
     },
     {
      "annee": 2024,
@@ -2334,55 +2334,55 @@
     },
     {
      "annee": 2026,
-     "prix": 181.1300048828125
+     "prix": 190.3300018310547
     }
    ],
-   "regularite": 0.8810867412182491,
-   "cagr_hist": 1.57950646847178,
+   "regularite": null,
+   "cagr_hist": null,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 10.632188435620328,
-   "prix_5ans": 180.74720340554558,
-   "rendement_estime": -0.0004230338467663408,
-   "prix_a_payer": 89.86330450346509,
-   "date": "2026-12-17T02:39:08+00:00"
+   "eps_5ans": 10.406494140625,
+   "prix_5ans": 176.910400390625,
+   "rendement_estime": -0.014516803386675048,
+   "prix_a_payer": 87.95573530652425,
+   "date": "2026-12-18T01:37:53+00:00"
   },
   "SYK": {
    "ticker": "SYK",
    "name": "Stryker Corporation",
-   "price": 291.2,
+   "price": 290.88,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Healthcare",
    "industry": "Medical Devices",
-   "cap": 110857224192.0,
-   "eps_ttm": 8.486274509803922,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 110735400960.0,
+   "eps_ttm": 9.39,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 6.226564562978611
+     "eps": 6.17
     },
     {
      "annee": 2023,
-     "eps": 8.326756116811366
+     "eps": 8.25
     },
     {
      "annee": 2024,
-     "eps": 7.847404299947562
+     "eps": 7.76
     },
     {
      "annee": 2025,
-     "eps": 8.486274509803922
+     "eps": 8.4
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
-     "prix": 235.46620178222656
+     "prix": 235.4661865234375
     },
     {
      "annee": 2023,
@@ -2398,51 +2398,51 @@
     },
     {
      "annee": 2026,
-     "prix": 291.20001220703125
+     "prix": 290.8800048828125
     }
    ],
-   "regularite": 0.6201415500689745,
-   "cagr_hist": 0.10872249768404418,
+   "regularite": 0.6161493407307521,
+   "cagr_hist": 0.10831881855201275,
    "g_defaut": 0.09279154004778056,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 13.225244114566737,
-   "prix_5ans": 224.82914994763453,
-   "rendement_estime": -0.05041848999257281,
-   "prix_a_payer": 111.77982277085462,
-   "date": "2026-12-17T02:39:09+00:00"
+   "eps_5ans": 14.633634829077783,
+   "prix_5ans": 248.7717920943223,
+   "rendement_estime": -0.030790963559540918,
+   "prix_a_payer": 123.68354742776009,
+   "date": "2026-12-18T01:37:53+00:00"
   },
   "VEEV": {
    "ticker": "VEEV",
    "name": "Veeva Systems Inc.",
-   "price": 266.35,
+   "price": 265.42,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Healthcare",
    "industry": "Health Information Services",
-   "cap": 43619876864.0,
-   "eps_ttm": 5.5496128665322155,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 43467571200.0,
+   "eps_ttm": 6.5,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2023,
-     "eps": 3.08197548874446
+     "eps": 3.0
     },
     {
      "annee": 2024,
-     "eps": 3.2599803998720773
+     "eps": 3.22
     },
     {
      "annee": 2025,
-     "eps": 4.39243053930795
+     "eps": 4.32
     },
     {
      "annee": 2026,
-     "eps": 5.5496128665322155
+     "eps": 5.44
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2023,
@@ -2458,51 +2458,51 @@
     },
     {
      "annee": 2026,
-     "prix": 266.3500061035156
+     "prix": 265.4200134277344
     }
    ],
-   "regularite": 0.9441401625919948,
-   "cagr_hist": 0.2165907291391267,
+   "regularite": 0.9537518323446063,
+   "cagr_hist": 0.21943656983611137,
    "g_defaut": 0.12621885972487612,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 10.05487480093998,
-   "prix_5ans": 170.93287161597968,
-   "rendement_estime": -0.08488731063739618,
-   "prix_a_payer": 84.9838470651945,
-   "date": "2026-12-17T02:39:10+00:00"
+   "eps_5ans": 11.776800972956746,
+   "prix_5ans": 200.20561654026469,
+   "rendement_estime": -0.054833060160091596,
+   "prix_a_payer": 99.5375748198701,
+   "date": "2026-12-18T01:37:54+00:00"
   },
   "STRL": {
    "ticker": "STRL",
    "name": "Sterling Infrastructure, Inc.",
-   "price": 299.15,
+   "price": 318.27,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Industrials",
    "industry": "Engineering & Construction",
-   "cap": 9124833280.0,
-   "eps_ttm": 9.456782478326055,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 9708042240.0,
+   "eps_ttm": 9.38,
+   "eps_base_note": "dernier BPA annuel (Yahoo) — trimestriel écarté (incohérent)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 3.4808239333006377
+     "eps": 3.16
     },
     {
      "annee": 2023,
-     "eps": 4.483444351031495
+     "eps": 4.44
     },
     {
      "annee": 2024,
-     "eps": 8.394828654341518
+     "eps": 8.27
     },
     {
      "annee": 2025,
-     "eps": 9.456782478326055
+     "eps": 9.38
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -2522,51 +2522,51 @@
     },
     {
      "annee": 2026,
-     "prix": 299.1499938964844
+     "prix": 318.2699890136719
     }
    ],
-   "regularite": 0.938052340882005,
-   "cagr_hist": 0.39536271581286075,
+   "regularite": 0.9476355287636784,
+   "cagr_hist": 0.4371604328226595,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 28.85980980934465,
-   "prix_5ans": 490.61676675885906,
-   "rendement_estime": 0.1040040733605514,
-   "prix_a_payer": 243.9232423797721,
-   "date": "2026-12-17T02:39:11+00:00"
+   "eps_5ans": 28.625488281250004,
+   "prix_5ans": 486.63330078125006,
+   "rendement_estime": 0.08863232088671524,
+   "prix_a_payer": 241.94275576985265,
+   "date": "2026-12-18T01:37:54+00:00"
   },
   "RDDT": {
    "ticker": "RDDT",
    "name": "Reddit, Inc.",
-   "price": 97.84,
+   "price": 100.53,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Communication Services",
    "industry": "Internet Content & Information",
-   "cap": 18892290048.0,
-   "eps_ttm": 2.774975904189816,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 19411712000.0,
+   "eps_ttm": 2.62,
+   "eps_base_note": "dernier BPA annuel (Yahoo) — trimestriel écarté (incohérent)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": -0.9972131493261751
+     "eps": -1.072791
     },
     {
      "annee": 2023,
-     "eps": -0.5712449515887766
+     "eps": -0.62
     },
     {
      "annee": 2024,
-     "eps": -2.685707626610285
+     "eps": -3.33
     },
     {
      "annee": 2025,
-     "eps": 2.774975904189816
+     "eps": 2.62
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2024,
@@ -2578,7 +2578,7 @@
     },
     {
      "annee": 2026,
-     "prix": 97.83999633789062
+     "prix": 100.52999877929688
     }
    ],
    "regularite": null,
@@ -2586,103 +2586,103 @@
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 8.468554395110521,
-   "prix_5ans": 143.96542471687886,
-   "rendement_estime": 0.08030988944207929,
-   "prix_a_payer": 71.57625985656956,
-   "date": "2026-12-17T02:39:13+00:00"
+   "eps_5ans": 7.99560546875,
+   "prix_5ans": 135.92529296875,
+   "rendement_estime": 0.06218684642379446,
+   "prix_a_payer": 67.57889340266672,
+   "date": "2026-12-18T01:37:55+00:00"
   },
   "DELL": {
    "ticker": "DELL",
    "name": "Dell Technologies Inc.",
-   "price": 322.7,
+   "price": 349.76,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Computer Hardware",
-   "cap": 201213837312.0,
-   "eps_ttm": 9.107482125208492,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 218086621184.0,
+   "eps_ttm": 8.68,
+   "eps_base_note": "dernier BPA annuel (Yahoo) — trimestriel écarté (incohérent)",
    "eps_hist": [
     {
      "annee": 2023,
-     "eps": 3.410614525139665
+     "eps": 3.24
     },
     {
      "annee": 2024,
-     "eps": 4.7965894946195515
+     "eps": 4.6
     },
     {
      "annee": 2025,
-     "eps": 6.596464653499204
+     "eps": 6.38
     },
     {
      "annee": 2026,
-     "eps": 9.107482125208492
+     "eps": 8.68
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2023,
-     "prix": 73.21685028076172
+     "prix": 73.21685791015625
     },
     {
      "annee": 2024,
-     "prix": 112.00023651123047
+     "prix": 112.000244140625
     },
     {
      "annee": 2025,
-     "prix": 124.56640625
+     "prix": 124.56641387939453
     },
     {
      "annee": 2026,
-     "prix": 322.70001220703125
+     "prix": 349.760009765625
     }
    ],
-   "regularite": 0.9997754472178482,
-   "cagr_hist": 0.38735806583804067,
-   "g_defaut": 0.04696880493164657,
+   "regularite": 0.9991563350247286,
+   "cagr_hist": 0.388859258627138,
+   "g_defaut": 0.04910425592502499,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 11.45689773505926,
-   "prix_5ans": 194.76726149600742,
-   "rendement_estime": -0.09605210345999093,
-   "prix_a_payer": 96.8337512135733,
-   "date": "2026-12-17T02:39:14+00:00"
+   "eps_5ans": 11.030951354677443,
+   "prix_5ans": 187.52617302951654,
+   "rendement_estime": -0.11720807878909434,
+   "prix_a_payer": 93.23365048979726,
+   "date": "2026-12-18T01:37:56+00:00"
   },
   "CRDO": {
    "ticker": "CRDO",
    "name": "Credo Technology Group Holding Ltd",
-   "price": 92.63,
+   "price": 107.14,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Semiconductors",
-   "cap": 17515587584.0,
-   "eps_ttm": 2.5470906433537017,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 20259313664.0,
+   "eps_ttm": 3.18,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2023,
-     "eps": -0.11131442102643103
+     "eps": -0.11
     },
     {
      "annee": 2024,
-     "eps": -0.17266060071209033
+     "eps": -0.18
     },
     {
      "annee": 2025,
-     "eps": 0.3048624458868136
+     "eps": 0.29
     },
     {
      "annee": 2026,
-     "eps": 2.5470906433537017
+     "eps": 2.51
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2023,
@@ -2698,7 +2698,7 @@
     },
     {
      "annee": 2026,
-     "prix": 92.62999725341797
+     "prix": 107.13999938964844
     }
    ],
    "regularite": null,
@@ -2706,51 +2706,51 @@
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 7.7731037700003105,
-   "prix_5ans": 132.14276409000527,
-   "rendement_estime": 0.0736391623851238,
-   "prix_a_payer": 65.69830804356091,
-   "date": "2026-12-17T02:39:15+00:00"
+   "eps_5ans": 9.70458984375,
+   "prix_5ans": 164.97802734375,
+   "rendement_estime": 0.09017167233352485,
+   "prix_a_payer": 82.02323703071762,
+   "date": "2026-12-18T01:37:56+00:00"
   },
   "INTU": {
    "ticker": "INTU",
    "name": "Intuit Inc.",
-   "price": 269.89,
+   "price": 274.02,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Software - Application",
-   "cap": 71107747840.0,
-   "eps_ttm": 17.012936687731013,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 72195874816.0,
+   "eps_ttm": 17.5,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2023,
-     "eps": 8.50150309712896
+     "eps": 8.42
     },
     {
      "annee": 2024,
-     "eps": 10.572023919962321
+     "eps": 10.43
     },
     {
      "annee": 2025,
-     "eps": 13.860974674791942
+     "eps": 13.67
     },
     {
      "annee": 2026,
-     "eps": 17.012936687731013
+     "eps": 16.46
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2023,
-     "prix": 608.6569213867188
+     "prix": 608.6568603515625
     },
     {
      "annee": 2024,
-     "prix": 615.6947021484375
+     "prix": 615.6946411132812
     },
     {
      "annee": 2025,
@@ -2758,51 +2758,51 @@
     },
     {
      "annee": 2026,
-     "prix": 269.8900146484375
+     "prix": 274.0199890136719
     }
    ],
-   "regularite": 0.9972988518786092,
-   "cagr_hist": 0.26016628501447303,
+   "regularite": 0.9954173608341446,
+   "cagr_hist": 0.25037201912000007,
    "g_defaut": 0.03305573905767534,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 20.016957150367947,
-   "prix_5ans": 340.2882715562551,
-   "rendement_estime": 0.04744695243448582,
-   "prix_a_payer": 169.1834119126368,
-   "date": "2026-12-17T02:39:20+00:00"
+   "eps_5ans": 20.590022555251018,
+   "prix_5ans": 350.0303834392673,
+   "rendement_estime": 0.050182304911109865,
+   "prix_a_payer": 174.02696329354353,
+   "date": "2026-12-18T01:37:59+00:00"
   },
   "ADBE": {
    "ticker": "ADBE",
    "name": "Adobe Inc.",
-   "price": 201.28,
+   "price": 202.45,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Software - Application",
-   "cap": 78338179072.0,
-   "eps_ttm": 17.263922518159806,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 78793539584.0,
+   "eps_ttm": 17.92,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 10.294372294372295
+     "eps": 10.1
     },
     {
      "annee": 2023,
-     "eps": 11.92967032967033
+     "eps": 11.82
     },
     {
      "annee": 2024,
-     "eps": 12.607709750566894
+     "eps": 12.36
     },
     {
      "annee": 2025,
-     "eps": 17.263922518159806
+     "eps": 16.7
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -2822,55 +2822,55 @@
     },
     {
      "annee": 2026,
-     "prix": 201.27999877929688
+     "prix": 202.4499969482422
     }
    ],
-   "regularite": 0.9076398765294422,
-   "cagr_hist": 0.18808232764771327,
+   "regularite": 0.909772762502509,
+   "cagr_hist": 0.18249242076044214,
    "g_defaut": 0.12083509045711094,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 30.538526187999043,
-   "prix_5ans": 519.1549451959837,
-   "rendement_estime": 0.20864643192665278,
-   "prix_a_payer": 258.1117607665018,
-   "date": "2026-12-17T02:39:21+00:00"
+   "eps_5ans": 31.699075845208057,
+   "prix_5ans": 538.884289368537,
+   "rendement_estime": 0.21628555303909658,
+   "prix_a_payer": 267.92073169178815,
+   "date": "2026-12-18T01:37:59+00:00"
   },
   "JD": {
    "ticker": "JD",
    "name": "JD.com, Inc.",
-   "price": 26.26,
+   "price": 26.36,
    "currency": "USD",
    "devise_fin": "CNY",
    "devise_mix": true,
    "sector": "Consumer Cyclical",
    "industry": "Internet Retail",
-   "cap": 35464130560.0,
-   "eps_ttm": 7.159771571096905,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 35599179776.0,
+   "eps_ttm": 11.059999999999999,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 3.3102875588856424
+     "eps": 6.42
     },
     {
      "annee": 2023,
-     "eps": 7.702227088269905
+     "eps": 15.22
     },
     {
      "annee": 2024,
-     "eps": 14.244859918434736
+     "eps": 26.86
     },
     {
      "annee": 2025,
-     "eps": 7.159771571096905
+     "eps": 12.9
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
-     "prix": 50.420169830322266
+     "prix": 50.420166015625
     },
     {
      "annee": 2023,
@@ -2886,52 +2886,52 @@
     },
     {
      "annee": 2026,
-     "prix": 26.260000228881836
+     "prix": 26.360000610351562
     }
    ],
-   "regularite": 0.3995813974540786,
-   "cagr_hist": 0.29323608723500527,
+   "regularite": 0.33986503868916607,
+   "cagr_hist": 0.2618804948091573,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 21.84988882781038,
-   "prix_5ans": 371.44811007277644,
-   "rendement_estime": 0.6987156435778508,
-   "prix_a_payer": 184.6753586987028,
-   "date": "2026-12-17T02:39:23+00:00",
+   "eps_5ans": 33.75244140624999,
+   "prix_5ans": 573.7915039062499,
+   "rendement_estime": 0.8516621171160454,
+   "prix_a_payer": 285.2757866540053,
+   "date": "2026-12-18T01:38:00+00:00",
    "devise_note": "Devises différentes : cours en USD, états financiers en CNY. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
   },
   "CAT": {
    "ticker": "CAT",
    "name": "Caterpillar Inc.",
-   "price": 544.63,
+   "price": 569.64,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Industrials",
    "industry": "Farm & Heavy Construction Machinery",
-   "cap": 249219514368.0,
-   "eps_ttm": 19.093578073172214,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 260663951360.0,
+   "eps_ttm": 25.49,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 12.985491555276294
+     "eps": 12.64
     },
     {
      "annee": 2023,
-     "eps": 20.695775802322313
+     "eps": 20.12
     },
     {
      "annee": 2024,
-     "eps": 22.58061702933721
+     "eps": 22.05
     },
     {
      "annee": 2025,
-     "eps": 19.093578073172214
+     "eps": 18.81
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -2939,11 +2939,11 @@
     },
     {
      "annee": 2023,
-     "prix": 284.2563171386719
+     "prix": 284.2563781738281
     },
     {
      "annee": 2024,
-     "prix": 354.3500671386719
+     "prix": 354.3501281738281
     },
     {
      "annee": 2025,
@@ -2951,51 +2951,51 @@
     },
     {
      "annee": 2026,
-     "prix": 544.6300048828125
+     "prix": 569.6400146484375
     }
    ],
-   "regularite": 0.4331709612089939,
-   "cagr_hist": 0.137128756490271,
+   "regularite": 0.45685957645581976,
+   "cagr_hist": 0.1416874853216783,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 58.268976053382,
-   "prix_5ans": 990.5725929074939,
-   "rendement_estime": 0.12708572565150678,
-   "prix_a_payer": 492.48964781770974,
-   "date": "2026-12-17T02:39:25+00:00"
+   "eps_5ans": 77.789306640625,
+   "prix_5ans": 1322.418212890625,
+   "rendement_estime": 0.18346023194479755,
+   "prix_a_payer": 657.4755697839598,
+   "date": "2026-12-18T01:38:01+00:00"
   },
   "DASH": {
    "ticker": "DASH",
    "name": "DoorDash, Inc.",
-   "price": 166.06,
+   "price": 169.94,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Consumer Cyclical",
    "industry": "Internet Retail",
-   "cap": 72398307328.0,
-   "eps_ttm": 2.153152468525977,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 74089897984.0,
+   "eps_ttm": 2.42,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": -3.486848323375167
+     "eps": -3.68
     },
     {
      "annee": 2023,
-     "eps": -1.3838324719513526
+     "eps": -1.42
     },
     {
      "annee": 2024,
-     "eps": 0.293082537284626
+     "eps": 0.29
     },
     {
      "annee": 2025,
-     "eps": 2.153152468525977
+     "eps": 2.13
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -3015,7 +3015,7 @@
     },
     {
      "annee": 2026,
-     "prix": 166.05999755859375
+     "prix": 169.94000244140625
     }
    ],
    "regularite": null,
@@ -3023,43 +3023,43 @@
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 6.570899867327811,
-   "prix_5ans": 111.70529774457279,
-   "rendement_estime": -0.07623448123060828,
-   "prix_a_payer": 55.537275248170126,
-   "date": "2026-12-17T02:39:26+00:00"
+   "eps_5ans": 7.38525390625,
+   "prix_5ans": 125.54931640625,
+   "rendement_estime": -0.05875269073611478,
+   "prix_a_payer": 62.4201992497914,
+   "date": "2026-12-18T01:38:02+00:00"
   },
   "NU": {
    "ticker": "NU",
    "name": "Nu Holdings Ltd.",
-   "price": 12.32,
+   "price": 12.64,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Financial Services",
    "industry": "Banks - Regional",
-   "cap": 59610738688.0,
-   "eps_ttm": 0.5908329548949389,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 61159071744.0,
+   "eps_ttm": 0.7988,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": -0.07765590508831541
+     "eps": -0.078
     },
     {
      "annee": 2023,
-     "eps": 0.2162281974564199
+     "eps": 0.2121
     },
     {
      "annee": 2024,
-     "eps": 0.409265761975619
+     "eps": 0.4034
     },
     {
      "annee": 2025,
-     "eps": 0.5908329548949389
+     "eps": 0.5846
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -3079,7 +3079,7 @@
     },
     {
      "annee": 2026,
-     "prix": 12.319999694824219
+     "prix": 12.640000343322754
     }
    ],
    "regularite": null,
@@ -3087,43 +3087,43 @@
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 1.80307908598309,
-   "prix_5ans": 30.65234446171253,
-   "rendement_estime": 0.19997057847067357,
-   "prix_a_payer": 15.239632548712853,
-   "date": "2026-12-17T02:39:27+00:00"
+   "eps_5ans": 2.437744140625,
+   "prix_5ans": 41.441650390625,
+   "rendement_estime": 0.2680547164945648,
+   "prix_a_payer": 20.60382444658404,
+   "date": "2026-12-18T01:38:02+00:00"
   },
   "DLO": {
    "ticker": "DLO",
    "name": "DLocal Limited",
-   "price": 12.61,
+   "price": 13.07,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Software - Infrastructure",
-   "cap": 3612386048.0,
-   "eps_ttm": 0.6672759461846854,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 3744162304.0,
+   "eps_ttm": 0.73,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 0.3671352488855263
+     "eps": 0.35
     },
     {
      "annee": 2023,
-     "eps": 0.5157667435934591
+     "eps": 0.49
     },
     {
      "annee": 2024,
-     "eps": 0.42180906431024523
+     "eps": 0.39
     },
     {
      "annee": 2025,
-     "eps": 0.6672759461846854
+     "eps": 0.65
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -3143,51 +3143,51 @@
     },
     {
      "annee": 2026,
-     "prix": 12.609999656677246
+     "prix": 13.069999694824219
     }
    ],
-   "regularite": 0.6260857176964421,
-   "cagr_hist": 0.22037451239951733,
+   "regularite": 0.5889270035732674,
+   "cagr_hist": 0.2291789212788069,
    "g_defaut": 0.17507912703821793,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 1.4949994384794487,
-   "prix_5ans": 25.41499045415063,
-   "rendement_estime": 0.15046913775823323,
-   "prix_a_payer": 12.635741981631812,
-   "date": "2026-12-17T02:39:29+00:00"
+   "eps_5ans": 1.6355296430660473,
+   "prix_5ans": 27.804003932122804,
+   "rendement_estime": 0.16296421302685382,
+   "prix_a_payer": 13.82350390319363,
+   "date": "2026-12-18T01:38:03+00:00"
   },
   "AXTI": {
    "ticker": "AXTI",
    "name": "AXT, Inc.",
-   "price": 35.26,
+   "price": 38.56,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
-   "cap": 2317370112.0,
-   "eps_ttm": -0.38419140900301785,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 2534254080.0,
+   "eps_ttm": 0.45,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 0.3630206180832989
+     "eps": 0.37
     },
     {
      "annee": 2023,
-     "eps": -0.4041908723072402
+     "eps": -0.42
     },
     {
      "annee": 2024,
-     "eps": -0.2562723224128048
+     "eps": -0.27
     },
     {
      "annee": 2025,
-     "eps": -0.38419140900301785
+     "eps": -0.49
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
@@ -3207,7 +3207,7 @@
     },
     {
      "annee": 2026,
-     "prix": 35.2599983215332
+     "prix": 38.560001373291016
     }
    ],
    "regularite": null,
@@ -3215,44 +3215,43 @@
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": null,
-   "prix_5ans": null,
-   "rendement_estime": null,
-   "prix_a_payer": null,
-   "date": "2026-12-17T02:39:30+00:00",
-   "nd": "BPA 12 mois négatif ou nul : pas de bénéfices à projeter."
+   "eps_5ans": 1.373291015625,
+   "prix_5ans": 23.345947265625,
+   "rendement_estime": -0.095486829407055,
+   "prix_a_payer": 11.607061843969475,
+   "date": "2026-12-18T01:38:03+00:00"
   },
   "COHR": {
    "ticker": "COHR",
    "name": "Coherent Corp.",
-   "price": 258.98,
+   "price": 287.37,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Scientific & Technical Instruments",
-   "cap": 51008360448.0,
-   "eps_ttm": 4.112319378821427,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 56600010752.0,
+   "eps_ttm": 4.82,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2023,
-     "eps": -1.8587986726415953
+     "eps": -2.93
     },
     {
      "annee": 2024,
-     "eps": -1.0220868321129009
+     "eps": -1.84
     },
     {
      "annee": 2025,
-     "eps": 0.31734071310991674
+     "eps": -0.52
     },
     {
      "annee": 2026,
-     "eps": 4.112319378821427
+     "eps": 4.12
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2023,
@@ -3268,7 +3267,7 @@
     },
     {
      "annee": 2026,
-     "prix": 258.9800109863281
+     "prix": 287.3699951171875
     }
    ],
    "regularite": null,
@@ -3276,43 +3275,43 @@
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 12.549802791813438,
-   "prix_5ans": 213.34664746082845,
-   "rendement_estime": -0.03802470410209624,
-   "prix_a_payer": 106.07098967140988,
-   "date": "2026-12-17T02:39:31+00:00"
+   "eps_5ans": 14.70947265625,
+   "prix_5ans": 250.06103515625,
+   "rendement_estime": -0.027429887599245806,
+   "prix_a_payer": 124.32452908429526,
+   "date": "2026-12-18T01:38:04+00:00"
   },
   "LRCX": {
    "ticker": "LRCX",
    "name": "Lam Research Corporation",
-   "price": 184.87,
+   "price": 199.65,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
-   "cap": 230934233088.0,
-   "eps_ttm": 5.806380356723286,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 249396969472.0,
+   "eps_ttm": 6.71,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
      "annee": 2023,
-     "eps": 3.3841204228152173
+     "eps": 3.32
     },
     {
      "annee": 2024,
-     "eps": 2.9359258151361054
+     "eps": 2.9
     },
     {
      "annee": 2025,
-     "eps": 4.223258508441446
+     "eps": 4.15
     },
     {
      "annee": 2026,
-     "eps": 5.806380356723286
+     "eps": 5.76
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2023,
@@ -3320,64 +3319,60 @@
     },
     {
      "annee": 2024,
-     "prix": 71.2490463256836
+     "prix": 71.24905395507812
     },
     {
      "annee": 2025,
-     "prix": 170.40158081054688
+     "prix": 170.4015655517578
     },
     {
      "annee": 2026,
-     "prix": 184.8699951171875
+     "prix": 199.64999389648438
     }
    ],
-   "regularite": 0.7425762369994828,
-   "cagr_hist": 0.19716283006856772,
+   "regularite": 0.7501984278944398,
+   "cagr_hist": 0.20160427998514163,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 17.719666615976827,
-   "prix_5ans": 301.2343324716061,
-   "rendement_estime": 0.10257364019839987,
-   "prix_a_payer": 149.76670197799274,
-   "date": "2026-12-17T02:39:32+00:00"
+   "eps_5ans": 20.477294921875,
+   "prix_5ans": 348.114013671875,
+   "rendement_estime": 0.1176104101121751,
+   "prix_a_payer": 173.07418882896707,
+   "date": "2026-12-18T01:38:05+00:00"
   },
   "AMAT": {
    "ticker": "AMAT",
    "name": "Applied Materials, Inc.",
-   "price": 304.9,
+   "price": 326.57,
    "currency": "USD",
    "devise_fin": "USD",
    "devise_mix": false,
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
-   "cap": 239995191296.0,
-   "eps_ttm": 8.824716267339218,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 257052246016.0,
+   "eps_ttm": 12.62,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
    "eps_hist": [
     {
-     "annee": 2022,
-     "eps": 7.731042654028436
-    },
-    {
      "annee": 2023,
-     "eps": 8.230492196878751
+     "eps": 8.11
     },
     {
      "annee": 2024,
-     "eps": 8.773838630806846
+     "eps": 8.61
     },
     {
      "annee": 2025,
-     "eps": 8.824716267339218
+     "eps": 8.66
+    },
+    {
+     "annee": 2026,
+     "eps": 12.62
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
-    {
-     "annee": 2022,
-     "prix": 94.3105239868164
-    },
     {
      "annee": 2023,
      "prix": 158.41635131835938
@@ -3392,59 +3387,59 @@
     },
     {
      "annee": 2026,
-     "prix": 304.8999938964844
+     "prix": 326.57000732421875
     }
    ],
-   "regularite": 0.9152024357954123,
-   "cagr_hist": 0.045091287331250784,
+   "regularite": 0.7224146043268953,
+   "cagr_hist": 0.15881159896875796,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 26.930896811948298,
-   "prix_5ans": 457.82524580312105,
-   "rendement_estime": 0.08469705886286083,
-   "prix_a_payer": 227.62006104553282,
-   "date": "2026-12-17T02:39:33+00:00"
+   "eps_5ans": 38.51318359375,
+   "prix_5ans": 654.72412109375,
+   "rendement_estime": 0.14925502416023395,
+   "prix_a_payer": 325.5136010464328,
+   "date": "2026-12-18T01:38:05+00:00"
   },
   "CSU.TO": {
    "ticker": "CSU.TO",
    "name": "Constellation Software Inc.",
-   "price": 2769.08,
+   "price": 2812.47,
    "currency": "CAD",
    "devise_fin": "USD",
    "devise_mix": true,
    "sector": "Technology",
    "industry": "Software - Application",
-   "cap": 58681044992.0,
-   "eps_ttm": 24.16059623821404,
-   "eps_base_note": "dernier BPA annuel (Yahoo)",
+   "cap": 59600543744.0,
+   "eps_ttm": 24.15,
+   "eps_base_note": "dernier BPA annuel (Yahoo) — trimestriel écarté (incohérent)",
    "eps_hist": [
     {
      "annee": 2022,
-     "eps": 24.16059623821404
+     "eps": 24.18
     },
     {
      "annee": 2023,
-     "eps": 26.661595458185417
+     "eps": 26.67
     },
     {
      "annee": 2024,
-     "eps": 34.494913769793875
+     "eps": 34.48
     },
     {
      "annee": 2025,
-     "eps": 24.16059623821404
+     "eps": 24.15
     }
    ],
-   "eps_hist_source": "Yahoo (bilan — approximatif)",
+   "eps_hist_source": "Yahoo (Diluted EPS)",
    "prix_hist": [
     {
      "annee": 2022,
-     "prix": 2100.9638671875
+     "prix": 2100.963623046875
     },
     {
      "annee": 2023,
-     "prix": 3271.259521484375
+     "prix": 3271.25927734375
     },
     {
      "annee": 2024,
@@ -3456,25 +3451,25 @@
     },
     {
      "annee": 2026,
-     "prix": 2769.080078125
+     "prix": 2812.469970703125
     }
    ],
-   "regularite": 0.0391044536876618,
-   "cagr_hist": 0.0,
+   "regularite": 0.037892833692750094,
+   "cagr_hist": -0.0004137360836334869,
    "g_defaut": 0.25,
    "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
    "per_final": 17.0,
-   "eps_5ans": 73.7322883246278,
-   "prix_5ans": 1253.4489015186728,
-   "rendement_estime": -0.14659688009797256,
-   "prix_a_payer": 623.1856327202814,
-   "date": "2026-12-17T02:39:35+00:00",
+   "eps_5ans": 73.699951171875,
+   "prix_5ans": 1252.899169921875,
+   "rendement_estime": -0.14932113181660456,
+   "prix_a_payer": 622.9123189596952,
+   "date": "2026-12-18T01:38:07+00:00",
    "devise_note": "Devises différentes : cours en CAD, états financiers en USD. Le BPA n'est pas converti : la projection mélange les devises et n'est pas comparable au cours."
   },
   "TOI.TO": {
    "ticker": "TOI.TO",
    "erreur": "'currentTradingPeriod'",
-   "date": "2026-12-17T02:39:57+00:00"
+   "date": "2026-12-18T01:38:27+00:00"
   },
   "ASML": {
    "ticker": "ASML",
