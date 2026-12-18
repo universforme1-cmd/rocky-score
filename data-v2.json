@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T01:59:17+00:00",
+ "updated": "2026-12-18T15:34:31+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -1059,14 +1059,14 @@
   },
   "GMED": {
    "ticker": "GMED",
-   "name": "GMED",
-   "price": 73.62999725341797,
+   "name": "Globus Medical, Inc.",
+   "price": 78.45,
    "currency": "USD",
-   "sector": null,
-   "industry": null,
+   "sector": "Healthcare",
+   "industry": "Medical Devices",
    "earn_date": "2027-02-25",
-   "journal": "2026-12-10 | GMED | NON | 73.63 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | n/d",
-   "date": "2026-12-10T17:07:10+00:00",
+   "journal": "2026-12-18 | GMED | NON | 78.45 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +14.5 %/an",
+   "date": "2026-12-18T15:34:31+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 %",
    "checks": [
@@ -1082,8 +1082,8 @@
     {
      "groupe": "Intouchables",
      "label": "Dette nette / EBITDA ≤ 2×",
-     "ok": null,
-     "val": "n/d",
+     "ok": true,
+     "val": "trésorerie nette",
      "barre": "≤ 2×",
      "note": "",
      "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
@@ -1092,7 +1092,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "9.75 Md$",
+     "val": "10.39 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -1101,9 +1101,9 @@
      "groupe": "Intouchables",
      "label": "Dilution < 5 %/an",
      "ok": false,
-     "val": "+10.5 %",
+     "val": "+10.1 %",
      "barre": "< +5 %/an",
-     "note": "actions au bilan 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
+     "note": "actions diluées moyennes 2022→2025 (Yahoo). Émissions annoncées : à vérifier.",
      "pourquoi": "Chaque action émise réduit ta part du gâteau."
     },
     {
@@ -1112,7 +1112,7 @@
      "ok": true,
      "val": "secteur non cyclique",
      "barre": "cyclique ET marge ≥ 90 % du max",
-     "note": "Classement automatique (n/d) : à confirmer.",
+     "note": "Classement automatique (Medical Devices) : à confirmer.",
      "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
     },
     {
@@ -1127,17 +1127,17 @@
     {
      "groupe": "Croissance",
      "label": "Croissance retenue g ≥ +7 %/an",
-     "ok": null,
-     "val": "+25.0 % (une seule mesure, non concluant)",
+     "ok": true,
+     "val": "+14.5 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +28.0 % (bénéfice net / actions au bilan (fin d'exercice) 2022→2025 (3 ans)) · Consensus n/d (consensus indisponible) · retenue : historique, plafond 25 %.",
+     "note": "Historique +28.4 % (BPA dilué publié 2022→2025 (3 ans)) · Consensus +14.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 27.4 % · DCF n/d",
+     "val": "décote 22.6 % · DCF 117.91 (prix -33 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -1145,27 +1145,51 @@
     {
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
-     "ok": null,
-     "val": "n/d",
+     "ok": true,
+     "val": "+14.5 %",
      "barre": "≥ +12 %/an",
-     "note": "P/E forward ou croissance indisponible",
+     "note": "g +14.5 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 14.7 → 14.7 ; médiane 45.0 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
-   "flags": [
-    "Croissance retenue sur une seule mesure : l'autre est indisponible."
-   ],
+   "flags": [],
    "manuels": [
     "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
-   "dcf": null,
-   "rendement": null,
-   "prix_max": null,
+   "dcf": {
+    "value": 117.91439882559423,
+    "g": 0.05551116008400214,
+    "g_source": "revenus forward",
+    "vt_share": 0.730095482596145,
+    "value_g_moins5": 95.94531344833047,
+    "mos": 0.5030516102688876,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.05551116008400214,
+     "BPA forward": 0.14512567340086013,
+     "FCF": 0.76998290718882,
+     "BPA historique": 0.2844132572224245
+    }
+   },
+   "rendement": {
+    "g": 0.14512567340086013,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 14.735355,
+    "pe_med": 44.97484165238864,
+    "pe_med_n": 4.0,
+    "pe_sortie": 14.735355,
+    "contraction": 0.0,
+    "base": 0.14512567340086013,
+    "total": 0.14512567340086013,
+    "prix_max": 151.15732113725
+   },
+   "prix_max": 94.33151906047539,
    "financiere": false,
    "cyclique": false,
-   "sommet": 101.4000015258789,
-   "decote": 0.27386591572558894
+   "sommet": 101.4,
+   "decote": 0.22633136094674555
   },
   "CAT": {
    "ticker": "CAT",
