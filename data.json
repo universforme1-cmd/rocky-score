@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T15:36:11+00:00",
+ "updated": "2026-12-18T15:59:09+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -12127,6 +12127,162 @@
      {
       "label": "Ancre prix (comme le filtre principal)",
       "ok": false,
+      "det": "Reprend le check 6 principal : décote >= 25 % ou >= 20 % sous le DCF."
+     }
+    ]
+   }
+  },
+  "NVO": {
+   "ticker": "NVO",
+   "name": "Novo Nordisk A/S",
+   "price": 38.81,
+   "currency": "USD",
+   "sector": "Healthcare",
+   "industry": "Drug Manufacturers - General",
+   "score": 5,
+   "verdict": "NON",
+   "fails": [
+    "Croissance BPA forward (parcours)",
+    "Croissance revenus forward"
+   ],
+   "checks": [
+    {
+     "label": "Croissance BPA forward (parcours)",
+     "ok": false,
+     "val": "0y +3 % · +1y -2 %",
+     "barre": "plancher +10 % · parcours >= +20 %/an",
+     "margin": "Année la plus faible : -2 % (plancher +10 %) ; parcours composé : +0.4 %/an (barre +20 %/an). Moyenne du parcours : +0.4 % — à titre de référence seulement."
+    },
+    {
+     "label": "Croissance revenus forward",
+     "ok": false,
+     "val": "+1.5 %",
+     "barre": ">= +20 %/an",
+     "margin": "-18.5 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
+    },
+    {
+     "label": "P/E forward",
+     "ok": true,
+     "val": "11.05x",
+     "barre": "<= 20x",
+     "margin": "-45 % vs la barre de 20x."
+    },
+    {
+     "label": "FCF TTM",
+     "ok": true,
+     "val": "44.97 Md$",
+     "barre": "> 0",
+     "margin": "Source : 4 derniers trimestres, OCF - capex (Yahoo)."
+    },
+    {
+     "label": "Dette nette / EBITDA",
+     "ok": true,
+     "val": "0.49x",
+     "barre": "<= 2x",
+     "margin": "Dette nette 88.13 Md$ / EBITDA 181.56 Md$."
+    },
+    {
+     "label": "Ancre prix (décote ou DCF)",
+     "ok": true,
+     "val": "-39.5 %",
+     "barre": ">= 25 % ou >= 20 % sous le DCF",
+     "margin": "Décote -39.5 % (barre 25 % — passe) · marge sous le DCF +74.3 % (prix 38.81 vs valeur 151.16 USD — barre 20 % — passe)."
+    },
+    {
+     "label": "Capitalisation",
+     "ok": true,
+     "val": "170.88 Md$",
+     "barre": ">= 2 Md$",
+     "margin": "85.4x le plancher."
+    }
+   ],
+   "flags": [
+    "Qualité du reporting : résultats publiés le 2026-11-04 sans 10-Q/10-K déposé depuis (44 jours) — dépôt périodique en retard.",
+    "Qualité du reporting : DSO ~109 jours, en hausse de 18 jours vs le même trimestre l'an passé (92 jours) — créances à surveiller.",
+    "Bêta 0.34."
+   ],
+   "dcf": {
+    "value": 151.16314948528466,
+    "mos": 2.8949536069385378,
+    "implied": null,
+    "implied_note": "< -20 %",
+    "note": "Hypothèses : FCF 44.97 Md$ en base, croissance prudente (min. des mesures) 0.4 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
+   },
+   "rdca": {
+    "anchor": 84.02371978759766,
+    "buy": [
+     33.60948791503906,
+     41.17162269592285
+    ],
+    "sm": [
+     28.568064727783206,
+     33.60948791503906
+    ],
+    "add_hi": 62.17755264282226,
+    "zone": "Buy Zone",
+    "mult": "2X DCA"
+   },
+   "qualite": [
+    {
+     "label": "ROE",
+     "val": 0.58384,
+     "seuil": 0.15,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIC",
+     "val": 0.35417300276343955,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIIC",
+     "val": 0.2471494345298231,
+     "seuil": 0.1,
+     "lo": -0.1,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROCE",
+     "val": 0.45135174063194,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    }
+   ],
+   "date": "2026-12-18T15:59:09+00:00",
+   "compounders": {
+    "verdict": "NON",
+    "rows": [
+     {
+      "label": "Rendement espéré >= 12 %/an",
+      "ok": false,
+      "det": "Croissance +0.4 % (plafonnée à 25 %) + dividende 4.5 % + rachats nets 0.0 % - contraction 0.0 % = +4.9 %/an (barre 12 % ; croissance brute +0.4 %/an, plancher +7 %)."
+     },
+     {
+      "label": "ROIC soutenu >= 15 %",
+      "ok": true,
+      "det": "ROIC 52.0 % (moyenne sur 4 exercice(s)) — barre 15 %."
+     },
+     {
+      "label": "Intouchables (FCF, levier, cap)",
+      "ok": true,
+      "det": "FCF > 0, levier <= 2x, cap >= 2 Md$ : respectés."
+     },
+     {
+      "label": "Discipline du capital",
+      "ok": false,
+      "det": "Retour 4.5 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF -23.3 %/an."
+     },
+     {
+      "label": "Ancre prix (comme le filtre principal)",
+      "ok": true,
       "det": "Reprend le check 6 principal : décote >= 25 % ou >= 20 % sous le DCF."
      }
     ]
