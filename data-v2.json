@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T03:09:51+00:00",
+ "updated": "2026-12-23T16:47:14+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -5033,13 +5033,13 @@
   "LRCX": {
    "ticker": "LRCX",
    "name": "Lam Research Corporation",
-   "price": 180.08,
+   "price": 177.45,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
    "earn_date": "2027-01-27",
-   "journal": "2026-12-23 | LRCX | À VÉRIFIER | 180.08 USD | Données manquantes : Pas de cyclique au pic | +23.3 %/an",
-   "date": "2026-12-23T03:09:21+00:00",
+   "journal": "2026-12-23 | LRCX | À VÉRIFIER | 177.45 USD | Données manquantes : Pas de cyclique au pic | +23.3 %/an",
+   "date": "2026-12-23T16:47:14+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -5065,7 +5065,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "224.95 Md$",
+     "val": "221.67 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -5110,7 +5110,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 58.9 % · DCF 75.17 (prix +140 % vs DCF)",
+     "val": "décote 59.5 % · DCF 75.17 (prix +136 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -5121,7 +5121,7 @@
      "ok": true,
      "val": "+23.3 %",
      "barre": "≥ +12 %/an",
-     "note": "g +20.2 % + dividende 0.7 % + rachats nets 2.4 % + contraction +0.0 % (P/E 14.7 → 14.7 ; médiane 29.6 sur 4 exercices)",
+     "note": "g +20.2 % + dividende 0.7 % + rachats nets 2.4 % + contraction +0.0 % (P/E 14.5 → 14.5 ; médiane 29.6 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -5136,7 +5136,7 @@
     "g_source": "FCF",
     "vt_share": 0.7134322867750424,
     "value_g_moins5": 60.95087293349288,
-    "mos": -0.5825823155056911,
+    "mos": -0.5763957361299794,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.19706937049778994,
@@ -5147,22 +5147,22 @@
    },
    "rendement": {
     "g": 0.20160427998514163,
-    "dy": 0.007330075521990226,
+    "dy": 0.007438715131022824,
     "bb": 0.024454190277027443,
-    "pe_fwd": 14.699089,
-    "pe_med": 29.632172832164123,
+    "pe_fwd": 14.484414,
+    "pe_med": 29.632173751368285,
     "pe_med_n": 4.0,
-    "pe_sortie": 14.699089,
+    "pe_sortie": 14.484414,
     "contraction": 0.0,
-    "base": 0.2333885457841593,
-    "total": 0.2333885457841593,
-    "prix_max": 559.0470791232891
+    "base": 0.2334971853931919,
+    "total": 0.2334971853931919,
+    "prix_max": 559.3897300536379
    },
    "prix_max": 328.875,
    "financiere": false,
    "cyclique": true,
    "sommet": 438.5,
-   "decote": 0.5893272519954389
+   "decote": 0.5953249714937286
   },
   "AMAT": {
    "ticker": "AMAT",
