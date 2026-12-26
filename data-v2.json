@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T02:55:57+00:00",
+ "updated": "2026-12-26T02:47:49+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -931,8 +931,8 @@
    "sector": "Industrials",
    "industry": "Metal Fabrication",
    "earn_date": "2027-02-02",
-   "journal": "2026-12-25 | MLI | NON | 52.67 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +7.4 %/an",
-   "date": "2026-12-25T02:55:11+00:00",
+   "journal": "2026-12-26 | MLI | NON | 52.67 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +7.4 %/an",
+   "date": "2026-12-26T02:47:09+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
    "checks": [
@@ -1043,7 +1043,7 @@
     "dy": 0.013290298082399846,
     "bb": 0.004791138070926126,
     "pe_fwd": 11.326881,
-    "pe_med": 11.592824484745128,
+    "pe_med": 11.592824844622228,
     "pe_med_n": 4.0,
     "pe_sortie": 11.326881,
     "contraction": 0.0,
@@ -1199,8 +1199,8 @@
    "sector": "Industrials",
    "industry": "Farm & Heavy Construction Machinery",
    "earn_date": "2027-02-02",
-   "journal": "2026-12-25 | CAT | NON | 588.78 USD | Échec structurel : Dette nette / EBITDA ≤ 2× | +15.8 %/an",
-   "date": "2026-12-25T02:55:20+00:00",
+   "journal": "2026-12-26 | CAT | NON | 588.78 USD | Échec structurel : Dette nette / EBITDA ≤ 2× | +15.8 %/an",
+   "date": "2026-12-26T02:47:17+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Dette nette / EBITDA ≤ 2×",
    "checks": [
@@ -1311,15 +1311,15 @@
     "dy": 0.011073745711471178,
     "bb": 0.037934125442507294,
     "pe_fwd": 18.290854,
-    "pe_med": 16.96284022526002,
+    "pe_med": 16.962841344025463,
     "pe_med_n": 4.0,
-    "pe_sortie": 16.96284022526002,
-    "contraction": -0.014962152024730613,
+    "pe_sortie": 16.962841344025463,
+    "contraction": -0.014962139031313604,
     "base": 0.17299110259143652,
-    "total": 0.1580289505667059,
-    "prix_max": 716.881446821698
+    "total": 0.15802896356012291,
+    "prix_max": 716.8814941028241
    },
-   "prix_max": 716.881446821698,
+   "prix_max": 716.8814941028241,
    "financiere": false,
    "cyclique": true,
    "sommet": 1073.46,
@@ -1333,8 +1333,8 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "earn_date": "2027-03-03",
-   "journal": "2026-12-25 | CRDO | NON | 94.15 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +25.0 %/an",
-   "date": "2026-12-25T02:55:06+00:00",
+   "journal": "2026-12-26 | CRDO | NON | 94.15 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-26T02:47:05+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 %",
    "checks": [
@@ -1469,8 +1469,8 @@
    "sector": "Financial Services",
    "industry": "Credit Services",
    "earn_date": "2027-01-28",
-   "journal": "2026-12-25 | MA | PAS ENCORE | 685.49 USD | Seul le prix bloque : Ancre prix, Rendement espéré ≥ 12 %/an | +9.7 %/an",
-   "date": "2026-12-25T02:54:38+00:00",
+   "journal": "2026-12-26 | MA | PAS ENCORE | 685.49 USD | Seul le prix bloque : Ancre prix, Rendement espéré ≥ 12 %/an | +9.7 %/an",
+   "date": "2026-12-26T02:46:44+00:00",
    "verdict": "PAS ENCORE",
    "raison": "Seul le prix bloque : Ancre prix, Rendement espéré ≥ 12 %/an",
    "checks": [
@@ -1568,14 +1568,14 @@
     "g": 0.10142859518345859,
     "dy": 0.005835241943719091,
     "bb": 0.022831056047155407,
-    "pe_fwd": 29.562632,
-    "pe_med": 34.874829698473505,
+    "pe_fwd": 29.568394,
+    "pe_med": 34.874827118796574,
     "pe_med_n": 4.0,
     "pe_sortie": 25.0,
-    "contraction": -0.03297125817569224,
+    "contraction": -0.03300895013819449,
     "base": 0.1300948931743331,
-    "total": 0.09712363499864085,
-    "prix_max": 609.8600869527011
+    "total": 0.0970859430361386,
+    "prix_max": 609.7412433719161
    },
    "prix_max": 514.1175000000001,
    "financiere": true,
@@ -1591,8 +1591,8 @@
    "sector": "Financial Services",
    "industry": "Financial Data & Stock Exchanges",
    "earn_date": "2027-02-09",
-   "journal": "2026-12-25 | SPGI | NON | 470.15 USD | Échec structurel : ROE moyen ≥ 15 %, rendement < 12 % même sans contraction du multiple | +11.7 %/an",
-   "date": "2026-12-25T02:54:40+00:00",
+   "journal": "2026-12-26 | SPGI | NON | 470.15 USD | Échec structurel : ROE moyen ≥ 15 %, rendement < 12 % même sans contraction du multiple | +11.7 %/an",
+   "date": "2026-12-26T02:46:46+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROE moyen ≥ 15 %, rendement < 12 % même sans contraction du multiple",
    "checks": [
@@ -1713,8 +1713,8 @@
    "sector": "Consumer Cyclical",
    "industry": "Travel Services",
    "earn_date": "2027-02-24",
-   "journal": "2026-12-25 | BKNG | PASSE | 153.00 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +22.9 %/an",
-   "date": "2026-12-25T02:54:41+00:00",
+   "journal": "2026-12-26 | BKNG | PASSE | 153.00 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +22.9 %/an",
+   "date": "2026-12-26T02:46:47+00:00",
    "verdict": "PASSE",
    "raison": "Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat.",
    "checks": [
@@ -1825,7 +1825,7 @@
     "dy": 0.010980392156862745,
     "bb": 0.06594837801677622,
     "pe_fwd": 12.508482,
-    "pe_med": 28.854169075317742,
+    "pe_med": 28.85416959548305,
     "pe_med_n": 4.0,
     "pe_sortie": 12.508482,
     "contraction": 0.0,
@@ -1836,8 +1836,8 @@
    "prix_max": 195.62009211862937,
    "financiere": false,
    "cyclique": false,
-   "sommet": 228.4397735595703,
-   "decote": 0.33023922403730566
+   "sommet": 228.43978881835938,
+   "decote": 0.33023926877442633
   },
   "MSFT": {
    "ticker": "MSFT",
@@ -1847,8 +1847,8 @@
    "sector": "Technology",
    "industry": "Software - Infrastructure",
    "earn_date": "2027-01-27",
-   "journal": "2026-12-25 | MSFT | PAS ENCORE | 466.63 USD | Seul le prix bloque : Ancre prix | +13.5 %/an",
-   "date": "2026-12-25T02:54:43+00:00",
+   "journal": "2026-12-26 | MSFT | PAS ENCORE | 466.63 USD | Seul le prix bloque : Ancre prix | +13.5 %/an",
+   "date": "2026-12-26T02:46:48+00:00",
    "verdict": "PAS ENCORE",
    "raison": "Seul le prix bloque : Ancre prix",
    "checks": [
@@ -1958,14 +1958,14 @@
     "g": 0.1256118725753883,
     "dy": 0.008400660051861217,
     "bb": 0.0008483283082364457,
-    "pe_fwd": 19.2601,
-    "pe_med": 35.13815988384543,
+    "pe_fwd": 19.279236,
+    "pe_med": 35.13815876516588,
     "pe_med_n": 4.0,
-    "pe_sortie": 19.2601,
+    "pe_sortie": 19.279236,
     "contraction": 0.0,
     "base": 0.13486086093548597,
     "total": 0.13486086093548597,
-    "prix_max": 652.7791266855725
+    "prix_max": 652.1311974124283
    },
    "prix_max": 419.36249999999995,
    "financiere": false,
@@ -1981,8 +1981,8 @@
    "sector": "Financial Services",
    "industry": "Asset Management",
    "earn_date": "2027-02-02",
-   "journal": "2026-12-25 | HLNE | NON | 76.21 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +8.8 %/an",
-   "date": "2026-12-25T02:54:44+00:00",
+   "journal": "2026-12-26 | HLNE | NON | 76.21 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +8.8 %/an",
+   "date": "2026-12-26T02:46:50+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
    "checks": [
@@ -2081,7 +2081,7 @@
     "dy": 0.031491930192888075,
     "bb": 0.0,
     "pe_fwd": 10.138582,
-    "pe_med": 24.648185150564217,
+    "pe_med": 24.6481867037015,
     "pe_med_n": 4.0,
     "pe_sortie": 10.138582,
     "contraction": 0.0,
@@ -2092,8 +2092,8 @@
    "prix_max": null,
    "financiere": true,
    "cyclique": false,
-   "sommet": 183.821533203125,
-   "decote": 0.5854130978453594
+   "sommet": 183.82151794433594,
+   "decote": 0.585413063431031
   },
   "TSM": {
    "ticker": "TSM",
@@ -2103,8 +2103,8 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "earn_date": "2027-01-14",
-   "journal": "2026-12-25 | TSM | À VÉRIFIER | 348.11 USD | Données manquantes : Pas de cyclique au pic | -24.4 %/an",
-   "date": "2026-12-25T02:54:46+00:00",
+   "journal": "2026-12-26 | TSM | À VÉRIFIER | 348.11 USD | Données manquantes : Pas de cyclique au pic | -24.4 %/an",
+   "date": "2026-12-26T02:46:51+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -2168,7 +2168,7 @@
      "ok": true,
      "val": "+19.6 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +19.6 % (BPA dilué publié 2022→2025 (3 ans)) · Consensus +23.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "note": "Historique +19.6 % (BPA dilué publié 2022→2025 (3 ans)) · Consensus +23.2 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
@@ -2205,7 +2205,7 @@
     "significatif": true,
     "mesures": {
      "revenus forward": 0.38124015011312196,
-     "BPA forward": 0.23532506370967643,
+     "BPA forward": 0.23211850395043476,
      "FCF": 0.23961669846341938,
      "BPA historique": 0.19578286214432916
     }
@@ -2215,15 +2215,15 @@
     "dy": 0.01157680043664359,
     "bb": 0.0,
     "pe_fwd": 14.860916,
-    "pe_med": 0.736153127220835,
+    "pe_med": 0.7361531504457803,
     "pe_med_n": 4.0,
-    "pe_sortie": 0.736153127220835,
-    "contraction": -0.4517425820796437,
+    "pe_sortie": 0.7361531504457803,
+    "contraction": -0.4517425786202416,
     "base": 0.20735966258097274,
-    "total": -0.24438291949867094,
-    "prix_max": 27.235840418465074
+    "total": -0.24438291603926884,
+    "prix_max": 27.23584127773046
    },
-   "prix_max": 27.235840418465074,
+   "prix_max": 27.23584127773046,
    "financiere": false,
    "cyclique": true,
    "sommet": 487.47,
@@ -2237,8 +2237,8 @@
    "sector": "Industrials",
    "industry": "Engineering & Construction",
    "earn_date": "2027-02-18",
-   "journal": "2026-12-25 | FIX | À VÉRIFIER | 1191.33 USD | Données manquantes : Pas de cyclique au pic | +21.5 %/an",
-   "date": "2026-12-25T02:54:48+00:00",
+   "journal": "2026-12-26 | FIX | À VÉRIFIER | 1191.33 USD | Données manquantes : Pas de cyclique au pic | +21.5 %/an",
+   "date": "2026-12-26T02:46:52+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -2309,7 +2309,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 42.6 % · DCF 2141.12 (prix -44 % vs DCF)",
+     "val": "décote 42.6 % · DCF 2144.23 (prix -44 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -2330,34 +2330,34 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 2141.115876389873,
-    "g": 0.20575312761428077,
+    "value": 2144.2292142749543,
+    "g": 0.20614395031190225,
     "g_source": "BPA forward",
-    "vt_share": 0.7780879570923903,
-    "value_g_moins5": 1773.3067176663358,
-    "mos": 0.7972483496511236,
+    "vt_share": 0.7781896022168024,
+    "value_g_moins5": 1775.9564795290728,
+    "mos": 0.7998616791946433,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.2681714403614057,
-     "BPA forward": 0.20575312761428077,
+     "BPA forward": 0.20614395031190225,
      "FCF": 0.5971458976318065,
      "BPA historique": 0.6178475841689988
     }
    },
    "rendement": {
-    "g": 0.20575312761428077,
+    "g": 0.20614395031190225,
     "dy": 0.003357591935064172,
     "bb": 0.005888234728178787,
-    "pe_fwd": 17.69841,
+    "pe_fwd": 17.732416,
     "pe_med": 25.7468281387005,
     "pe_med_n": 4.0,
-    "pe_sortie": 17.69841,
+    "pe_sortie": 17.732416,
     "contraction": 0.0,
-    "base": 0.21499895427752375,
-    "total": 0.21499895427752375,
-    "prix_max": 2771.994920387134
+    "base": 0.21538977697514522,
+    "total": 0.21538977697514522,
+    "prix_max": 2772.660648636818
    },
-   "prix_max": 1712.8927011118985,
+   "prix_max": 1715.3833714199636,
    "financiere": false,
    "cyclique": true,
    "sommet": 2073.99,
@@ -2371,8 +2371,8 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "earn_date": "2027-01-27",
-   "journal": "2026-12-25 | FLEX | NON | 85.31 USD | Échec structurel : ROIC moyen ≥ 15 % | +17.1 %/an",
-   "date": "2026-12-25T02:54:50+00:00",
+   "journal": "2026-12-26 | FLEX | NON | 85.31 USD | Échec structurel : ROIC moyen ≥ 15 % | +17.1 %/an",
+   "date": "2026-12-26T02:46:54+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -2436,7 +2436,7 @@
      "ok": true,
      "val": "+10.6 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +10.6 % (BPA dilué publié 2023→2026 (3 ans)) · Consensus +69.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "note": "Historique +10.6 % (BPA dilué publié 2023→2026 (3 ans)) · Consensus +68.0 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
@@ -2473,7 +2473,7 @@
     "significatif": true,
     "mesures": {
      "revenus forward": 0.3187985255540853,
-     "BPA forward": 0.6950859998131629,
+     "BPA forward": 0.6800450103342817,
      "FCF": 0.4947494260835692,
      "BPA historique": 0.10647725620936432
     }
@@ -2505,8 +2505,8 @@
    "sector": "Communication Services",
    "industry": "Entertainment",
    "earn_date": "2027-01-21",
-   "journal": "2026-12-25 | NFLX | NON | 65.59 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +5.5 %/an",
-   "date": "2026-12-25T02:54:51+00:00",
+   "journal": "2026-12-26 | NFLX | NON | 65.59 USD | Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +5.5 %/an",
+   "date": "2026-12-26T02:46:55+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
    "checks": [
@@ -2639,8 +2639,8 @@
    "sector": "Consumer Cyclical",
    "industry": "Internet Retail",
    "earn_date": "2027-03-02",
-   "journal": "2026-12-25 | SE | NON | 76.81 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
-   "date": "2026-12-25T02:54:53+00:00",
+   "journal": "2026-12-26 | SE | NON | 76.81 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-26T02:46:56+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -2775,8 +2775,8 @@
    "sector": "Industrials",
    "industry": "Electrical Equipment & Parts",
    "earn_date": "2027-02-10",
-   "journal": "2026-12-25 | VRT | NON | 185.55 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.2 %/an",
-   "date": "2026-12-25T02:54:55+00:00",
+   "journal": "2026-12-26 | VRT | NON | 185.55 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.2 %/an",
+   "date": "2026-12-26T02:46:58+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -2840,7 +2840,7 @@
      "ok": null,
      "val": "+25.0 % (une seule mesure, non concluant)",
      "barre": "≥ +7 %/an",
-     "note": "Historique n/d (BPA dilué publié 2022→2025 (3 ans) : base négative, non significatif) · Consensus +36.2 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique n/d (BPA dilué publié 2022→2025 (3 ans) : base négative, non significatif) · Consensus +41.2 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
@@ -2858,7 +2858,7 @@
      "ok": true,
      "val": "+25.2 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.2 % + rachats nets 0.0 % + contraction +0.0 % (P/E 18.8 → 18.8 ; médiane 47.5 sur 3 exercices)",
+     "note": "g +25.0 % + dividende 0.2 % + rachats nets 0.0 % + contraction +0.0 % (P/E 18.7 → 18.7 ; médiane 47.5 sur 3 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -2879,7 +2879,7 @@
     "significatif": true,
     "mesures": {
      "revenus forward": 0.33200376944972954,
-     "BPA forward": 0.36227819081084855,
+     "BPA forward": 0.4119783039847653,
      "FCF": null,
      "BPA historique": null
     }
@@ -2888,14 +2888,14 @@
     "g": 0.25,
     "dy": 0.0015629210455402854,
     "bb": 0.0,
-    "pe_fwd": 18.792025,
+    "pe_fwd": 18.688549,
     "pe_med": 47.45195674057231,
     "pe_med_n": 3.0,
-    "pe_sortie": 18.792025,
+    "pe_sortie": 18.688549,
     "contraction": 0.0,
     "base": 0.2515629210455403,
     "total": 0.2515629210455403,
-    "prix_max": 499.73020063109004
+    "prix_max": 502.49714001415845
    },
    "prix_max": 284.95125,
    "financiere": false,
@@ -2911,8 +2911,8 @@
    "sector": "Healthcare",
    "industry": "Medical Devices",
    "earn_date": "2027-01-28",
-   "journal": "2026-12-25 | SYK | NON | 298.98 USD | Échec structurel : ROIC moyen ≥ 15 % | +12.1 %/an",
-   "date": "2026-12-25T02:54:57+00:00",
+   "journal": "2026-12-26 | SYK | NON | 298.98 USD | Échec structurel : ROIC moyen ≥ 15 % | +12.1 %/an",
+   "date": "2026-12-26T02:46:59+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -2976,7 +2976,7 @@
      "ok": true,
      "val": "+10.8 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +10.8 % (BPA dilué publié 2022→2025 (3 ans)) · Consensus +33.4 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "note": "Historique +10.8 % (BPA dilué publié 2022→2025 (3 ans)) · Consensus +31.5 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
@@ -3013,7 +3013,7 @@
     "significatif": true,
     "mesures": {
      "revenus forward": 0.07021462747054708,
-     "BPA forward": 0.33357566103909053,
+     "BPA forward": 0.3150231428001158,
      "FCF": 0.28131752716983227,
      "BPA historique": 0.10831881855201275
     }
@@ -3022,14 +3022,14 @@
     "g": 0.10831881855201275,
     "dy": 0.012308515619773898,
     "bb": 0.0,
-    "pe_fwd": 18.367483,
+    "pe_fwd": 18.36895,
     "pe_med": 39.82467921048649,
     "pe_med_n": 4.0,
-    "pe_sortie": 18.367483,
+    "pe_sortie": 18.36895,
     "contraction": 0.0,
     "base": 0.12062733417178664,
     "total": 0.12062733417178664,
-    "prix_max": 408.2208343211579
+    "prix_max": 408.18823256852914
    },
    "prix_max": 292.8046646118164,
    "financiere": false,
@@ -3045,8 +3045,8 @@
    "sector": "Healthcare",
    "industry": "Health Information Services",
    "earn_date": "2027-03-10",
-   "journal": "2026-12-25 | VEEV | NON | 274.38 USD | Échec structurel : ROIC moyen ≥ 15 % | +20.6 %/an",
-   "date": "2026-12-25T02:54:59+00:00",
+   "journal": "2026-12-26 | VEEV | NON | 274.38 USD | Échec structurel : ROIC moyen ≥ 15 % | +20.6 %/an",
+   "date": "2026-12-26T02:47:01+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -3179,8 +3179,8 @@
    "sector": "Industrials",
    "industry": "Engineering & Construction",
    "earn_date": "2027-02-24",
-   "journal": "2026-12-25 | STRL | À VÉRIFIER | 292.81 USD | Données manquantes : Pas de cyclique au pic | +24.3 %/an",
-   "date": "2026-12-25T02:55:00+00:00",
+   "journal": "2026-12-26 | STRL | À VÉRIFIER | 292.81 USD | Données manquantes : Pas de cyclique au pic | +24.6 %/an",
+   "date": "2026-12-26T02:47:02+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -3242,9 +3242,9 @@
      "groupe": "Croissance",
      "label": "Croissance retenue g ≥ +7 %/an",
      "ok": true,
-     "val": "+24.3 %",
+     "val": "+24.6 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +43.7 % (BPA dilué publié 2022→2025 (3 ans)) · Consensus +24.3 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique +43.7 % (BPA dilué publié 2022→2025 (3 ans)) · Consensus +24.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
@@ -3260,9 +3260,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": true,
-     "val": "+24.3 %",
+     "val": "+24.6 %",
      "barre": "≥ +12 %/an",
-     "note": "g +24.3 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 10.5 → 10.5 ; médiane 20.1 sur 4 exercices)",
+     "note": "g +24.6 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 10.7 → 10.7 ; médiane 20.1 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -3281,23 +3281,23 @@
     "significatif": true,
     "mesures": {
      "revenus forward": 0.22168775430872611,
-     "BPA forward": 0.24332361736540586,
+     "BPA forward": 0.2461223234780856,
      "FCF": 0.3185533524831905,
      "BPA historique": 0.4371604328226595
     }
    },
    "rendement": {
-    "g": 0.24332361736540586,
+    "g": 0.2461223234780856,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 10.494015,
+    "pe_fwd": 10.654778,
     "pe_med": 20.08642832791375,
     "pe_med_n": 4.0,
-    "pe_sortie": 10.494015,
+    "pe_sortie": 10.654778,
     "contraction": 0.0,
-    "base": 0.24332361736540586,
-    "total": 0.24332361736540586,
-    "prix_max": 1082.3068536143328
+    "base": 0.2461223234780856,
+    "total": 0.2461223234780856,
+    "prix_max": 1083.1559562748498
    },
    "prix_max": 754.26,
    "financiere": false,
@@ -3313,8 +3313,8 @@
    "sector": "Communication Services",
    "industry": "Internet Content & Information",
    "earn_date": "2027-02-04",
-   "journal": "2026-12-25 | RDDT | NON | 115.27 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +17.1 %/an",
-   "date": "2026-12-25T02:55:02+00:00",
+   "journal": "2026-12-26 | RDDT | NON | 115.27 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +17.1 %/an",
+   "date": "2026-12-26T02:47:03+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 %",
    "checks": [
@@ -3449,8 +3449,8 @@
    "sector": "Technology",
    "industry": "Computer Hardware",
    "earn_date": "2027-02-25",
-   "journal": "2026-12-25 | DELL | À VÉRIFIER | 369.71 USD | Données manquantes : Pas de cyclique au pic | +16.7 %/an",
-   "date": "2026-12-25T02:55:04+00:00",
+   "journal": "2026-12-26 | DELL | À VÉRIFIER | 369.71 USD | Données manquantes : Pas de cyclique au pic | +17.4 %/an",
+   "date": "2026-12-26T02:47:04+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -3512,16 +3512,16 @@
      "groupe": "Croissance",
      "label": "Croissance retenue g ≥ +7 %/an",
      "ok": true,
-     "val": "+12.9 %",
+     "val": "+13.6 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +38.9 % (BPA dilué publié 2023→2026 (3 ans)) · Consensus +12.9 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique +38.9 % (BPA dilué publié 2023→2026 (3 ans)) · Consensus +13.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 37.9 % · DCF 538.18 (prix -31 % vs DCF)",
+     "val": "décote 37.9 % · DCF 556.07 (prix -34 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -3530,9 +3530,9 @@
      "groupe": "Prix",
      "label": "Rendement espéré ≥ 12 %/an",
      "ok": true,
-     "val": "+16.7 %",
+     "val": "+17.4 %",
      "barre": "≥ +12 %/an",
-     "note": "g +12.9 % + dividende 0.7 % + rachats nets 3.2 % + contraction +0.0 % (P/E 10.6 → 10.6 ; médiane 14.5 sur 4 exercices)",
+     "note": "g +13.6 % + dividende 0.7 % + rachats nets 3.2 % + contraction +0.0 % (P/E 10.6 → 10.6 ; médiane 14.5 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -3542,32 +3542,32 @@
     "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
    ],
    "dcf": {
-    "value": 538.179423985632,
-    "g": 0.128600077479881,
+    "value": 556.07453715323,
+    "g": 0.13571466828476186,
     "g_source": "BPA forward",
-    "vt_share": 0.755849568456402,
-    "value_g_moins5": 423.8940832673243,
-    "mos": 0.4556799220622434,
+    "vt_share": 0.7580950878496798,
+    "value_g_moins5": 438.98233641803506,
+    "mos": 0.5040830303568475,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.2176580920548754,
-     "BPA forward": 0.128600077479881,
+     "BPA forward": 0.13571466828476186,
      "FCF": 1.4780522476860227,
      "BPA historique": 0.388859258627138
     }
    },
    "rendement": {
-    "g": 0.128600077479881,
+    "g": 0.13571466828476186,
     "dy": 0.0068161532011576645,
     "bb": 0.031528060838902694,
     "pe_fwd": 10.5842905,
-    "pe_med": 14.474386492648,
+    "pe_med": 14.474387688477865,
     "pe_med_n": 4.0,
     "pe_sortie": 10.5842905,
     "contraction": 0.0,
-    "base": 0.16694429151994136,
-    "total": 0.16694429151994136,
-    "prix_max": 642.9958597675346
+    "base": 0.17405888232482222,
+    "total": 0.17405888232482222,
+    "prix_max": 667.5428206201315
    },
    "prix_max": 446.6325,
    "financiere": false,
@@ -3583,8 +3583,8 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "earn_date": "2027-02-03",
-   "journal": "2026-12-25 | TTMI | NON | 68.74 USD | Échec structurel : ROIC moyen ≥ 15 % | +22.7 %/an",
-   "date": "2026-12-25T02:55:08+00:00",
+   "journal": "2026-12-26 | TTMI | NON | 68.74 USD | Échec structurel : ROIC moyen ≥ 15 % | +22.7 %/an",
+   "date": "2026-12-26T02:47:07+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -3717,8 +3717,8 @@
    "sector": "Technology",
    "industry": "Semiconductors",
    "earn_date": "2027-02-24",
-   "journal": "2026-12-25 | NVDA | À VÉRIFIER | 141.83 USD | Données manquantes : Pas de cyclique au pic | +26.4 %/an",
-   "date": "2026-12-25T02:55:09+00:00",
+   "journal": "2026-12-26 | NVDA | À VÉRIFIER | 141.83 USD | Données manquantes : Pas de cyclique au pic | +26.4 %/an",
+   "date": "2026-12-26T02:47:08+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -3829,7 +3829,7 @@
     "dy": 0.0070506944934076,
     "bb": 0.007447968474157962,
     "pe_fwd": 8.523114,
-    "pe_med": 46.070159783884264,
+    "pe_med": 46.07015818107028,
     "pe_med_n": 4.0,
     "pe_sortie": 8.523114,
     "contraction": 0.0,
@@ -3851,8 +3851,8 @@
    "sector": "Technology",
    "industry": "Software - Application",
    "earn_date": "2027-02-25",
-   "journal": "2026-12-25 | INTU | PASSE | 284.41 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +24.0 %/an",
-   "date": "2026-12-25T02:55:13+00:00",
+   "journal": "2026-12-26 | INTU | PASSE | 284.41 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +24.0 %/an",
+   "date": "2026-12-26T02:47:11+00:00",
    "verdict": "PASSE",
    "raison": "Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat.",
    "checks": [
@@ -3963,7 +3963,7 @@
     "dy": 0.019408600260187755,
     "bb": 0.0071176789659656015,
     "pe_fwd": 10.980505,
-    "pe_med": 57.80492826336976,
+    "pe_med": 57.80493049581878,
     "pe_med_n": 4.0,
     "pe_sortie": 10.980505,
     "contraction": 0.0,
@@ -3971,11 +3971,11 @@
     "total": 0.24015454545218828,
     "prix_max": 1228.0910980185727
    },
-   "prix_max": 580.6620941162109,
+   "prix_max": 580.6621398925781,
    "financiere": false,
    "cyclique": false,
-   "sommet": 774.2161254882812,
-   "decote": 0.6326477960910091
+   "sommet": 774.2161865234375,
+   "decote": 0.6326478250511361
   },
   "ADBE": {
    "ticker": "ADBE",
@@ -3985,8 +3985,8 @@
    "sector": "Technology",
    "industry": "Software - Application",
    "earn_date": "2027-03-11",
-   "journal": "2026-12-25 | ADBE | PASSE | 209.30 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +21.5 %/an",
-   "date": "2026-12-25T02:55:14+00:00",
+   "journal": "2026-12-26 | ADBE | PASSE | 209.30 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +21.5 %/an",
+   "date": "2026-12-26T02:47:12+00:00",
    "verdict": "PASSE",
    "raison": "Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat.",
    "checks": [
@@ -4119,8 +4119,8 @@
    "sector": "Consumer Cyclical",
    "industry": "Internet Retail",
    "earn_date": "2027-03-04",
-   "journal": "2026-12-25 | JD | NON | 27.32 USD | Échec structurel : ROIC moyen ≥ 15 % | +9.4 %/an",
-   "date": "2026-12-25T02:55:16+00:00",
+   "journal": "2026-12-26 | JD | NON | 27.32 USD | Échec structurel : ROIC moyen ≥ 15 % | +9.4 %/an",
+   "date": "2026-12-26T02:47:14+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -4184,7 +4184,7 @@
      "ok": true,
      "val": "+25.0 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +26.2 % (BPA dilué publié 2022→2025 (3 ans)) · Consensus +315.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "note": "Historique +26.2 % (BPA dilué publié 2022→2025 (3 ans)) · Consensus +310.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
@@ -4221,7 +4221,7 @@
     "significatif": false,
     "mesures": {
      "revenus forward": 0.14648882717124923,
-     "BPA forward": 3.156076193376798,
+     "BPA forward": 3.10600115793725,
      "FCF": -0.4835939211206314,
      "BPA historique": 0.2618804948091573
     }
@@ -4242,8 +4242,8 @@
    "prix_max": 23.210132723100692,
    "financiere": false,
    "cyclique": false,
-   "sommet": 82.2459716796875,
-   "decote": 0.6678256765401278
+   "sommet": 82.24597930908203,
+   "decote": 0.667825707353658
   },
   "NOW": {
    "ticker": "NOW",
@@ -4253,8 +4253,8 @@
    "sector": "Technology",
    "industry": "Software - Application",
    "earn_date": "2027-01-27",
-   "journal": "2026-12-25 | NOW | NON | 80.26 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
-   "date": "2026-12-25T02:55:18+00:00",
+   "journal": "2026-12-26 | NOW | NON | 80.26 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-26T02:47:15+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -4336,7 +4336,7 @@
      "ok": true,
      "val": "+25.0 %",
      "barre": "≥ +12 %/an",
-     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 16.8 → 16.8 ; médiane 123.2 sur 4 exercices)",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 16.7 → 16.7 ; médiane 123.2 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -4364,14 +4364,14 @@
     "g": 0.25,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 16.768694,
+    "pe_fwd": 16.702774,
     "pe_med": 123.24629284721857,
     "pe_med_n": 4.0,
-    "pe_sortie": 16.768694,
+    "pe_sortie": 16.702774,
     "contraction": 0.0,
     "base": 0.25,
     "total": 0.25,
-    "prix_max": 240.07318893133592
+    "prix_max": 241.02067373920994
    },
    "prix_max": 159.01800155639648,
    "financiere": false,
@@ -4387,8 +4387,8 @@
    "sector": "Consumer Cyclical",
    "industry": "Internet Retail",
    "earn_date": "2027-02-17",
-   "journal": "2026-12-25 | DASH | NON | 177.34 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +25.0 %/an",
-   "date": "2026-12-25T02:55:21+00:00",
+   "journal": "2026-12-26 | DASH | NON | 177.34 USD | Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-26T02:47:18+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : Dilution < 5 %/an, ROIC moyen ≥ 15 %",
    "checks": [
@@ -4523,8 +4523,8 @@
    "sector": "Financial Services",
    "industry": "Banks - Regional",
    "earn_date": "2027-02-24",
-   "journal": "2026-12-25 | NU | NON | 13.41 USD | Échec structurel : FCF TTM > 0, ROE moyen ≥ 15 % | +14.3 %/an",
-   "date": "2026-12-25T02:55:23+00:00",
+   "journal": "2026-12-26 | NU | NON | 13.41 USD | Échec structurel : FCF TTM > 0, ROE moyen ≥ 15 % | +14.3 %/an",
+   "date": "2026-12-26T02:47:20+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : FCF TTM > 0, ROE moyen ≥ 15 %",
    "checks": [
@@ -4646,8 +4646,8 @@
    "sector": "Technology",
    "industry": "Software - Infrastructure",
    "earn_date": "2027-03-17",
-   "journal": "2026-12-25 | DLO | PASSE | 12.94 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +25.4 %/an",
-   "date": "2026-12-25T02:55:25+00:00",
+   "journal": "2026-12-26 | DLO | PASSE | 12.94 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +25.4 %/an",
+   "date": "2026-12-26T02:47:21+00:00",
    "verdict": "PASSE",
    "raison": "Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat.",
    "checks": [
@@ -4780,8 +4780,8 @@
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
    "earn_date": "2027-02-18",
-   "journal": "2026-12-25 | AXTI | NON | 35.21 USD | Échec structurel : ROIC moyen ≥ 15 % | +22.0 %/an",
-   "date": "2026-12-25T02:55:27+00:00",
+   "journal": "2026-12-26 | AXTI | NON | 35.21 USD | Échec structurel : ROIC moyen ≥ 15 % | +22.0 %/an",
+   "date": "2026-12-26T02:47:22+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -4916,8 +4916,8 @@
    "sector": "Technology",
    "industry": "Scientific & Technical Instruments",
    "earn_date": "2027-02-03",
-   "journal": "2026-12-25 | COHR | NON | 257.40 USD | Échec structurel : FCF TTM > 0, Dilution < 5 %/an, ROIC moyen ≥ 15 % | +25.0 %/an",
-   "date": "2026-12-25T02:55:29+00:00",
+   "journal": "2026-12-26 | COHR | NON | 257.40 USD | Échec structurel : FCF TTM > 0, Dilution < 5 %/an, ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-26T02:47:23+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : FCF TTM > 0, Dilution < 5 %/an, ROIC moyen ≥ 15 %",
    "checks": [
@@ -5038,8 +5038,8 @@
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
    "earn_date": "2027-01-27",
-   "journal": "2026-12-25 | LRCX | À VÉRIFIER | 179.05 USD | Données manquantes : Pas de cyclique au pic | +23.3 %/an",
-   "date": "2026-12-25T02:55:30+00:00",
+   "journal": "2026-12-26 | LRCX | À VÉRIFIER | 179.05 USD | Données manquantes : Pas de cyclique au pic | +23.3 %/an",
+   "date": "2026-12-26T02:47:25+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -5149,14 +5149,14 @@
     "g": 0.20160427998514163,
     "dy": 0.0073722423903937444,
     "bb": 0.024454190277027443,
-    "pe_fwd": 14.615015,
-    "pe_med": 29.63217414757697,
+    "pe_fwd": 14.589648,
+    "pe_med": 29.632176778402673,
     "pe_med_n": 4.0,
-    "pe_sortie": 14.615015,
+    "pe_sortie": 14.589648,
     "contraction": 0.0,
     "base": 0.23343071265256282,
     "total": 0.23343071265256282,
-    "prix_max": 559.1800349682908
+    "prix_max": 560.1522804910778
    },
    "prix_max": 328.875,
    "financiere": false,
@@ -5172,8 +5172,8 @@
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
    "earn_date": "2027-02-11",
-   "journal": "2026-12-25 | AMAT | À VÉRIFIER | 297.52 USD | Données manquantes : Pas de cyclique au pic | +18.4 %/an",
-   "date": "2026-12-25T02:55:32+00:00",
+   "journal": "2026-12-26 | AMAT | À VÉRIFIER | 297.52 USD | Données manquantes : Pas de cyclique au pic | +18.4 %/an",
+   "date": "2026-12-26T02:47:26+00:00",
    "verdict": "À VÉRIFIER",
    "raison": "Données manquantes : Pas de cyclique au pic",
    "checks": [
@@ -5237,7 +5237,7 @@
      "ok": true,
      "val": "+15.9 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +15.9 % (BPA dilué publié 2023→2026 (3 ans)) · Consensus +40.7 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
+     "note": "Historique +15.9 % (BPA dilué publié 2023→2026 (3 ans)) · Consensus +40.2 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : historique, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
@@ -5274,7 +5274,7 @@
     "significatif": true,
     "mesures": {
      "revenus forward": 0.2072441425454261,
-     "BPA forward": 0.40672623176695644,
+     "BPA forward": 0.40170119642420654,
      "FCF": 0.07302798517894282,
      "BPA historique": 0.15881159896875796
     }
@@ -5284,13 +5284,13 @@
     "dy": 0.007125571390158646,
     "bb": 0.018485567196166897,
     "pe_fwd": 11.999024,
-    "pe_med": 23.727372655040668,
+    "pe_med": 23.72737530825019,
     "pe_med_n": 4.0,
     "pe_sortie": 11.999024,
     "contraction": 0.0,
     "base": 0.1844227375550835,
     "total": 0.1844227375550835,
-    "prix_max": 820.77024173642
+    "prix_max": 820.7703335154571
    },
    "prix_max": 554.7524999999999,
    "financiere": false,
@@ -5306,8 +5306,8 @@
    "sector": "Technology",
    "industry": "Electronic Components",
    "earn_date": "2027-01-27",
-   "journal": "2026-12-25 | CLS | PASSE | 228.99 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +27.0 %/an",
-   "date": "2026-12-25T02:55:34+00:00",
+   "journal": "2026-12-26 | CLS | PASSE | 228.99 USD | Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat. | +27.0 %/an",
+   "date": "2026-12-26T02:47:27+00:00",
    "verdict": "PASSE",
    "raison": "Tous les checks passent. Écris la zone de prix et l'invalidation avec l'équipe avant tout achat.",
    "checks": [
@@ -5371,7 +5371,7 @@
      "ok": true,
      "val": "+25.0 %",
      "barre": "≥ +7 %/an",
-     "note": "Historique +69.9 % (BPA dilué publié 2022→2025 (3 ans)) · Consensus +43.4 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "note": "Historique +69.9 % (BPA dilué publié 2022→2025 (3 ans)) · Consensus +48.6 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
      "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
     },
     {
@@ -5408,7 +5408,7 @@
     "significatif": true,
     "mesures": {
      "revenus forward": 0.9137817486414921,
-     "BPA forward": 0.43351527293428216,
+     "BPA forward": 0.48558217790024427,
      "FCF": 0.6495850236260479,
      "BPA historique": 0.6989739585975061
     }
@@ -5440,8 +5440,8 @@
    "sector": "Technology",
    "industry": "Software - Application",
    "earn_date": "2027-03-08",
-   "journal": "2026-12-25 | CSU.TO | NON | 2818.18 CAD | Échec structurel : ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +0.2 %/an",
-   "date": "2026-12-25T02:55:36+00:00",
+   "journal": "2026-12-26 | CSU.TO | NON | 2818.18 CAD | Échec structurel : ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple | +0.2 %/an",
+   "date": "2026-12-26T02:47:29+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %, Croissance retenue g ≥ +7 %/an, rendement < 12 % même sans contraction du multiple",
    "checks": [
@@ -5549,15 +5549,15 @@
    },
    "rendement": {
     "g": -0.0004137360836334869,
-    "dy": 0.0020367755075971017,
+    "dy": 0.0020403238969831593,
     "bb": 0.0,
     "pe_fwd": 14.650976,
-    "pe_med": 125.53283893391793,
+    "pe_med": 125.53283643033794,
     "pe_med_n": 4.0,
     "pe_sortie": 14.650976,
     "contraction": 0.0,
-    "base": 0.0016230394239636148,
-    "total": 0.0016230394239636148,
+    "base": 0.0016265878133496724,
+    "total": 0.0016265878133496724,
     "prix_max": null
    },
    "prix_max": null,
@@ -5569,7 +5569,7 @@
   "TOI.TO": {
    "ticker": "TOI.TO",
    "erreur": "'currentTradingPeriod'",
-   "date": "2026-12-25T02:55:57+00:00"
+   "date": "2026-12-26T02:47:49+00:00"
   },
   "BSX": {
    "ticker": "BSX",
