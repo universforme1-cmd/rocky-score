@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:29:55+00:00",
+ "updated": "2026-12-27T20:55:05+00:00",
  "aliases": {
   "NETFLIX": "NFLX",
   "ADYEN": "ADYEN.AS",
@@ -6036,6 +6036,50 @@
    "rendement_estime": 0.08588331040030184,
    "prix_a_payer": 202.7567361018227,
    "date": "2026-12-17T19:36:43+00:00"
+  },
+  "FPS": {
+   "ticker": "FPS",
+   "name": "Forgent Power Solutions, Inc.",
+   "price": 23.7,
+   "currency": "USD",
+   "devise_fin": "USD",
+   "devise_mix": false,
+   "sector": "Industrials",
+   "industry": "Electrical Equipment & Parts",
+   "cap": 7214965248.0,
+   "eps_ttm": 0.43668,
+   "eps_base_note": "somme des 4 derniers trimestres (Yahoo)",
+   "eps_hist": [
+    {
+     "annee": 2024,
+     "eps": -0.077098
+    },
+    {
+     "annee": 2025,
+     "eps": -0.03
+    },
+    {
+     "annee": 2026,
+     "eps": 0.3
+    }
+   ],
+   "eps_hist_source": "Yahoo (Diluted EPS)",
+   "prix_hist": [
+    {
+     "annee": 2026,
+     "prix": 23.700000762939453
+    }
+   ],
+   "regularite": null,
+   "cagr_hist": null,
+   "g_defaut": 0.25,
+   "g_source": "parcours BPA forward (Yahoo, plafonné à 25 %)",
+   "per_final": 17.0,
+   "eps_5ans": 1.3326416015625,
+   "prix_5ans": 22.6549072265625,
+   "rendement_estime": -0.008979157430171192,
+   "prix_a_payer": 11.263492813387979,
+   "date": "2026-12-27T20:55:05+00:00"
   }
  }
 }
