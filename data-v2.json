@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T02:47:49+00:00",
+ "updated": "2026-12-27T20:54:06+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -11589,6 +11589,142 @@
    "cyclique": true,
    "sommet": 215.99,
    "decote": 0.6229223575165517
+  },
+  "FPS": {
+   "ticker": "FPS",
+   "name": "Forgent Power Solutions, Inc.",
+   "price": 23.7,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Electrical Equipment & Parts",
+   "earn_date": "2027-02-15",
+   "journal": "2026-12-27 | FPS | NON | 23.70 USD | Échec structurel : ROIC moyen ≥ 15 % | +25.0 %/an",
+   "date": "2026-12-27T20:54:06+00:00",
+   "verdict": "NON",
+   "raison": "Échec structurel : ROIC moyen ≥ 15 %",
+   "checks": [
+    {
+     "groupe": "Intouchables",
+     "label": "FCF TTM > 0",
+     "ok": true,
+     "val": "122 M$",
+     "barre": "> 0",
+     "note": "4 derniers trimestres, OCF - capex (Yahoo)",
+     "pourquoi": "Une entreprise qui brûle du cash dépend des marchés pour survivre."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dette nette / EBITDA ≤ 2×",
+     "ok": true,
+     "val": "1.73×",
+     "barre": "≤ 2×",
+     "note": "",
+     "pourquoi": "Une dette lourde transforme un mauvais trimestre en crise."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Capitalisation ≥ 2 Md$",
+     "ok": true,
+     "val": "7.21 Md$",
+     "barre": "≥ 2 Md$",
+     "note": "",
+     "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Dilution < 5 %/an",
+     "ok": true,
+     "val": "+2.7 %",
+     "barre": "< +5 %/an",
+     "note": "actions diluées moyennes 2024→2026 (Yahoo). Émissions annoncées : à vérifier.",
+     "pourquoi": "Chaque action émise réduit ta part du gâteau."
+    },
+    {
+     "groupe": "Intouchables",
+     "label": "Pas de cyclique au pic",
+     "ok": true,
+     "val": "secteur non cyclique",
+     "barre": "cyclique ET marge ≥ 90 % du max",
+     "note": "Classement automatique (Electrical Equipment & Parts) : à confirmer.",
+     "pourquoi": "Un cyclique paraît le moins cher quand ses bénéfices sont au sommet."
+    },
+    {
+     "groupe": "Qualité",
+     "label": "ROIC moyen ≥ 15 %",
+     "ok": false,
+     "val": "6.5 %",
+     "barre": "≥ 15 %",
+     "note": "Moyenne sur 3 exercices (Yahoo, pas 5 ans pleins si moins).",
+     "pourquoi": "Un ROIC élevé et stable prouve un avantage concurrentiel réel."
+    },
+    {
+     "groupe": "Croissance",
+     "label": "Croissance retenue g ≥ +7 %/an",
+     "ok": null,
+     "val": "+25.0 % (une seule mesure, non concluant)",
+     "barre": "≥ +7 %/an",
+     "note": "Historique n/d (BPA dilué publié 2024→2026 (2 ans) : base négative, non significatif) · Consensus +107.3 % (BPA TTM → consensus +1 an (≈ 2 ans, Yahoo n'en donne pas 3)) · retenue : consensus, plafond 25 %.",
+     "pourquoi": "Prendre la plus basse des deux neutralise l'optimisme des analystes et le piège des cycliques."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Ancre prix",
+     "ok": true,
+     "val": "décote 64.1 % · DCF 13.81 (prix +72 % vs DCF)",
+     "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
+     "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
+     "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
+    },
+    {
+     "groupe": "Prix",
+     "label": "Rendement espéré ≥ 12 %/an",
+     "ok": true,
+     "val": "+25.0 %",
+     "barre": "≥ +12 %/an",
+     "note": "g +25.0 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 11.5 → 11.5 ; médiane 186.2 sur 1 exercices)",
+     "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
+    }
+   ],
+   "flags": [
+    "Croissance retenue sur une seule mesure : l'autre est indisponible."
+   ],
+   "manuels": [
+    "Pas de binaire (client unique, brevet, procès, autorisation) : à juger",
+    "Pas d'opacité, qualité du reporting (DSO, créances) : à juger"
+   ],
+   "dcf": {
+    "value": 13.809936946468776,
+    "g": 0.25,
+    "g_source": "revenus forward",
+    "vt_share": 0.7889759589888494,
+    "value_g_moins5": 11.124963966817132,
+    "mos": -0.4173022385456212,
+    "significatif": true,
+    "mesures": {
+     "revenus forward": 0.3405729390260672,
+     "BPA forward": 1.0727749114009781,
+     "FCF": null,
+     "BPA historique": null
+    }
+   },
+   "rendement": {
+    "g": 0.25,
+    "dy": 0.0,
+    "bb": 0.0,
+    "pe_fwd": 11.483615,
+    "pe_med": 186.20000203450522,
+    "pe_med_n": 1.0,
+    "pe_sortie": 11.483615,
+    "contraction": 0.0,
+    "base": 0.25,
+    "total": 0.25,
+    "prix_max": 103.51742674544651
+   },
+   "prix_max": 49.5,
+   "financiere": false,
+   "cyclique": false,
+   "sommet": 66.0,
+   "decote": 0.6409090909090909
   }
  }
 }
