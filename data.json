@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T16:11:42+00:00",
+ "updated": "2026-12-29T16:14:34+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -10599,7 +10599,7 @@
   "PODD": {
    "ticker": "PODD",
    "name": "Insulet Corporation",
-   "price": 134.78,
+   "price": 140.78,
    "currency": "USD",
    "sector": "Healthcare",
    "industry": "Medical Devices",
@@ -10614,21 +10614,21 @@
      "ok": true,
      "val": "0y +36 % · +1y +17 %",
      "barre": "plancher +10 % · parcours >= +20 %/an",
-     "margin": "Année la plus faible : +17 % (plancher +10 %) ; parcours composé : +26.2 %/an (barre +20 %/an). Moyenne du parcours : +26.5 % — à titre de référence seulement."
+     "margin": "Année la plus faible : +17 % (plancher +10 %) ; parcours composé : +26.1 %/an (barre +20 %/an). Moyenne du parcours : +26.5 % — à titre de référence seulement."
     },
     {
      "label": "Croissance revenus forward",
      "ok": false,
-     "val": "+11.7 %",
+     "val": "+11.6 %",
      "barre": ">= +20 %/an",
-     "margin": "-8.3 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
+     "margin": "-8.4 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
     },
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "17.04x",
+     "val": "17.77x",
      "barre": "<= 20x",
-     "margin": "-15 % vs la barre de 20x."
+     "margin": "-11 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -10647,28 +10647,28 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-57.5 %",
+     "val": "-53.0 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -57.5 % (barre 25 % — passe) · marge sous le DCF -109.6 % (prix 134.78 vs valeur 64.29 USD — barre 20 % — échoue)."
+     "margin": "Décote -53.0 % (barre 25 % — passe) · marge sous le DCF -120.3 % (prix 140.78 vs valeur 63.90 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "9.35 Md$",
+     "val": "9.77 Md$",
      "barre": ">= 2 Md$",
-     "margin": "4.7x le plancher."
+     "margin": "4.9x le plancher."
     }
    ],
    "flags": [
     "Qualité du reporting : DSO ~73 jours, en hausse de 15 jours vs le même trimestre l'an passé (58 jours) — créances à surveiller.",
-    "Bêta 1.05."
+    "Bêta 1.06."
    ],
    "dcf": {
-    "value": 64.28883052035312,
-    "mos": -0.5230091221223244,
-    "implied": 0.2982919207929816,
+    "value": 63.9011892178988,
+    "mos": -0.546091850988075,
+    "implied": 0.30990657761126117,
     "implied_note": null,
-    "note": "Hypothèses : FCF 233 M$ en base, croissance prudente (min. des mesures) 11.7 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
+    "note": "Hypothèses : FCF 233 M$ en base, croissance prudente (min. des mesures) 11.6 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
    "rdca": {
     "anchor": 339.8800048828125,
@@ -10681,8 +10681,8 @@
      135.952001953125
     ],
     "add_hi": 251.51120361328125,
-    "zone": "Smart Money Zone ★ (zone gold)",
-    "mult": "3X DCA"
+    "zone": "Buy Zone",
+    "mult": "2X DCA"
    },
    "qualite": [
     {
@@ -10718,14 +10718,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-03T13:30:58+00:00",
+   "date": "2026-12-29T16:14:34+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 2.5 % = +22.5 %/an (barre 12 % ; croissance brute +26.2 %/an, plancher +7 %)."
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 3.3 % = +21.7 %/an (barre 12 % ; croissance brute +26.1 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
