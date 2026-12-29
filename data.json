@@ -1,12 +1,13 @@
 {
- "updated": "2026-12-29T04:22:56+00:00",
+ "updated": "2026-12-29T16:11:42+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
   "NETFLIX": "NFLX",
   "NAPCO": "NSSC",
   "GENTEX": "GNTX",
-  "ADOBE": "ADBE"
+  "ADOBE": "ADBE",
+  "DYCOM": "DY"
  },
  "fiches": {
   "HOOD": {
@@ -12439,6 +12440,160 @@
       "label": "Discipline du capital",
       "ok": false,
       "det": "Retour 0.0 %/an (dividende + rachats nets) ; croissance FCF n/d."
+     },
+     {
+      "label": "Ancre prix (comme le filtre principal)",
+      "ok": true,
+      "det": "Reprend le check 6 principal : décote >= 25 % ou >= 20 % sous le DCF."
+     }
+    ]
+   }
+  },
+  "DY": {
+   "ticker": "DY",
+   "name": "Dycom Industries, Inc.",
+   "price": 175.37,
+   "currency": "USD",
+   "sector": "Industrials",
+   "industry": "Engineering & Construction",
+   "score": 5,
+   "verdict": "NON",
+   "fails": [
+    "Croissance revenus forward",
+    "Dette nette / EBITDA"
+   ],
+   "checks": [
+    {
+     "label": "Croissance BPA forward (parcours)",
+     "ok": true,
+     "val": "0y +47 % · +1y +15 %",
+     "barre": "plancher +10 % · parcours >= +20 %/an",
+     "margin": "Année la plus faible : +15 % (plancher +10 %) ; parcours composé : +29.8 %/an (barre +20 %/an). Moyenne du parcours : +30.9 % — à titre de référence seulement."
+    },
+    {
+     "label": "Croissance revenus forward",
+     "ok": false,
+     "val": "+7.6 %",
+     "barre": ">= +20 %/an",
+     "margin": "-12.4 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
+    },
+    {
+     "label": "P/E forward",
+     "ok": true,
+     "val": "8.69x",
+     "barre": "<= 20x",
+     "margin": "-57 % vs la barre de 20x."
+    },
+    {
+     "label": "FCF TTM",
+     "ok": true,
+     "val": "469 M$",
+     "barre": "> 0",
+     "margin": "Source : 4 derniers trimestres, OCF - capex (Yahoo)."
+    },
+    {
+     "label": "Dette nette / EBITDA",
+     "ok": false,
+     "val": "2.84x",
+     "barre": "<= 2x",
+     "margin": "Dette nette 2.84 Md$ / EBITDA 1.00 Md$."
+    },
+    {
+     "label": "Ancre prix (décote ou DCF)",
+     "ok": true,
+     "val": "-69.0 %",
+     "barre": ">= 25 % ou >= 20 % sous le DCF",
+     "margin": "Décote -69.0 % (barre 25 % — passe) · marge sous le DCF +5.7 % (prix 175.37 vs valeur 186.01 USD — barre 20 % — échoue)."
+    },
+    {
+     "label": "Capitalisation",
+     "ok": true,
+     "val": "5.23 Md$",
+     "barre": ">= 2 Md$",
+     "margin": "2.6x le plancher."
+    }
+   ],
+   "flags": [
+    "Bêta 1.61."
+   ],
+   "dcf": {
+    "value": 186.00755625800878,
+    "mos": 0.060657787865705526,
+    "implied": 0.0671885123456678,
+    "implied_note": null,
+    "note": "Hypothèses : FCF 469 M$ en base, croissance prudente (min. des mesures) 7.6 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
+   },
+   "rdca": {
+    "anchor": 566.47,
+    "buy": [
+     226.58800000000002,
+     277.57030000000003
+    ],
+    "sm": [
+     192.59980000000002,
+     226.58800000000002
+    ],
+    "add_hi": 419.18780000000004,
+    "zone": "Sous Smart Money",
+    "mult": "4X DCA"
+   },
+   "qualite": [
+    {
+     "label": "ROE",
+     "val": 0.17994,
+     "seuil": 0.15,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    },
+    {
+     "label": "ROIC",
+     "val": 0.0801239765454999,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": false
+    },
+    {
+     "label": "ROIIC",
+     "val": 0.06048595894044107,
+     "seuil": 0.1,
+     "lo": -0.1,
+     "hi": 0.4,
+     "ok": false
+    },
+    {
+     "label": "ROCE",
+     "val": 0.10487431485013074,
+     "seuil": 0.1,
+     "lo": 0.0,
+     "hi": 0.4,
+     "ok": true
+    }
+   ],
+   "date": "2026-12-29T16:11:42+00:00",
+   "compounders": {
+    "verdict": "NON",
+    "rows": [
+     {
+      "label": "Rendement espéré >= 12 %/an",
+      "ok": true,
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 0.0 % = +25.0 %/an (barre 12 % ; croissance brute +29.8 %/an, plancher +7 %)."
+     },
+     {
+      "label": "ROIC soutenu >= 15 %",
+      "ok": false,
+      "det": "ROIC 11.5 % (moyenne sur 4 exercice(s)) — barre 15 %."
+     },
+     {
+      "label": "Intouchables (FCF, levier, cap)",
+      "ok": false,
+      "det": "FCF > 0, levier <= 2x, cap >= 2 Md$ : au moins un intouchable échoue."
+     },
+     {
+      "label": "Discipline du capital",
+      "ok": false,
+      "det": "Retour 0.0 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF n/d."
      },
      {
       "label": "Ancre prix (comme le filtre principal)",
