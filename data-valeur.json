@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T04:22:31+00:00",
+ "updated": "2026-12-29T16:15:35+00:00",
  "parametres": {
   "prime_risque": 4.5,
   "croissance_terminale_max": 2.5,
@@ -3896,59 +3896,61 @@
    "ticker": "PODD",
    "nom": "Insulet Corporation",
    "secteur": "Healthcare",
-   "prix": 134.78,
-   "capi": 9349828608.0,
+   "prix": 140.58,
+   "capi": 9752180736.0,
    "actions": 69371043.0,
    "devise": "USD",
    "devise_fin": "USD",
-   "date": "2026-12-03T13:29:29+00:00",
-   "valeur": 133.25337755482315,
-   "valeur_ponderee": 130.77524451466584,
-   "ecart": -1.1326772853367362,
-   "ecart_pondere": -2.971327708364857,
+   "date": "2026-12-29T16:15:35+00:00",
+   "valeur": 132.75927537524677,
+   "valeur_ponderee": 130.2541294420324,
+   "ecart": -5.563184396609222,
+   "ecart_pondere": -7.345191747024915,
    "scenarios": {
     "Pessimiste": {
-     "valeur": 76.0113085845537,
+     "valeur": 75.95291068758512,
      "proba": 25
     },
     "Centrale": {
-     "valeur": 133.25337755482315,
+     "valeur": 132.75927537524677,
      "proba": 50
     },
     "Optimiste": {
-     "valeur": 180.5829143644633,
+     "valeur": 179.54505633005095,
      "proba": 25
     }
    },
    "hypotheses": {
     "revenus": 3189200000.0,
     "marge_actuelle": 18.437225636523266,
-    "croissance_1_5": 11.700000000000001,
+    "croissance_1_5": 11.57,
     "croissance_terminale": 2.5,
-    "taux_sans_risque": 5.076000213623047,
+    "taux_sans_risque": 5.058000087738037,
     "prime_risque": 4.5,
     "beta_sectoriel": 0.86,
-    "beta": 0.9291225288662563,
-    "cout_fonds_propres": 9.2570515935212,
-    "cout_dette_apres_impot": 4.433502989661127,
-    "wacc": 8.807015883598472,
+    "beta": 0.926270695277958,
+    "cout_fonds_propres": 9.226218216488848,
+    "cout_dette_apres_impot": 4.419443157222444,
+    "wacc": 8.79458884271469,
     "taux_impot": 21.89036605354216,
     "roc_actuel": 23.471210527655977,
-    "roc_stable": 16.139113205627226,
+    "roc_stable": 16.132899685185333,
     "ventes_sur_capital": 1.6298037612428455,
-    "dette_nette": 377700000.0
+    "dette_nette": 377700000.0,
+    "capital_investi": 1956800000.0,
+    "cash_exploitation": 584400000.0
    },
    "controles": {
-    "revenu_an10": 7473237896.282064,
-    "multiple_revenu_10ans": 2.3432954647817836,
-    "roc_an10": 23.471210527655977,
-    "part_valeur_terminale": 66.05381862910959
+    "revenu_an10": 7411977578.082345,
+    "multiple_revenu_10ans": 2.324086786053664,
+    "roc_an10": 23.471210527655984,
+    "part_valeur_terminale": 65.94700339265424
    },
    "sensibilite": {
     "wacc": [
-     7.81,
-     8.81,
-     9.81
+     7.79,
+     8.79,
+     9.79
     ],
     "g": [
      2.0,
@@ -3957,19 +3959,19 @@
     ],
     "valeurs": [
      [
-      155.54,
-      163.74,
-      173.54
+      154.96,
+      163.14,
+      172.92
      ],
      [
-      128.18,
-      133.25,
-      139.12
+      127.7,
+      132.76,
+      138.61
      ],
      [
-      108.04,
-      111.31,
-      115.01
+      107.64,
+      110.9,
+      114.59
      ]
     ]
    }
