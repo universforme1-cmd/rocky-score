@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T20:47:48+00:00",
+ "updated": "2026-12-29T04:22:56+00:00",
  "aliases": {
   "VISTA": "VIST",
   "ADYEN": "ADYEN.AS",
@@ -595,7 +595,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:32:45+00:00",
+   "date": "2026-12-29T04:22:34+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
@@ -630,7 +630,7 @@
   "FLEX": {
    "ticker": "FLEX",
    "name": "Flex Ltd.",
-   "price": 85.31,
+   "price": 85.35,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Electronic Components",
@@ -655,7 +655,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "10.68x",
+     "val": "10.69x",
      "barre": "<= 20x",
      "margin": "-47 % vs la barre de 20x."
     },
@@ -676,26 +676,27 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-48.9 %",
+     "val": "-48.8 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -48.9 % (barre 25 % — passe) · marge sous le DCF +7.5 % (prix 85.31 vs valeur 92.20 USD — barre 20 % — échoue)."
+     "margin": "Décote -48.8 % (barre 25 % — passe) · marge sous le DCF +7.4 % (prix 85.35 vs valeur 92.20 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "31.52 Md$",
+     "val": "31.53 Md$",
      "barre": ">= 2 Md$",
      "margin": "15.8x le plancher."
     }
    ],
    "flags": [
+    "Print dans 29 jours (2027-01-27) — binaire, pas d'achat avant.",
     "Qualité du reporting : DSO ~62 jours, en hausse de 10 jours vs le même trimestre l'an passé (52 jours) — créances à surveiller.",
     "Bêta 1.82."
    ],
    "dcf": {
     "value": 92.202629775605,
-    "mos": 0.08079509759236903,
-    "implied": 0.23085385613837317,
+    "mos": 0.0802885738207968,
+    "implied": 0.23096830215154351,
     "implied_note": null,
     "note": "Hypothèses : FCF 1.05 Md$ en base, croissance prudente (min. des mesures) 25.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -747,7 +748,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:30+00:00",
+   "date": "2026-12-29T04:21:24+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
@@ -1592,7 +1593,7 @@
   "NVDA": {
    "ticker": "NVDA",
    "name": "NVIDIA Corporation",
-   "price": 141.83,
+   "price": 141.85,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductors",
@@ -1640,14 +1641,14 @@
      "ok": true,
      "val": "-41.7 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -41.7 % (barre 25 % — passe) · marge sous le DCF +24.8 % (prix 141.83 vs valeur 188.60 USD — barre 20 % — passe)."
+     "margin": "Décote -41.7 % (barre 25 % — passe) · marge sous le DCF +24.8 % (prix 141.85 vs valeur 188.60 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "3 403.92 Md$",
+     "val": "3 404.40 Md$",
      "barre": ">= 2 Md$",
-     "margin": "1702.0x le plancher."
+     "margin": "1702.2x le plancher."
     }
    ],
    "flags": [
@@ -1655,8 +1656,8 @@
    ],
    "dcf": {
     "value": 188.59848429625416,
-    "mos": 0.32975029469261896,
-    "implied": 0.17421093436840518,
+    "mos": 0.3295628078692574,
+    "implied": 0.17424758053436407,
     "implied_note": null,
     "note": "Hypothèses : FCF 127.01 Md$ en base, croissance prudente (min. des mesures) 25.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -1708,7 +1709,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:32:02+00:00",
+   "date": "2026-12-29T04:21:54+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
@@ -1743,7 +1744,7 @@
   "TTMI": {
    "ticker": "TTMI",
    "name": "TTM Technologies, Inc.",
-   "price": 68.74,
+   "price": 68.48,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Electronic Components",
@@ -1768,7 +1769,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "8.25x",
+     "val": "8.21x",
      "barre": "<= 20x",
      "margin": "-59 % vs la barre de 20x."
     },
@@ -1789,14 +1790,14 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-69.3 %",
+     "val": "-69.4 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
      "margin": "Décote passe (sommet 52 sem. : 223.83 USD). DCF non significatif — base FCF trop faible : seule la décote compte."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "7.24 Md$",
+     "val": "7.22 Md$",
      "barre": ">= 2 Md$",
      "margin": "3.6x le plancher."
     }
@@ -1853,7 +1854,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:59+00:00",
+   "date": "2026-12-29T04:21:51+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
@@ -1894,7 +1895,7 @@
   "CAT": {
    "ticker": "CAT",
    "name": "Caterpillar Inc.",
-   "price": 588.78,
+   "price": 586.31,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Farm & Heavy Construction Machinery",
@@ -1922,7 +1923,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "18.29x",
+     "val": "18.21x",
      "barre": "<= 20x",
      "margin": "-9 % vs la barre de 20x."
     },
@@ -1943,16 +1944,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-45.2 %",
+     "val": "-45.4 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -45.2 % (barre 25 % — passe) · marge sous le DCF -67.5 % (prix 588.78 vs valeur 351.54 USD — barre 20 % — échoue)."
+     "margin": "Décote -45.4 % (barre 25 % — passe) · marge sous le DCF -66.8 % (prix 586.31 vs valeur 351.54 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "269.42 Md$",
+     "val": "268.29 Md$",
      "barre": ">= 2 Md$",
-     "margin": "134.7x le plancher."
+     "margin": "134.1x le plancher."
     }
    ],
    "flags": [
@@ -1960,8 +1961,8 @@
    ],
    "dcf": {
     "value": 351.5394704630431,
-    "mos": -0.402935781678992,
-    "implied": 0.22327172775952298,
+    "mos": -0.40042047643218925,
+    "implied": 0.22229519524907537,
     "implied_note": null,
     "note": "Hypothèses : FCF 9.62 Md$ en base, croissance prudente (min. des mesures) 11.2 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -2013,14 +2014,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:32:20+00:00",
+   "date": "2026-12-29T04:22:11+00:00",
    "compounders": {
     "verdict": "PAS ENCORE",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 1.1 % + rachats nets 0.0 % - contraction 3.9 % = +22.2 %/an (barre 12 % ; croissance brute +30.0 %/an, plancher +7 %)."
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 1.1 % + rachats nets 0.0 % - contraction 3.8 % = +22.3 %/an (barre 12 % ; croissance brute +30.0 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -2853,7 +2854,7 @@
   "HLNE": {
    "ticker": "HLNE",
    "name": "Hamilton Lane Incorporated",
-   "price": 76.21,
+   "price": 76.5,
    "currency": "USD",
    "sector": "Financial Services",
    "industry": "Asset Management",
@@ -2881,7 +2882,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "10.14x",
+     "val": "10.18x",
      "barre": "<= 20x",
      "margin": "-49 % vs la barre de 20x."
     },
@@ -2902,14 +2903,14 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-51.0 %",
+     "val": "-50.9 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
      "margin": "Décote passe (sommet 52 sem. : 155.66 USD). Branche DCF non appliquée — secteur financier (Asset Management) : seule la décote compte."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "5.15 Md$",
+     "val": "5.17 Md$",
      "barre": ">= 2 Md$",
      "margin": "2.6x le plancher."
     }
@@ -2920,8 +2921,8 @@
    ],
    "dcf": {
     "value": 118.32658146617845,
-    "mos": 0.5526385181233233,
-    "implied": -0.009051804610092862,
+    "mos": 0.5467526989042935,
+    "implied": -0.008191400577629293,
     "implied_note": null,
     "note": "Hypothèses : FCF 272 M$ en base, croissance prudente (min. des mesures) 9.4 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -2936,8 +2937,8 @@
      62.264
     ],
     "add_hi": 115.1884,
-    "zone": "Buy Zone",
-    "mult": "2X DCA"
+    "zone": "Add Zone",
+    "mult": "1X DCA"
    },
    "qualite": [
     {
@@ -2973,7 +2974,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:21+00:00",
+   "date": "2026-12-29T04:21:15+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
@@ -3250,7 +3251,7 @@
   "AXTI": {
    "ticker": "AXTI",
    "name": "AXT, Inc.",
-   "price": 35.21,
+   "price": 33.9,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
@@ -3277,9 +3278,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "13.82x",
+     "val": "13.30x",
      "barre": "<= 20x",
-     "margin": "-31 % vs la barre de 20x."
+     "margin": "-33 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -3298,16 +3299,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-75.4 %",
+     "val": "-76.3 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -75.4 % (barre 25 % — passe) · marge sous le DCF +28.4 % (prix 35.21 vs valeur 49.15 USD — barre 20 % — passe)."
+     "margin": "Décote -76.3 % (barre 25 % — passe) · marge sous le DCF +31.0 % (prix 33.90 vs valeur 49.15 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "2.31 Md$",
+     "val": "2.23 Md$",
      "barre": ">= 2 Md$",
-     "margin": "1.2x le plancher."
+     "margin": "1.1x le plancher."
     }
    ],
    "flags": [
@@ -3315,8 +3316,8 @@
    ],
    "dcf": {
     "value": 49.152110654952665,
-    "mos": 0.39597019752776674,
-    "implied": 0.14688808363968542,
+    "mos": 0.44991476858267454,
+    "implied": 0.13517129665856153,
     "implied_note": null,
     "note": "Hypothèses : FCF 79 M$ en base, croissance prudente (min. des mesures) 25.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -3368,7 +3369,7 @@
      "ok": false
     }
    ],
-   "date": "2026-12-26T02:32:31+00:00",
+   "date": "2026-12-29T04:22:21+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
@@ -3889,7 +3890,7 @@
   "SE": {
    "ticker": "SE",
    "name": "Sea Limited",
-   "price": 76.81,
+   "price": 76.22,
    "currency": "USD",
    "sector": "Consumer Cyclical",
    "industry": "Internet Retail",
@@ -3914,7 +3915,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "16.25x",
+     "val": "16.13x",
      "barre": "<= 20x",
      "margin": "-19 % vs la barre de 20x."
     },
@@ -3935,26 +3936,26 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-48.2 %",
+     "val": "-48.6 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -48.2 % (barre 25 % — passe) · marge sous le DCF +73.4 % (prix 76.81 vs valeur 288.31 USD — barre 20 % — passe)."
+     "margin": "Décote -48.6 % (barre 25 % — passe) · marge sous le DCF +73.6 % (prix 76.22 vs valeur 288.31 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "47.04 Md$",
+     "val": "46.68 Md$",
      "barre": ">= 2 Md$",
-     "margin": "23.5x le plancher."
+     "margin": "23.3x le plancher."
     }
    ],
    "flags": [
-    "Qualité du reporting : résultats publiés le 2026-11-10 sans 10-Q/10-K déposé depuis (46 jours) — dépôt périodique en retard.",
+    "Qualité du reporting : résultats publiés le 2026-11-10 sans 10-Q/10-K déposé depuis (49 jours) — dépôt périodique en retard.",
     "Bêta 1.56."
    ],
    "dcf": {
     "value": 288.310701987684,
-    "mos": 2.7535568544158835,
-    "implied": -0.11326714563558721,
+    "mos": 2.7826122013603256,
+    "implied": -0.11511532849154332,
     "implied_note": null,
     "note": "Hypothèses : FCF 5.02 Md$ en base, croissance prudente (min. des mesures) 22.1 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -4006,14 +4007,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:36+00:00",
+   "date": "2026-12-29T04:21:30+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +22.1 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 1.6 % = +20.5 %/an (barre 12 % ; croissance brute +22.1 %/an, plancher +7 %)."
+      "det": "Croissance +22.1 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 1.4 % = +20.6 %/an (barre 12 % ; croissance brute +22.1 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -4312,7 +4313,7 @@
   "DELL": {
    "ticker": "DELL",
    "name": "Dell Technologies Inc.",
-   "price": 369.71,
+   "price": 357.63,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Computer Hardware",
@@ -4339,9 +4340,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "10.58x",
+     "val": "10.24x",
      "barre": "<= 20x",
-     "margin": "-47 % vs la barre de 20x."
+     "margin": "-49 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -4360,16 +4361,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-37.9 %",
+     "val": "-39.9 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -37.9 % (barre 25 % — passe) · marge sous le DCF -1.2 % (prix 369.71 vs valeur 365.21 USD — barre 20 % — échoue)."
+     "margin": "Décote -39.9 % (barre 25 % — passe) · marge sous le DCF +2.1 % (prix 357.63 vs valeur 365.21 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "230.53 Md$",
+     "val": "222.99 Md$",
      "barre": ">= 2 Md$",
-     "margin": "115.3x le plancher."
+     "margin": "111.5x le plancher."
     }
    ],
    "flags": [
@@ -4378,8 +4379,8 @@
    ],
    "dcf": {
     "value": 365.20909530968316,
-    "mos": -0.012174149171828796,
-    "implied": 0.05147886282843894,
+    "mos": 0.021192560214979617,
+    "implied": 0.045059526615654044,
     "implied_note": null,
     "note": "Hypothèses : FCF 8.56 Md$ en base, croissance prudente (min. des mesures) 4.9 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -4431,7 +4432,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:53+00:00",
+   "date": "2026-12-29T04:21:46+00:00",
    "compounders": {
     "verdict": "PAS ENCORE",
     "rows": [
@@ -4466,7 +4467,7 @@
   "NU": {
    "ticker": "NU",
    "name": "Nu Holdings Ltd.",
-   "price": 13.41,
+   "price": 13.23,
    "currency": "USD",
    "sector": "Financial Services",
    "industry": "Banks - Regional",
@@ -4493,9 +4494,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "12.79x",
+     "val": "12.62x",
      "barre": "<= 20x",
-     "margin": "-36 % vs la barre de 20x."
+     "margin": "-37 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -4514,20 +4515,20 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-29.3 %",
+     "val": "-30.3 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
      "margin": "Décote passe (sommet 52 sem. : 18.98 USD). Branche DCF non appliquée — secteur financier (Banks - Regional) : seule la décote compte."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "64.88 Md$",
+     "val": "64.01 Md$",
      "barre": ">= 2 Md$",
-     "margin": "32.4x le plancher."
+     "margin": "32.0x le plancher."
     }
    ],
    "flags": [
-    "Qualité du reporting : résultats publiés le 2026-11-12 sans 10-Q/10-K déposé depuis (44 jours) — dépôt périodique en retard.",
+    "Qualité du reporting : résultats publiés le 2026-11-12 sans 10-Q/10-K déposé depuis (47 jours) — dépôt périodique en retard.",
     "Bêta 0.92."
    ],
    "dcf": null,
@@ -4579,7 +4580,7 @@
      "ok": null
     }
    ],
-   "date": "2026-12-26T02:32:25+00:00",
+   "date": "2026-12-29T04:22:16+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
@@ -5225,7 +5226,7 @@
   "MLI": {
    "ticker": "MLI",
    "name": "Mueller Industries, Inc.",
-   "price": 52.67,
+   "price": 52.87,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Metal Fabrication",
@@ -5252,7 +5253,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "11.33x",
+     "val": "11.37x",
      "barre": "<= 20x",
      "margin": "-43 % vs la barre de 20x."
     },
@@ -5273,16 +5274,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-25.9 %",
+     "val": "-25.7 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -25.9 % (barre 25 % — passe) · marge sous le DCF +26.1 % (prix 52.67 vs valeur 71.29 USD — barre 20 % — passe)."
+     "margin": "Décote -25.7 % (barre 25 % — passe) · marge sous le DCF +25.8 % (prix 52.87 vs valeur 71.29 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "11.48 Md$",
+     "val": "11.52 Md$",
      "barre": ">= 2 Md$",
-     "margin": "5.7x le plancher."
+     "margin": "5.8x le plancher."
     }
    ],
    "flags": [
@@ -5290,8 +5291,8 @@
    ],
    "dcf": {
     "value": 71.2902982096351,
-    "mos": 0.35352759084175234,
-    "implied": 0.027208253063975563,
+    "mos": 0.3484073805491792,
+    "implied": 0.028221726490234356,
     "implied_note": null,
     "note": "Hypothèses : FCF 690 M$ en base, croissance prudente (min. des mesures) 10.9 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -5343,7 +5344,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:32:05+00:00",
+   "date": "2026-12-29T04:21:57+00:00",
    "compounders": {
     "verdict": "PAS ENCORE",
     "rows": [
@@ -5378,7 +5379,7 @@
   "MA": {
    "ticker": "MA",
    "name": "Mastercard Incorporated",
-   "price": 685.49,
+   "price": 682.01,
    "currency": "USD",
    "sector": "Financial Services",
    "industry": "Credit Services",
@@ -5408,9 +5409,9 @@
     {
      "label": "P/E forward",
      "ok": false,
-     "val": "29.56x",
+     "val": "29.41x",
      "barre": "<= 20x",
-     "margin": "+48 % vs la barre de 20x."
+     "margin": "+47 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -5429,16 +5430,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": false,
-     "val": "+0.0 %",
+     "val": "-0.6 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote échoue (sommet 52 sem. : 685.49 USD). Branche DCF non appliquée — secteur financier (Credit Services) : seule la décote compte."
+     "margin": "Décote échoue (sommet 52 sem. : 686.00 USD). Branche DCF non appliquée — secteur financier (Credit Services) : seule la décote compte."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "597.18 Md$",
+     "val": "594.15 Md$",
      "barre": ">= 2 Md$",
-     "margin": "298.6x le plancher."
+     "margin": "297.1x le plancher."
     }
    ],
    "flags": [
@@ -5446,22 +5447,22 @@
    ],
    "dcf": {
     "value": 374.5173424497516,
-    "mos": -0.45365017367175076,
-    "implied": 0.27883769786835677,
+    "mos": -0.450862388455079,
+    "implied": 0.27747031581049153,
     "implied_note": null,
     "note": "Hypothèses : FCF 15.43 Md$ en base, croissance prudente (min. des mesures) 12.6 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
    "rdca": {
-    "anchor": 685.49,
+    "anchor": 686.0,
     "buy": [
-     274.196,
-     335.8901
+     274.40000000000003,
+     336.14
     ],
     "sm": [
-     233.06660000000002,
-     274.196
+     233.24,
+     274.40000000000003
     ],
-    "add_hi": 507.2626,
+    "add_hi": 507.64,
     "zone": "Au-dessus des zones d'achat",
     "mult": "—"
    },
@@ -5499,14 +5500,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:09+00:00",
+   "date": "2026-12-29T04:21:04+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": false,
-      "det": "Croissance +16.7 % (plafonnée à 25 %) + dividende 0.6 % + rachats nets 0.0 % - contraction 12.7 % = +4.6 %/an (barre 12 % ; croissance brute +16.7 %/an, plancher +7 %)."
+      "det": "Croissance +16.7 % (plafonnée à 25 %) + dividende 0.6 % + rachats nets 0.0 % - contraction 12.6 % = +4.7 %/an (barre 12 % ; croissance brute +16.7 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -5534,7 +5535,7 @@
   "SPGI": {
    "ticker": "SPGI",
    "name": "S&P Global Inc.",
-   "price": 470.15,
+   "price": 470.6,
    "currency": "USD",
    "sector": "Financial Services",
    "industry": "Financial Data & Stock Exchanges",
@@ -5564,7 +5565,7 @@
     {
      "label": "P/E forward",
      "ok": false,
-     "val": "23.30x",
+     "val": "23.33x",
      "barre": "<= 20x",
      "margin": "+17 % vs la barre de 20x."
     },
@@ -5585,16 +5586,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": false,
-     "val": "-10.0 %",
+     "val": "-9.9 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
      "margin": "Décote échoue (sommet 52 sem. : 522.47 USD). Branche DCF non appliquée — secteur financier (Financial Data & Stock Exchanges) : seule la décote compte."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "136.30 Md$",
+     "val": "136.43 Md$",
      "barre": ">= 2 Md$",
-     "margin": "68.1x le plancher."
+     "margin": "68.2x le plancher."
     }
    ],
    "flags": [
@@ -5603,8 +5604,8 @@
    ],
    "dcf": {
     "value": 266.5240757851433,
-    "mos": -0.43310842117378856,
-    "implied": 0.18819379400661884,
+    "mos": -0.4336504976941282,
+    "implied": 0.18842317206966308,
     "implied_note": null,
     "note": "Hypothèses : FCF 5.27 Md$ en base, croissance prudente (min. des mesures) 6.1 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -5656,14 +5657,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:12+00:00",
+   "date": "2026-12-29T04:21:06+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": false,
-      "det": "Croissance +6.1 % (plafonnée à 25 %) + dividende 0.8 % + rachats nets 0.0 % - contraction 8.4 % = -1.5 %/an (barre 12 % ; croissance brute +6.1 %/an, plancher +7 %)."
+      "det": "Croissance +6.1 % (plafonnée à 25 %) + dividende 0.8 % + rachats nets 0.0 % - contraction 8.5 % = -1.5 %/an (barre 12 % ; croissance brute +6.1 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -5691,7 +5692,7 @@
   "BKNG": {
    "ticker": "BKNG",
    "name": "Booking Holdings Inc.",
-   "price": 153.0,
+   "price": 151.58,
    "currency": "USD",
    "sector": "Consumer Cyclical",
    "industry": "Travel Services",
@@ -5719,9 +5720,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "12.51x",
+     "val": "12.39x",
      "barre": "<= 20x",
-     "margin": "-37 % vs la barre de 20x."
+     "margin": "-38 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -5740,16 +5741,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-30.7 %",
+     "val": "-31.3 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -30.7 % (barre 25 % — passe) · marge sous le DCF +37.4 % (prix 153.00 vs valeur 244.53 USD — barre 20 % — passe)."
+     "margin": "Décote -31.3 % (barre 25 % — passe) · marge sous le DCF +38.0 % (prix 151.58 vs valeur 244.53 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "113.79 Md$",
+     "val": "112.73 Md$",
      "barre": ">= 2 Md$",
-     "margin": "56.9x le plancher."
+     "margin": "56.4x le plancher."
     }
    ],
    "flags": [
@@ -5758,22 +5759,22 @@
    ],
    "dcf": {
     "value": 244.5251151482867,
-    "mos": 0.598203366982266,
-    "implied": -0.0012177879039151907,
+    "mos": 0.6131753209413291,
+    "implied": -0.003264243196718641,
     "implied_note": null,
     "note": "Hypothèses : FCF 9.24 Md$ en base, croissance prudente (min. des mesures) 10.6 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
    "rdca": {
-    "anchor": 228.43978881835938,
+    "anchor": 228.43980407714844,
     "buy": [
-     91.37591552734375,
-     111.9354965209961
+     91.37592163085938,
+     111.93550399780273
     ],
     "sm": [
-     77.66952819824219,
-     91.37591552734375
+     77.66953338623047,
+     91.37592163085938
     ],
-    "add_hi": 169.04544372558593,
+    "add_hi": 169.04545501708984,
     "zone": "Add Zone",
     "mult": "1X DCA"
    },
@@ -5811,7 +5812,7 @@
      "ok": null
     }
    ],
-   "date": "2026-12-26T02:31:15+00:00",
+   "date": "2026-12-29T04:21:09+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
@@ -5846,7 +5847,7 @@
   "MSFT": {
    "ticker": "MSFT",
    "name": "Microsoft Corporation",
-   "price": 466.63,
+   "price": 463.73,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Infrastructure",
@@ -5874,7 +5875,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "19.26x",
+     "val": "19.14x",
      "barre": "<= 20x",
      "margin": "-4 % vs la barre de 20x."
     },
@@ -5895,26 +5896,27 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": false,
-     "val": "-16.5 %",
+     "val": "-17.1 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -16.5 % (barre 25 % — échoue) · marge sous le DCF -118.1 % (prix 466.63 vs valeur 214.00 USD — barre 20 % — échoue)."
+     "margin": "Décote -17.1 % (barre 25 % — échoue) · marge sous le DCF -116.7 % (prix 463.73 vs valeur 213.99 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "3 465.29 Md$",
+     "val": "3 443.75 Md$",
      "barre": ">= 2 Md$",
-     "margin": "1732.6x le plancher."
+     "margin": "1721.9x le plancher."
     }
    ],
    "flags": [
+    "Print dans 29 jours (2027-01-27) — binaire, pas d'achat avant.",
     "Qualité du reporting : prospectus 424B2 déposé le 2026-11-02 — émission récente ; vérifier les titres annoncés non encore livrés (forward sale, ATM).",
     "Bêta 1.06."
    ],
    "dcf": {
-    "value": 213.99585903436213,
-    "mos": -0.541401412180181,
-    "implied": 0.39452176962190044,
+    "value": 213.9941592047966,
+    "mos": -0.5385371677381308,
+    "implied": 0.39271688890260414,
     "implied_note": null,
     "note": "Hypothèses : FCF 59.96 Md$ en base, croissance prudente (min. des mesures) 18.5 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -5966,14 +5968,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:18+00:00",
+   "date": "2026-12-29T04:21:12+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +18.5 % (plafonnée à 25 %) + dividende 0.8 % + rachats nets 0.0 % - contraction 4.9 % = +14.5 %/an (barre 12 % ; croissance brute +18.5 %/an, plancher +7 %)."
+      "det": "Croissance +18.5 % (plafonnée à 25 %) + dividende 0.9 % + rachats nets 0.0 % - contraction 4.8 % = +14.6 %/an (barre 12 % ; croissance brute +18.5 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -5988,7 +5990,7 @@
      {
       "label": "Discipline du capital",
       "ok": false,
-      "det": "Retour 0.8 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +4.0 %/an."
+      "det": "Retour 0.9 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +4.0 %/an."
      },
      {
       "label": "Ancre prix (comme le filtre principal)",
@@ -6001,7 +6003,7 @@
   "TSM": {
    "ticker": "TSM",
    "name": "Taiwan Semiconductor Manufacturing Company Limited",
-   "price": 348.11,
+   "price": 348.03,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductors",
@@ -6049,24 +6051,24 @@
      "ok": true,
      "val": "-28.6 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -28.6 % (barre 25 % — passe) · marge sous le DCF +96.7 % (prix 348.11 vs valeur 10,499.95 USD — barre 20 % — passe)."
+     "margin": "Décote -28.6 % (barre 25 % — passe) · marge sous le DCF +96.7 % (prix 348.03 vs valeur 10,499.95 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "1 805.46 Md$",
+     "val": "1 805.05 Md$",
      "barre": ">= 2 Md$",
-     "margin": "902.7x le plancher."
+     "margin": "902.5x le plancher."
     }
    ],
    "flags": [
-    "Print dans 19 jours (2027-01-14) — binaire, pas d'achat avant.",
-    "Qualité du reporting : résultats publiés le 2026-10-15 sans 10-Q/10-K déposé depuis (72 jours) — dépôt périodique en retard.",
+    "Print dans 16 jours (2027-01-14) — binaire, pas d'achat avant.",
+    "Qualité du reporting : résultats publiés le 2026-10-15 sans 10-Q/10-K déposé depuis (75 jours) — dépôt périodique en retard.",
     "Bêta 1.24."
    ],
    "dcf": {
     "value": 10499.952935720186,
-    "mos": 29.16274435011975,
+    "mos": 29.169677716634162,
     "implied": null,
     "implied_note": "< -20 %",
     "note": "Hypothèses : FCF 1 457.58 Md$ en base, croissance prudente (min. des mesures) 25.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
@@ -6119,7 +6121,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:24+00:00",
+   "date": "2026-12-29T04:21:19+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
@@ -6154,7 +6156,7 @@
   "FIX": {
    "ticker": "FIX",
    "name": "Comfort Systems USA, Inc.",
-   "price": 1191.33,
+   "price": 1186.03,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Engineering & Construction",
@@ -6179,7 +6181,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "17.70x",
+     "val": "17.62x",
      "barre": "<= 20x",
      "margin": "-12 % vs la barre de 20x."
     },
@@ -6200,16 +6202,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-42.6 %",
+     "val": "-42.8 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -42.6 % (barre 25 % — passe) · marge sous le DCF +52.7 % (prix 1,191.33 vs valeur 2,518.94 USD — barre 20 % — passe)."
+     "margin": "Décote -42.8 % (barre 25 % — passe) · marge sous le DCF +52.9 % (prix 1,186.03 vs valeur 2,518.94 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "41.68 Md$",
+     "val": "41.49 Md$",
      "barre": ">= 2 Md$",
-     "margin": "20.8x le plancher."
+     "margin": "20.7x le plancher."
     }
    ],
    "flags": [
@@ -6217,8 +6219,8 @@
    ],
    "dcf": {
     "value": 2518.9374107385847,
-    "mos": 1.114390983806825,
-    "implied": 0.054343274082325865,
+    "mos": 1.1238395409379063,
+    "implied": 0.0532347007573567,
     "implied_note": null,
     "note": "Hypothèses : FCF 2.44 Md$ en base, croissance prudente (min. des mesures) 25.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -6270,14 +6272,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:27+00:00",
+   "date": "2026-12-29T04:21:22+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.3 % + rachats nets 0.0 % - contraction 3.3 % = +22.1 %/an (barre 12 % ; croissance brute +52.7 %/an, plancher +7 %)."
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.3 % + rachats nets 0.0 % - contraction 3.2 % = +22.2 %/an (barre 12 % ; croissance brute +52.7 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -6305,7 +6307,7 @@
   "NFLX": {
    "ticker": "NFLX",
    "name": "Netflix, Inc.",
-   "price": 65.59,
+   "price": 64.6,
    "currency": "USD",
    "sector": "Communication Services",
    "industry": "Entertainment",
@@ -6333,9 +6335,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "17.45x",
+     "val": "17.19x",
      "barre": "<= 20x",
-     "margin": "-13 % vs la barre de 20x."
+     "margin": "-14 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -6354,26 +6356,26 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-39.8 %",
+     "val": "-40.7 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -39.8 % (barre 25 % — passe) · marge sous le DCF -22.2 % (prix 65.59 vs valeur 53.68 USD — barre 20 % — échoue)."
+     "margin": "Décote -40.7 % (barre 25 % — passe) · marge sous le DCF -20.3 % (prix 64.60 vs valeur 53.68 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "269.33 Md$",
+     "val": "265.27 Md$",
      "barre": ">= 2 Md$",
-     "margin": "134.7x le plancher."
+     "margin": "132.6x le plancher."
     }
    ],
    "flags": [
-    "Print dans 26 jours (2027-01-21) — binaire, pas d'achat avant.",
+    "Print dans 23 jours (2027-01-21) — binaire, pas d'achat avant.",
     "Bêta 1.59."
    ],
    "dcf": {
     "value": 53.679265007138284,
-    "mos": -0.18159376418450557,
-    "implied": 0.1541135865678397,
+    "mos": -0.1690516252764971,
+    "implied": 0.15039024653844024,
     "implied_note": null,
     "note": "Hypothèses : FCF 11.38 Md$ en base, croissance prudente (min. des mesures) 10.6 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -6425,14 +6427,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:33+00:00",
+   "date": "2026-12-29T04:21:27+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +21.9 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 3.0 % = +18.9 %/an (barre 12 % ; croissance brute +21.9 %/an, plancher +7 %)."
+      "det": "Croissance +21.9 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 2.7 % = +19.2 %/an (barre 12 % ; croissance brute +21.9 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -6460,7 +6462,7 @@
   "VRT": {
    "ticker": "VRT",
    "name": "Vertiv Holdings Co",
-   "price": 185.55,
+   "price": 187.58,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Electrical Equipment & Parts",
@@ -6485,9 +6487,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "18.79x",
+     "val": "19.00x",
      "barre": "<= 20x",
-     "margin": "-6 % vs la barre de 20x."
+     "margin": "-5 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -6506,16 +6508,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-51.2 %",
+     "val": "-50.6 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -51.2 % (barre 25 % — passe) · marge sous le DCF +35.3 % (prix 185.55 vs valeur 286.73 USD — barre 20 % — passe)."
+     "margin": "Décote -50.6 % (barre 25 % — passe) · marge sous le DCF +34.6 % (prix 187.58 vs valeur 286.73 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "71.45 Md$",
+     "val": "72.23 Md$",
      "barre": ">= 2 Md$",
-     "margin": "35.7x le plancher."
+     "margin": "36.1x le plancher."
     }
    ],
    "flags": [
@@ -6523,8 +6525,8 @@
    ],
    "dcf": {
     "value": 286.7328962729191,
-    "mos": 0.5453133725298793,
-    "implied": 0.13633980701186899,
+    "mos": 0.5285899150917959,
+    "implied": 0.13908390995550823,
     "implied_note": null,
     "note": "Hypothèses : FCF 3.11 Md$ en base, croissance prudente (min. des mesures) 25.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -6539,8 +6541,8 @@
      151.97400000000002
     ],
     "add_hi": 281.1519,
-    "zone": "Buy Zone",
-    "mult": "2X DCA"
+    "zone": "Add Zone",
+    "mult": "1X DCA"
    },
    "qualite": [
     {
@@ -6576,14 +6578,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:39+00:00",
+   "date": "2026-12-29T04:21:33+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 8.0 % (plafonné à 8 % — donnée Yahoo brute 15.0 %) + rachats nets 0.0 % - contraction 4.4 % = +28.6 %/an (barre 12 % ; croissance brute +53.7 %/an, plancher +7 %)."
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 8.0 % (plafonné à 8 % — donnée Yahoo brute 15.0 %) + rachats nets 0.0 % - contraction 4.6 % = +28.4 %/an (barre 12 % ; croissance brute +53.7 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -6611,7 +6613,7 @@
   "SYK": {
    "ticker": "SYK",
    "name": "Stryker Corporation",
-   "price": 298.98,
+   "price": 299.24,
    "currency": "USD",
    "sector": "Healthcare",
    "industry": "Medical Devices",
@@ -6633,14 +6635,14 @@
     {
      "label": "Croissance revenus forward",
      "ok": false,
-     "val": "+7.0 %",
+     "val": "+6.9 %",
      "barre": ">= +20 %/an",
-     "margin": "-13.0 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
+     "margin": "-13.1 pts vs la barre. Base : CAGR sur 2 années d'estimations de revenus (Yahoo)."
     },
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "18.37x",
+     "val": "18.38x",
      "barre": "<= 20x",
      "margin": "-8 % vs la barre de 20x."
     },
@@ -6661,27 +6663,27 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": false,
-     "val": "-23.2 %",
+     "val": "-23.1 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -23.2 % (barre 25 % — échoue) · marge sous le DCF -68.4 % (prix 298.98 vs valeur 177.49 USD — barre 20 % — échoue)."
+     "margin": "Décote -23.1 % (barre 25 % — échoue) · marge sous le DCF -69.4 % (prix 299.24 vs valeur 176.66 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "113.82 Md$",
+     "val": "113.92 Md$",
      "barre": ">= 2 Md$",
-     "margin": "56.9x le plancher."
+     "margin": "57.0x le plancher."
     }
    ],
    "flags": [
     "Bêta 0.72."
    ],
    "dcf": {
-    "value": 177.49271303085118,
-    "mos": -0.40633917643035933,
-    "implied": 0.18420027348510148,
+    "value": 176.6596494936373,
+    "mos": -0.4096389202859334,
+    "implied": 0.18440343165761164,
     "implied_note": null,
-    "note": "Hypothèses : FCF 4.57 Md$ en base, croissance prudente (min. des mesures) 7.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
+    "note": "Hypothèses : FCF 4.57 Md$ en base, croissance prudente (min. des mesures) 6.9 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
    "rdca": {
     "anchor": 390.4062194824219,
@@ -6731,7 +6733,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:42+00:00",
+   "date": "2026-12-29T04:21:35+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
@@ -6766,7 +6768,7 @@
   "VEEV": {
    "ticker": "VEEV",
    "name": "Veeva Systems Inc.",
-   "price": 274.38,
+   "price": 277.66,
    "currency": "USD",
    "sector": "Healthcare",
    "industry": "Health Information Services",
@@ -6796,9 +6798,9 @@
     {
      "label": "P/E forward",
      "ok": false,
-     "val": "26.71x",
+     "val": "27.03x",
      "barre": "<= 20x",
-     "margin": "+34 % vs la barre de 20x."
+     "margin": "+35 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -6817,16 +6819,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": false,
-     "val": "-15.8 %",
+     "val": "-14.8 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -15.8 % (barre 25 % — échoue) · marge sous le DCF -2.9 % (prix 274.38 vs valeur 266.55 USD — barre 20 % — échoue)."
+     "margin": "Décote -14.8 % (barre 25 % — échoue) · marge sous le DCF -4.2 % (prix 277.66 vs valeur 266.55 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "44.93 Md$",
+     "val": "45.47 Md$",
      "barre": ">= 2 Md$",
-     "margin": "22.5x le plancher."
+     "margin": "22.7x le plancher."
     }
    ],
    "flags": [
@@ -6834,8 +6836,8 @@
    ],
    "dcf": {
     "value": 266.55356478476466,
-    "mos": -0.028524073238702985,
-    "implied": 0.13192498515971318,
+    "mos": -0.04000012682862264,
+    "implied": 0.1354984546336221,
     "implied_note": null,
     "note": "Hypothèses : FCF 1.67 Md$ en base, croissance prudente (min. des mesures) 12.3 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -6887,14 +6889,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:45+00:00",
+   "date": "2026-12-29T04:21:38+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": false,
-      "det": "Croissance +12.6 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 10.9 % = +1.7 %/an (barre 12 % ; croissance brute +12.6 %/an, plancher +7 %)."
+      "det": "Croissance +12.6 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 11.1 % = +1.5 %/an (barre 12 % ; croissance brute +12.6 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -6922,7 +6924,7 @@
   "STRL": {
    "ticker": "STRL",
    "name": "Sterling Infrastructure, Inc.",
-   "price": 292.81,
+   "price": 290.32,
    "currency": "USD",
    "sector": "Industrials",
    "industry": "Engineering & Construction",
@@ -6947,7 +6949,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "10.49x",
+     "val": "10.40x",
      "barre": "<= 20x",
      "margin": "-48 % vs la barre de 20x."
     },
@@ -6968,16 +6970,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-70.9 %",
+     "val": "-71.1 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -70.9 % (barre 25 % — passe) · marge sous le DCF +40.6 % (prix 292.81 vs valeur 492.86 USD — barre 20 % — passe)."
+     "margin": "Décote -71.1 % (barre 25 % — passe) · marge sous le DCF +41.1 % (prix 290.32 vs valeur 492.86 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "8.93 Md$",
+     "val": "8.86 Md$",
      "barre": ">= 2 Md$",
-     "margin": "4.5x le plancher."
+     "margin": "4.4x le plancher."
     }
    ],
    "flags": [
@@ -6985,8 +6987,8 @@
    ],
    "dcf": {
     "value": 492.86335636989,
-    "mos": 0.6832190033465046,
-    "implied": 0.08896246317139844,
+    "mos": 0.6976555399899766,
+    "implied": 0.08687593346796241,
     "implied_note": null,
     "note": "Hypothèses : FCF 471 M$ en base, croissance prudente (min. des mesures) 22.2 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -7038,7 +7040,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:48+00:00",
+   "date": "2026-12-29T04:21:41+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
@@ -7073,7 +7075,7 @@
   "RDDT": {
    "ticker": "RDDT",
    "name": "Reddit, Inc.",
-   "price": 115.27,
+   "price": 112.08,
    "currency": "USD",
    "sector": "Communication Services",
    "industry": "Internet Content & Information",
@@ -7098,9 +7100,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "12.67x",
+     "val": "12.32x",
      "barre": "<= 20x",
-     "margin": "-37 % vs la barre de 20x."
+     "margin": "-38 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -7119,16 +7121,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-56.3 %",
+     "val": "-57.5 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -56.3 % (barre 25 % — passe) · marge sous le DCF +62.6 % (prix 115.27 vs valeur 308.58 USD — barre 20 % — passe)."
+     "margin": "Décote -57.5 % (barre 25 % — passe) · marge sous le DCF +63.7 % (prix 112.08 vs valeur 308.58 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "22.26 Md$",
+     "val": "21.64 Md$",
      "barre": ">= 2 Md$",
-     "margin": "11.1x le plancher."
+     "margin": "10.8x le plancher."
     }
    ],
    "flags": [
@@ -7136,8 +7138,8 @@
    ],
    "dcf": {
     "value": 308.57729886641783,
-    "mos": 1.6769957392766361,
-    "implied": -0.024049221313262426,
+    "mos": 1.7531878913848842,
+    "implied": -0.03176262371121369,
     "implied_note": null,
     "note": "Hypothèses : FCF 1.20 Md$ en base, croissance prudente (min. des mesures) 25.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -7189,7 +7191,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:51+00:00",
+   "date": "2026-12-29T04:21:43+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
@@ -7224,7 +7226,7 @@
   "CRDO": {
    "ticker": "CRDO",
    "name": "Credo Technology Group Holding Ltd",
-   "price": 94.15,
+   "price": 93.34,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductors",
@@ -7249,9 +7251,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "9.53x",
+     "val": "9.45x",
      "barre": "<= 20x",
-     "margin": "-52 % vs la barre de 20x."
+     "margin": "-53 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -7270,16 +7272,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-69.5 %",
+     "val": "-69.8 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -69.5 % (barre 25 % — passe) · marge sous le DCF -8.9 % (prix 94.15 vs valeur 86.45 USD — barre 20 % — échoue)."
+     "margin": "Décote -69.8 % (barre 25 % — passe) · marge sous le DCF -8.0 % (prix 93.34 vs valeur 86.45 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "17.80 Md$",
+     "val": "17.65 Md$",
      "barre": ">= 2 Md$",
-     "margin": "8.9x le plancher."
+     "margin": "8.8x le plancher."
     }
    ],
    "flags": [
@@ -7287,8 +7289,8 @@
    ],
    "dcf": {
     "value": 86.45250881064797,
-    "mos": -0.08175773966385591,
-    "implied": 0.27441349884931976,
+    "mos": -0.07378927779464362,
+    "implied": 0.27192788035239623,
     "implied_note": null,
     "note": "Hypothèses : FCF 439 M$ en base, croissance prudente (min. des mesures) 25.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -7340,7 +7342,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:31:56+00:00",
+   "date": "2026-12-29T04:21:49+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
@@ -7375,7 +7377,7 @@
   "INTU": {
    "ticker": "INTU",
    "name": "Intuit Inc.",
-   "price": 284.41,
+   "price": 279.92,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Application",
@@ -7403,9 +7405,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "10.98x",
+     "val": "10.81x",
      "barre": "<= 20x",
-     "margin": "-45 % vs la barre de 20x."
+     "margin": "-46 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -7424,16 +7426,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-58.1 %",
+     "val": "-58.7 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -58.1 % (barre 25 % — passe) · marge sous le DCF +43.1 % (prix 284.41 vs valeur 499.45 USD — barre 20 % — passe)."
+     "margin": "Décote -58.7 % (barre 25 % — passe) · marge sous le DCF +44.0 % (prix 279.92 vs valeur 499.45 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "74.93 Md$",
+     "val": "73.75 Md$",
      "barre": ">= 2 Md$",
-     "margin": "37.5x le plancher."
+     "margin": "36.9x le plancher."
     }
    ],
    "flags": [
@@ -7441,8 +7443,8 @@
    ],
    "dcf": {
     "value": 499.45305042152773,
-    "mos": 0.7561022833990636,
-    "implied": -0.0912187184723105,
+    "mos": 0.7842706859871666,
+    "implied": -0.09455844251705398,
     "implied_note": null,
     "note": "Hypothèses : FCF 9.01 Md$ en base, croissance prudente (min. des mesures) 3.3 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -7494,14 +7496,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:32:08+00:00",
+   "date": "2026-12-29T04:22:00+00:00",
    "compounders": {
     "verdict": "PAS ENCORE",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": false,
-      "det": "Croissance +3.3 % (plafonnée à 25 %) + dividende 1.9 % + rachats nets 0.0 % - contraction 0.0 % = +5.2 %/an (barre 12 % ; croissance brute +3.3 %/an, plancher +7 %)."
+      "det": "Croissance +3.3 % (plafonnée à 25 %) + dividende 2.0 % + rachats nets 0.0 % - contraction 0.0 % = +5.2 %/an (barre 12 % ; croissance brute +3.3 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -7516,7 +7518,7 @@
      {
       "label": "Discipline du capital",
       "ok": true,
-      "det": "Retour 1.9 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +21.7 %/an — branche réinvestissement OK."
+      "det": "Retour 2.0 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF +21.7 %/an — branche réinvestissement OK."
      },
      {
       "label": "Ancre prix (comme le filtre principal)",
@@ -7529,7 +7531,7 @@
   "ADBE": {
    "ticker": "ADBE",
    "name": "Adobe Inc.",
-   "price": 209.3,
+   "price": 207.25,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Application",
@@ -7557,7 +7559,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "6.79x",
+     "val": "6.73x",
      "barre": "<= 20x",
      "margin": "-66 % vs la barre de 20x."
     },
@@ -7578,16 +7580,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-41.3 %",
+     "val": "-41.9 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -41.3 % (barre 25 % — passe) · marge sous le DCF +61.9 % (prix 209.30 vs valeur 549.40 USD — barre 20 % — passe)."
+     "margin": "Décote -41.9 % (barre 25 % — passe) · marge sous le DCF +62.3 % (prix 207.25 vs valeur 549.40 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "81.46 Md$",
+     "val": "80.66 Md$",
      "barre": ">= 2 Md$",
-     "margin": "40.7x le plancher."
+     "margin": "40.3x le plancher."
     }
    ],
    "flags": [
@@ -7596,8 +7598,8 @@
    ],
    "dcf": {
     "value": 549.399744571325,
-    "mos": 1.6249390567191826,
-    "implied": -0.11338908055742464,
+    "mos": 1.650903471996743,
+    "implied": -0.1154790326865272,
     "implied_note": null,
     "note": "Hypothèses : FCF 10.59 Md$ en base, croissance prudente (min. des mesures) 10.7 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -7649,7 +7651,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:32:10+00:00",
+   "date": "2026-12-29T04:22:03+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
@@ -7684,7 +7686,7 @@
   "JD": {
    "ticker": "JD",
    "name": "JD.com, Inc.",
-   "price": 27.32,
+   "price": 27.42,
    "currency": "USD",
    "sector": "Consumer Cyclical",
    "industry": "Internet Retail",
@@ -7712,9 +7714,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "6.48x",
+     "val": "6.50x",
      "barre": "<= 20x",
-     "margin": "-68 % vs la barre de 20x."
+     "margin": "-67 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -7733,20 +7735,20 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": false,
-     "val": "-20.3 %",
+     "val": "-20.1 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
      "margin": "Décote échoue (sommet 52 sem. : 34.30 USD). DCF non significatif — base FCF trop faible : seule la décote compte."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "36.90 Md$",
+     "val": "37.03 Md$",
      "barre": ">= 2 Md$",
-     "margin": "18.4x le plancher."
+     "margin": "18.5x le plancher."
     }
    ],
    "flags": [
-    "Qualité du reporting : résultats publiés le 2026-11-17 sans 10-Q/10-K déposé depuis (39 jours) — dépôt périodique en retard.",
+    "Qualité du reporting : résultats publiés le 2026-11-17 sans 10-Q/10-K déposé depuis (42 jours) — dépôt périodique en retard.",
     "Bêta 0.28."
    ],
    "dcf": null,
@@ -7798,14 +7800,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:32:14+00:00",
+   "date": "2026-12-29T04:22:05+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 3.7 % + rachats nets 0.0 % - contraction 0.0 % = +28.7 %/an (barre 12 % ; croissance brute +25.7 %/an, plancher +7 %)."
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 3.6 % + rachats nets 0.0 % - contraction 0.0 % = +28.6 %/an (barre 12 % ; croissance brute +25.7 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -7820,7 +7822,7 @@
      {
       "label": "Discipline du capital",
       "ok": false,
-      "det": "Retour 3.7 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF -48.4 %/an."
+      "det": "Retour 3.6 %/an (dividende + rachats nets n/d — historique d'actions indisponible) ; croissance FCF -48.4 %/an."
      },
      {
       "label": "Ancre prix (comme le filtre principal)",
@@ -7834,7 +7836,7 @@
   "NOW": {
    "ticker": "NOW",
    "name": "ServiceNow, Inc.",
-   "price": 80.26,
+   "price": 79.62,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Application",
@@ -7862,9 +7864,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "16.77x",
+     "val": "16.64x",
      "barre": "<= 20x",
-     "margin": "-16 % vs la barre de 20x."
+     "margin": "-17 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -7883,25 +7885,26 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-49.7 %",
+     "val": "-50.1 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -49.7 % (barre 25 % — passe) · marge sous le DCF +29.9 % (prix 80.26 vs valeur 114.57 USD — barre 20 % — passe)."
+     "margin": "Décote -50.1 % (barre 25 % — passe) · marge sous le DCF +30.5 % (prix 79.62 vs valeur 114.57 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "83.30 Md$",
+     "val": "82.64 Md$",
      "barre": ">= 2 Md$",
-     "margin": "41.7x le plancher."
+     "margin": "41.3x le plancher."
     }
    ],
    "flags": [
+    "Print dans 29 jours (2027-01-27) — binaire, pas d'achat avant.",
     "Bêta 1.02."
    ],
    "dcf": {
     "value": 114.5659812238063,
-    "mos": 0.42743559959888233,
-    "implied": 0.08239909446072013,
+    "mos": 0.4389095858302725,
+    "implied": 0.08054745412137831,
     "implied_note": null,
     "note": "Hypothèses : FCF 4.75 Md$ en base, croissance prudente (min. des mesures) 16.8 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -7953,14 +7956,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:32:16+00:00",
+   "date": "2026-12-29T04:22:08+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +16.8 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 2.2 % = +14.6 %/an (barre 12 % ; croissance brute +16.8 %/an, plancher +7 %)."
+      "det": "Croissance +16.8 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 2.1 % = +14.7 %/an (barre 12 % ; croissance brute +16.8 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -7988,7 +7991,7 @@
   "DASH": {
    "ticker": "DASH",
    "name": "DoorDash, Inc.",
-   "price": 177.34,
+   "price": 175.22,
    "currency": "USD",
    "sector": "Consumer Cyclical",
    "industry": "Internet Retail",
@@ -8015,9 +8018,9 @@
     {
      "label": "P/E forward",
      "ok": false,
-     "val": "23.25x",
+     "val": "22.98x",
      "barre": "<= 20x",
-     "margin": "+16 % vs la barre de 20x."
+     "margin": "+15 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -8036,16 +8039,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-25.7 %",
+     "val": "-26.6 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -25.7 % (barre 25 % — passe) · marge sous le DCF -4.2 % (prix 177.34 vs valeur 170.22 USD — barre 20 % — échoue)."
+     "margin": "Décote -26.6 % (barre 25 % — passe) · marge sous le DCF -2.9 % (prix 175.22 vs valeur 170.22 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "77.32 Md$",
+     "val": "76.39 Md$",
      "barre": ">= 2 Md$",
-     "margin": "38.7x le plancher."
+     "margin": "38.2x le plancher."
     }
    ],
    "flags": [
@@ -8053,8 +8056,8 @@
    ],
    "dcf": {
     "value": 170.21609182764777,
-    "mos": -0.040170904321372713,
-    "implied": 0.22299898140588537,
+    "mos": -0.028557859675563457,
+    "implied": 0.2196901537174435,
     "implied_note": null,
     "note": "Hypothèses : FCF 2.20 Md$ en base, croissance prudente (min. des mesures) 21.2 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -8106,14 +8109,14 @@
      "ok": false
     }
    ],
-   "date": "2026-12-26T02:32:23+00:00",
+   "date": "2026-12-29T04:22:13+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 8.4 % = +16.6 %/an (barre 12 % ; croissance brute +46.9 %/an, plancher +7 %)."
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 8.2 % = +16.8 %/an (barre 12 % ; croissance brute +46.9 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -8141,7 +8144,7 @@
   "DLO": {
    "ticker": "DLO",
    "name": "DLocal Limited",
-   "price": 12.94,
+   "price": 12.82,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Software - Infrastructure",
@@ -8168,7 +8171,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "11.62x",
+     "val": "11.51x",
      "barre": "<= 20x",
      "margin": "-42 % vs la barre de 20x."
     },
@@ -8189,26 +8192,26 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-19.9 %",
+     "val": "-20.6 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -19.9 % (barre 25 % — échoue) · marge sous le DCF +83.0 % (prix 12.94 vs valeur 76.08 USD — barre 20 % — passe)."
+     "margin": "Décote -20.6 % (barre 25 % — échoue) · marge sous le DCF +83.2 % (prix 12.82 vs valeur 76.08 USD — barre 20 % — passe)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "3.71 Md$",
+     "val": "3.67 Md$",
      "barre": ">= 2 Md$",
-     "margin": "1.9x le plancher."
+     "margin": "1.8x le plancher."
     }
    ],
    "flags": [
-    "Qualité du reporting : résultats publiés le 2026-11-12 sans 10-Q/10-K déposé depuis (44 jours) — dépôt périodique en retard.",
+    "Qualité du reporting : résultats publiés le 2026-11-12 sans 10-Q/10-K déposé depuis (47 jours) — dépôt périodique en retard.",
     "Qualité du reporting : DSO ~238 jours, en hausse de 52 jours vs le même trimestre l'an passé (186 jours) — créances à surveiller.",
     "Bêta 0.86."
    ],
    "dcf": {
     "value": 76.08416473050539,
-    "mos": 4.879765435124065,
+    "mos": 4.934802241069063,
     "implied": null,
     "implied_note": "< -20 %",
     "note": "Hypothèses : FCF 473 M$ en base, croissance prudente (min. des mesures) 17.5 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
@@ -8261,7 +8264,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:32:28+00:00",
+   "date": "2026-12-29T04:22:18+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
@@ -8296,7 +8299,7 @@
   "COHR": {
    "ticker": "COHR",
    "name": "Coherent Corp.",
-   "price": 257.4,
+   "price": 252.0,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Scientific & Technical Instruments",
@@ -8323,9 +8326,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "16.30x",
+     "val": "15.96x",
      "barre": "<= 20x",
-     "margin": "-18 % vs la barre de 20x."
+     "margin": "-20 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -8344,16 +8347,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-41.5 %",
+     "val": "-42.7 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
      "margin": "Décote passe (sommet 52 sem. : 440.00 USD). DCF indisponible — seule la décote compte."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "50.70 Md$",
+     "val": "49.63 Md$",
      "barre": ">= 2 Md$",
-     "margin": "25.3x le plancher."
+     "margin": "24.8x le plancher."
     }
    ],
    "flags": [
@@ -8408,14 +8411,14 @@
      "ok": false
     }
    ],
-   "date": "2026-12-26T02:32:34+00:00",
+   "date": "2026-12-29T04:22:24+00:00",
    "compounders": {
     "verdict": "NON",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 1.7 % = +23.3 %/an (barre 12 % ; croissance brute +67.8 %/an, plancher +7 %)."
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.0 % + rachats nets 0.0 % - contraction 1.2 % = +23.8 %/an (barre 12 % ; croissance brute +67.8 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -8443,7 +8446,7 @@
   "LRCX": {
    "ticker": "LRCX",
    "name": "Lam Research Corporation",
-   "price": 179.05,
+   "price": 185.93,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
@@ -8470,9 +8473,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "14.62x",
+     "val": "15.18x",
      "barre": "<= 20x",
-     "margin": "-27 % vs la barre de 20x."
+     "margin": "-24 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -8491,25 +8494,26 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-59.2 %",
+     "val": "-57.6 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -59.2 % (barre 25 % — passe) · marge sous le DCF -15.9 % (prix 179.05 vs valeur 154.46 USD — barre 20 % — échoue)."
+     "margin": "Décote -57.6 % (barre 25 % — passe) · marge sous le DCF -20.4 % (prix 185.93 vs valeur 154.46 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "223.66 Md$",
+     "val": "232.26 Md$",
      "barre": ">= 2 Md$",
-     "margin": "111.8x le plancher."
+     "margin": "116.1x le plancher."
     }
    ],
    "flags": [
+    "Print dans 29 jours (2027-01-27) — binaire, pas d'achat avant.",
     "Bêta 2.05."
    ],
    "dcf": {
     "value": 154.45944320448282,
-    "mos": -0.13733904940249753,
-    "implied": 0.23680879028019974,
+    "mos": -0.16926024200245893,
+    "implied": 0.24709975571099163,
     "implied_note": null,
     "note": "Hypothèses : FCF 6.54 Md$ en base, croissance prudente (min. des mesures) 19.7 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -8561,14 +8565,14 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:32:37+00:00",
+   "date": "2026-12-29T04:22:26+00:00",
    "compounders": {
     "verdict": "PAS ENCORE",
     "rows": [
      {
       "label": "Rendement espéré >= 12 %/an",
       "ok": true,
-      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.7 % + rachats nets 0.0 % - contraction 0.0 % = +25.7 %/an (barre 12 % ; croissance brute +44.6 %/an, plancher +7 %)."
+      "det": "Croissance +25.0 % (plafonnée à 25 %) + dividende 0.7 % + rachats nets 0.0 % - contraction 0.2 % = +25.5 %/an (barre 12 % ; croissance brute +44.6 %/an, plancher +7 %)."
      },
      {
       "label": "ROIC soutenu >= 15 %",
@@ -8596,7 +8600,7 @@
   "AMAT": {
    "ticker": "AMAT",
    "name": "Applied Materials, Inc.",
-   "price": 297.52,
+   "price": 303.99,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Semiconductor Equipment & Materials",
@@ -8621,9 +8625,9 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "12.00x",
+     "val": "12.26x",
      "barre": "<= 20x",
-     "margin": "-40 % vs la barre de 20x."
+     "margin": "-39 % vs la barre de 20x."
     },
     {
      "label": "FCF TTM",
@@ -8642,16 +8646,16 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-59.8 %",
+     "val": "-58.9 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -59.8 % (barre 25 % — passe) · marge sous le DCF -36.7 % (prix 297.52 vs valeur 217.58 USD — barre 20 % — échoue)."
+     "margin": "Décote -58.9 % (barre 25 % — passe) · marge sous le DCF -39.7 % (prix 303.99 vs valeur 217.58 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "234.19 Md$",
+     "val": "239.28 Md$",
      "barre": ">= 2 Md$",
-     "margin": "117.1x le plancher."
+     "margin": "119.6x le plancher."
     }
    ],
    "flags": [
@@ -8660,8 +8664,8 @@
    ],
    "dcf": {
     "value": 217.5770901162074,
-    "mos": -0.2686975997707468,
-    "implied": 0.29254908863062934,
+    "mos": -0.2842623437737841,
+    "implied": 0.29857805852485775,
     "implied_note": null,
     "note": "Hypothèses : FCF 5.62 Md$ en base, croissance prudente (min. des mesures) 20.7 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -8713,7 +8717,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:32:40+00:00",
+   "date": "2026-12-29T04:22:29+00:00",
    "compounders": {
     "verdict": "PAS ENCORE",
     "rows": [
@@ -8748,7 +8752,7 @@
   "CLS": {
    "ticker": "CLS",
    "name": "Celestica Inc.",
-   "price": 228.99,
+   "price": 228.17,
    "currency": "USD",
    "sector": "Technology",
    "industry": "Electronic Components",
@@ -8773,7 +8777,7 @@
     {
      "label": "P/E forward",
      "ok": true,
-     "val": "10.27x",
+     "val": "10.23x",
      "barre": "<= 20x",
      "margin": "-49 % vs la barre de 20x."
     },
@@ -8794,25 +8798,26 @@
     {
      "label": "Ancre prix (décote ou DCF)",
      "ok": true,
-     "val": "-51.7 %",
+     "val": "-51.9 %",
      "barre": ">= 25 % ou >= 20 % sous le DCF",
-     "margin": "Décote -51.7 % (barre 25 % — passe) · marge sous le DCF -30.0 % (prix 228.99 vs valeur 176.08 USD — barre 20 % — échoue)."
+     "margin": "Décote -51.9 % (barre 25 % — passe) · marge sous le DCF -29.6 % (prix 228.17 vs valeur 176.08 USD — barre 20 % — échoue)."
     },
     {
      "label": "Capitalisation",
      "ok": true,
-     "val": "28.88 Md$",
+     "val": "28.77 Md$",
      "barre": ">= 2 Md$",
      "margin": "14.4x le plancher."
     }
    ],
    "flags": [
+    "Print dans 29 jours (2027-01-27) — binaire, pas d'achat avant.",
     "Bêta 1.41."
    ],
    "dcf": {
     "value": 176.083722069694,
-    "mos": -0.2310418705196996,
-    "implied": 0.3323474015297637,
+    "mos": -0.22827837984969968,
+    "implied": 0.3312122619587504,
     "implied_note": null,
     "note": "Hypothèses : FCF 545 M$ en base, croissance prudente (min. des mesures) 25.0 %/an (plafonnée à 25 %), actualisation 10 %, croissance terminale 3 %, 5 ans."
    },
@@ -8864,7 +8869,7 @@
      "ok": true
     }
    ],
-   "date": "2026-12-26T02:32:43+00:00",
+   "date": "2026-12-29T04:22:31+00:00",
    "compounders": {
     "verdict": "PASSE",
     "rows": [
@@ -8899,7 +8904,7 @@
   "TOI.TO": {
    "ticker": "TOI.TO",
    "erreur": "'currentTradingPeriod'",
-   "date": "2026-12-26T02:33:07+00:00"
+   "date": "2026-12-29T04:22:56+00:00"
   },
   "EME": {
    "ticker": "EME",
