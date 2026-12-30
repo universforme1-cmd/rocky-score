@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T18:18:42+00:00",
+ "updated": "2026-12-30T20:52:08+00:00",
  "aliases": {
   "NAPCO": "NSSC",
   "CREDO": "CRDO",
@@ -9155,13 +9155,13 @@
   "PODD": {
    "ticker": "PODD",
    "name": "Insulet Corporation",
-   "price": 140.78,
+   "price": 139.085,
    "currency": "USD",
    "sector": "Healthcare",
    "industry": "Medical Devices",
    "earn_date": "2027-02-17",
-   "journal": "2026-12-29 | PODD | NON | 140.78 USD | Échec structurel : ROIC moyen ≥ 15 % | +13.6 %/an",
-   "date": "2026-12-29T16:13:25+00:00",
+   "journal": "2026-12-30 | PODD | NON | 139.09 USD | Échec structurel : ROIC moyen ≥ 15 % | +13.6 %/an",
+   "date": "2026-12-30T20:52:08+00:00",
    "verdict": "NON",
    "raison": "Échec structurel : ROIC moyen ≥ 15 %",
    "checks": [
@@ -9187,7 +9187,7 @@
      "groupe": "Intouchables",
      "label": "Capitalisation ≥ 2 Md$",
      "ok": true,
-     "val": "9.77 Md$",
+     "val": "9.65 Md$",
      "barre": "≥ 2 Md$",
      "note": "",
      "pourquoi": "Sous cette taille, liquidité et information sont moins fiables."
@@ -9232,7 +9232,7 @@
      "groupe": "Prix",
      "label": "Ancre prix",
      "ok": true,
-     "val": "décote 58.6 % · DCF 63.90 (prix +120 % vs DCF)",
+     "val": "décote 59.1 % · DCF 63.90 (prix +118 % vs DCF)",
      "barre": "décote ≥ 25 % OU ≥ 20 % sous DCF",
      "note": "Décote vs sommet historique (clôtures mensuelles + 52 sem.).",
      "pourquoi": "Même une excellente entreprise est un mauvais placement si on la paie trop cher."
@@ -9243,7 +9243,7 @@
      "ok": true,
      "val": "+13.6 %",
      "barre": "≥ +12 %/an",
-     "note": "g +13.6 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 17.8 → 17.8 ; médiane 77.7 sur 4 exercices)",
+     "note": "g +13.6 % + dividende 0.0 % + rachats nets 0.0 % + contraction +0.0 % (P/E 17.6 → 17.6 ; médiane 77.7 sur 4 exercices)",
      "pourquoi": "12 % garde une marge au-dessus des ~10,2 %/an nécessaires pour viser 1 M$ en 2043."
     }
    ],
@@ -9258,7 +9258,7 @@
     "g_source": "revenus forward",
     "vt_share": 0.7516550942397477,
     "value_g_moins5": 50.8167356927402,
-    "mos": -0.546091850988075,
+    "mos": -0.5405601666757824,
     "significatif": true,
     "mesures": {
      "revenus forward": 0.11566337940033788,
@@ -9271,20 +9271,20 @@
     "g": 0.13643606423968047,
     "dy": 0.0,
     "bb": 0.0,
-    "pe_fwd": 17.773054,
+    "pe_fwd": 17.559065,
     "pe_med": 77.74043887427176,
     "pe_med_n": 4.0,
-    "pe_sortie": 17.773054,
+    "pe_sortie": 17.559065,
     "contraction": 0.0,
     "base": 0.13643606423968047,
     "total": 0.13643606423968047,
-    "prix_max": 215.1324526532815
+    "prix_max": 215.1324565600096
    },
-   "prix_max": 215.1324526532815,
+   "prix_max": 215.1324565600096,
    "financiere": false,
    "cyclique": false,
    "sommet": 339.8800048828125,
-   "decote": 0.5857949924163981
+   "decote": 0.5907820465991954
   },
   "POWI": {
    "ticker": "POWI",
